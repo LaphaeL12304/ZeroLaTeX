@@ -1,0 +1,79 @@
+import { describe, expect, it } from 'vitest';
+import { osa, rank, scoreKey, unitMatch } from '../src/core/match.ts';
+import { templateFor } from '../src/core/template.ts';
+import type { Entry, Key } from '../src/core/types.ts';
+
+const py = (word: string, units: string): Key => ({ label: word, lang: 'zh-Hans', zh: word, units: units.split(' ') });
+const enKey = (phrase: string): Key => ({ label: phrase, lang: 'en', units: phrase.split(' ') });
+
+describe('unitMatch', () => {
+  it('accepts any prefix of each syllable', () => {
+    for (const q of ['pf', 'pingf', 'pfang', 'pingfang']) expect(unitMatch(q, ['ping', 'fang'], 0)).not.toBeNull();
+    expect(unitMatch('pingfang', ['ping', 'fang'], 0)).toEqual({ full: 2, used: 2 });
+    expect(unitMatch('pf', ['ping', 'fang', 'gen'], 0)).toEqual({ full: 0, used: 2 });
+  });
+  it('must consume the whole query', () => {
+    expect(unitMatch('pfx', ['ping', 'fang'], 0)).toBeNull();
+  });
+  it('can start mid-word', () => {
+    expect(unitMatch('fang', ['ping', 'fang'], 1)).toEqual({ full: 1, used: 1 });
+  });
+});
+
+describe('scoreKey', () => {
+  it('ranks exact > initials > mid-word > typo', () => {
+    const k = py('平方', 'ping fang');
+    const exact = scoreKey('pingfang', k);
+    const abbr = scoreKey('pf', k);
+    const mid = scoreKey('fang', k);
+    expect(exact).toBe(100);
+    expect(abbr).toBeLessThan(exact);
+    expect(mid).toBeLessThan(abbr);
+    expect(scoreKey('sqtr', enKey('sqrt'))).toBeGreaterThan(0);
+    expect(scoreKey('sqtr', enKey('sqrt'))).toBeLessThan(mid);
+  });
+  it('matches typed Chinese against the word', () => {
+    expect(scoreKey('根号', py('根号', 'gen hao'))).toBe(100);
+    expect(scoreKey('根', py('根号', 'gen hao'))).toBeGreaterThan(80);
+    expect(scoreKey('根号', enKey('root'))).toBe(0);
+  });
+  it('prefers a key whose syllables are all touched', () => {
+    expect(scoreKey('pf', py('平方', 'ping fang'))).toBeGreaterThan(scoreKey('pf', py('平方根', 'ping fang gen')));
+  });
+});
+
+describe('osa', () => {
+  it('counts a swap as one edit', () => {
+    expect(osa('sqtr', 'sqrt')).toBe(1);
+    expect(osa('abc', 'abc')).toBe(0);
+  });
+});
+
+describe('rank', () => {
+  const entry = (id: string, cmd: string, caseHint?: Entry['caseHint']): Entry => ({
+    id,
+    latex: `\\${cmd}`,
+    cat: 'greek',
+    prior: 3,
+    caseHint,
+    names: { en: cmd },
+    keys: [{ label: `\\${cmd}`, lang: 'cmd', units: [cmd.toLowerCase()] }],
+  });
+  const dict = [entry('gamma', 'gamma', 'lower'), entry('Gamma', 'Gamma', 'upper')];
+  it('uses the case of the first letter for case pairs', () => {
+    expect(rank(dict, 'g')[0].entry.id).toBe('gamma');
+    expect(rank(dict, 'G')[0].entry.id).toBe('Gamma');
+  });
+  it('applies the learned bonus', () => {
+    expect(rank(dict, 'g', { bonus: (_q, id) => (id === 'Gamma' ? 50 : 0) })[0].entry.id).toBe('Gamma');
+  });
+});
+
+describe('templateFor', () => {
+  it('wraps a non-atomic selection in parentheses for postfix templates', () => {
+    expect(templateFor('#@^{2}', 'a+b')).toBe('\\left(#@\\right)^{2}');
+    expect(templateFor('#@^{2}', 'x')).toBe('#@^{2}');
+    expect(templateFor('\\int', 'f')).toBe('\\int#0');
+    expect(templateFor('\\sqrt{#0}', '')).toBe('\\sqrt{#0}');
+  });
+});

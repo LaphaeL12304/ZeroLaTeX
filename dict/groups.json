@@ -1,0 +1,42 @@
+[
+  {
+    "id": "g:matrix",
+    "zh": { "name": "矩阵", "kw": ["矩阵类型", "各种矩阵"] },
+    "en": { "name": "matrix", "kw": ["matrices"] },
+    "children": [
+      "s:pmatrix-2x2", "s:bmatrix-2x2", "s:vmatrix-2x2", "s:curly-bmatrix-2x2", "s:double-bar-vmatrix-2x2",
+      "s:plain-matrix-2x2", "s:smallmatrix-2x2", "s:pmatrix-ellipsis-3x3", "s:identity-matrix-2x2",
+      "s:diagonal-matrix-3x3", "s:augmented-matrix", "s:column-vector-pmatrix", "s:row-vector-pmatrix"
+    ]
+  },
+  {
+    "id": "g:brackets",
+    "zh": { "name": "括号", "kw": ["括号类型", "定界符"] },
+    "en": { "name": "brackets", "kw": ["bracket", "delimiters"] },
+    "children": [
+      "s:parentheses", "s:square-brackets", "s:braces", "s:angle-brackets", "s:absolute-value", "s:norm",
+      "s:floor", "s:ceiling"
+    ]
+  },
+  {
+    "id": "g:fonts",
+    "zh": { "name": "字体", "kw": ["数学字体", "字形"] },
+    "en": { "name": "font", "kw": ["fonts", "typeface", "math font"] },
+    "children": ["mathbf", "mathbb", "mathcal", "mathscr", "mathfrak", "mathrm", "mathit", "mathsf", "mathtt", "boldsymbol", "mathbfit"]
+  },
+  {
+    "id": "g:dots",
+    "zh": { "name": "省略号", "kw": ["点点点"] },
+    "en": { "name": "dots", "kw": ["ellipsis"] },
+    "children": ["ldots", "cdots", "vdots", "ddots"]
+  },
+  {
+    "id": "g:accents",
+    "zh": { "name": "上方符号", "kw": ["修饰符号", "重音符号"] },
+    "en": { "name": "accents", "kw": ["accent", "decoration"] },
+    "children": [
+      "hat", "bar", "overline", "tilde", "vec", "dot", "ddot", "widehat", "widetilde", "overrightarrow",
+      "check", "breve", "acute", "grave"
+    ]
+  }
+]

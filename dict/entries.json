@@ -1,0 +1,9860 @@
+[
+ {
+  "id": "acute",
+  "cmd": "acute",
+  "latex": "\\acute{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "aleph",
+  "cmd": "aleph",
+  "latex": "\\aleph",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "alpha",
+  "cmd": "alpha",
+  "latex": "\\alpha",
+  "cat": "greek",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "amalg",
+  "cmd": "amalg",
+  "latex": "\\amalg",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "And",
+  "cmd": "And",
+  "latex": "\\And",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "ang",
+  "cmd": "ang",
+  "latex": "\\ang",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "siunitx"
+ },
+ {
+  "id": "angl",
+  "cmd": "angl",
+  "latex": "\\angl",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "angle",
+  "cmd": "angle",
+  "latex": "\\angle",
+  "cat": "misc",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "anglk",
+  "cmd": "anglk",
+  "latex": "\\anglk",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "angln",
+  "cmd": "angln",
+  "latex": "\\angln",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "anglr",
+  "cmd": "anglr",
+  "latex": "\\anglr",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "approx",
+  "cmd": "approx",
+  "latex": "\\approx",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "约等于",
+   "approximately"
+  ]
+ },
+ {
+  "id": "approxcolon",
+  "cmd": "approxcolon",
+  "latex": "\\approxcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "approxcoloncolon",
+  "cmd": "approxcoloncolon",
+  "latex": "\\approxcoloncolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "Approxcolon"
+  ]
+ },
+ {
+  "id": "approxeq",
+  "cmd": "approxeq",
+  "latex": "\\approxeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "arccos",
+  "cmd": "arccos",
+  "latex": "\\arccos",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "arccsc",
+  "cmd": "arccsc",
+  "latex": "\\arccsc",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "arccsch",
+  "cmd": "arccsch",
+  "latex": "\\arccsch",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "arcctg",
+  "cmd": "arcctg",
+  "latex": "\\arcctg",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "arcosh",
+  "cmd": "arcosh",
+  "latex": "\\arcosh",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "arcsec",
+  "cmd": "arcsec",
+  "latex": "\\arcsec",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "arcsech",
+  "cmd": "arcsech",
+  "latex": "\\arcsech",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "arcsin",
+  "cmd": "arcsin",
+  "latex": "\\arcsin",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "arctan",
+  "cmd": "arctan",
+  "latex": "\\arctan",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "arctg",
+  "cmd": "arctg",
+  "latex": "\\arctg",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "arg",
+  "cmd": "arg",
+  "latex": "\\arg",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "argmax",
+  "cmd": "argmax",
+  "latex": "\\argmax",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "argmin",
+  "cmd": "argmin",
+  "latex": "\\argmin",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "arsinh",
+  "cmd": "arsinh",
+  "latex": "\\arsinh",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "artanh",
+  "cmd": "artanh",
+  "latex": "\\artanh",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "ast",
+  "cmd": "ast",
+  "latex": "\\ast",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "asymp",
+  "cmd": "asymp",
+  "latex": "\\asymp",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "backdoubleprime",
+  "cmd": "backdoubleprime",
+  "latex": "\\backdoubleprime",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "backepsilon",
+  "cmd": "backepsilon",
+  "latex": "\\backepsilon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "backprime",
+  "cmd": "backprime",
+  "latex": "\\backprime",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "backsim",
+  "cmd": "backsim",
+  "latex": "\\backsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "backsimeq",
+  "cmd": "backsimeq",
+  "latex": "\\backsimeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "backslash",
+  "cmd": "backslash",
+  "latex": "\\backslash",
+  "cat": "set",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bar",
+  "cmd": "bar",
+  "latex": "\\bar{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "barwedge",
+  "cmd": "barwedge",
+  "latex": "\\barwedge",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Bbbk",
+  "cmd": "Bbbk",
+  "latex": "\\Bbbk",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "bcancel",
+  "cmd": "bcancel",
+  "latex": "\\bcancel{#0}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "cancel"
+ },
+ {
+  "id": "because",
+  "cmd": "because",
+  "latex": "\\because",
+  "cat": "logic",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "beta",
+  "cmd": "beta",
+  "latex": "\\beta",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "beth",
+  "cmd": "beth",
+  "latex": "\\beth",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "between",
+  "cmd": "between",
+  "latex": "\\between",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "biconditional",
+  "cmd": "biconditional",
+  "latex": "\\biconditional",
+  "cat": "logic",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "bigcap",
+  "cmd": "bigcap",
+  "latex": "\\bigcap",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigcirc",
+  "cmd": "bigcirc",
+  "latex": "\\bigcirc",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigcup",
+  "cmd": "bigcup",
+  "latex": "\\bigcup",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "biginterleave",
+  "cmd": "biginterleave",
+  "latex": "\\biginterleave",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "bigodot",
+  "cmd": "bigodot",
+  "latex": "\\bigodot",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigoplus",
+  "cmd": "bigoplus",
+  "latex": "\\bigoplus",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigotimes",
+  "cmd": "bigotimes",
+  "latex": "\\bigotimes",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigsqcup",
+  "cmd": "bigsqcup",
+  "latex": "\\bigsqcup",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigstar",
+  "cmd": "bigstar",
+  "latex": "\\bigstar",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "bigtriangledown",
+  "cmd": "bigtriangledown",
+  "latex": "\\bigtriangledown",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "bigtriangleup",
+  "cmd": "bigtriangleup",
+  "latex": "\\bigtriangleup",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "biguplus",
+  "cmd": "biguplus",
+  "latex": "\\biguplus",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigvee",
+  "cmd": "bigvee",
+  "latex": "\\bigvee",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bigwedge",
+  "cmd": "bigwedge",
+  "latex": "\\bigwedge",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "binom",
+  "cmd": "binom",
+  "latex": "\\binom{#0}{#?}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "choose"
+  ],
+  "pkg": "amsmath"
+ },
+ {
+  "id": "blacklozenge",
+  "cmd": "blacklozenge",
+  "latex": "\\blacklozenge",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "blacksquare",
+  "cmd": "blacksquare",
+  "latex": "\\blacksquare",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "blacktriangle",
+  "cmd": "blacktriangle",
+  "latex": "\\blacktriangle",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "blacktriangledown",
+  "cmd": "blacktriangledown",
+  "latex": "\\blacktriangledown",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "blacktriangleleft",
+  "cmd": "blacktriangleleft",
+  "latex": "\\blacktriangleleft",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "blacktriangleright",
+  "cmd": "blacktriangleright",
+  "latex": "\\blacktriangleright",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "bmod",
+  "cmd": "bmod",
+  "latex": "\\bmod",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "boldsymbol",
+  "cmd": "boldsymbol",
+  "latex": "\\boldsymbol{#0}",
+  "cat": "font",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "bm"
+  ],
+  "pkg": "amsmath"
+ },
+ {
+  "id": "bot",
+  "cmd": "bot",
+  "latex": "\\bot",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bowtie",
+  "cmd": "bowtie",
+  "latex": "\\bowtie",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "Join"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "Box",
+  "cmd": "Box",
+  "latex": "\\Box",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb",
+  "aliases": [
+   "square"
+  ]
+ },
+ {
+  "id": "boxast",
+  "cmd": "boxast",
+  "latex": "\\boxast",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxbar",
+  "cmd": "boxbar",
+  "latex": "\\boxbar",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxbox",
+  "cmd": "boxbox",
+  "latex": "\\boxbox",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxbslash",
+  "cmd": "boxbslash",
+  "latex": "\\boxbslash",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxcircle",
+  "cmd": "boxcircle",
+  "latex": "\\boxcircle",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxdot",
+  "cmd": "boxdot",
+  "latex": "\\boxdot",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "boxed",
+  "cmd": "boxed",
+  "latex": "\\boxed{#0}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "boxminus",
+  "cmd": "boxminus",
+  "latex": "\\boxminus",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "boxplus",
+  "cmd": "boxplus",
+  "latex": "\\boxplus",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "boxslash",
+  "cmd": "boxslash",
+  "latex": "\\boxslash",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "boxtimes",
+  "cmd": "boxtimes",
+  "latex": "\\boxtimes",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "breve",
+  "cmd": "breve",
+  "latex": "\\breve{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bullet",
+  "cmd": "bullet",
+  "latex": "\\bullet",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "bumpeq",
+  "cmd": "bumpeq",
+  "latex": "\\bumpeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Bumpeq",
+  "cmd": "Bumpeq",
+  "latex": "\\Bumpeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "c",
+  "cmd": "c",
+  "latex": "\\c{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "cancel",
+  "cmd": "cancel",
+  "latex": "\\cancel{#0}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "cancel"
+ },
+ {
+  "id": "cap",
+  "cmd": "cap",
+  "latex": "\\cap",
+  "cat": "binop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "交集",
+   "intersection"
+  ]
+ },
+ {
+  "id": "Cap",
+  "cmd": "Cap",
+  "latex": "\\Cap",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "capitalDifferentialD",
+  "cmd": "capitalDifferentialD",
+  "latex": "\\capitalDifferentialD",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "cdot",
+  "cmd": "cdot",
+  "latex": "\\cdot",
+  "cat": "binop",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "centerdot"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "点乘"
+  ]
+ },
+ {
+  "id": "cdots",
+  "cmd": "cdots",
+  "latex": "\\cdots",
+  "cat": "misc",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ce",
+  "cmd": "ce",
+  "latex": "\\ce{#0}",
+  "cat": "chemistry",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mhchem"
+ },
+ {
+  "id": "cfrac",
+  "cmd": "cfrac",
+  "latex": "\\cfrac{#0}{#?}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "ch",
+  "cmd": "ch",
+  "latex": "\\ch{#0}",
+  "cat": "chemistry",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "check",
+  "cmd": "check",
+  "latex": "\\check{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "checkmark",
+  "cmd": "checkmark",
+  "latex": "\\checkmark",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "chi",
+  "cmd": "chi",
+  "latex": "\\chi",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "circ",
+  "cmd": "circ",
+  "latex": "\\circ",
+  "cat": "binop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "复合",
+   "composition"
+  ]
+ },
+ {
+  "id": "circeq",
+  "cmd": "circeq",
+  "latex": "\\circeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circlearrowleft",
+  "cmd": "circlearrowleft",
+  "latex": "\\circlearrowleft",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circlearrowright",
+  "cmd": "circlearrowright",
+  "latex": "\\circlearrowright",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circledast",
+  "cmd": "circledast",
+  "latex": "\\circledast",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circledcirc",
+  "cmd": "circledcirc",
+  "latex": "\\circledcirc",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circleddash",
+  "cmd": "circleddash",
+  "latex": "\\circleddash",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circledR",
+  "cmd": "circledR",
+  "latex": "\\circledR",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "circledS",
+  "cmd": "circledS",
+  "latex": "\\circledS",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "clubsuit",
+  "cmd": "clubsuit",
+  "latex": "\\clubsuit",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "colon",
+  "cmd": "colon",
+  "latex": "\\colon",
+  "cat": "misc",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Colon",
+  "cmd": "Colon",
+  "latex": "\\Colon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "Colonapprox",
+  "cmd": "Colonapprox",
+  "latex": "\\Colonapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "coloncolonapprox"
+  ]
+ },
+ {
+  "id": "colondash",
+  "cmd": "colondash",
+  "latex": "\\colondash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "colonminus"
+  ]
+ },
+ {
+  "id": "Colondash",
+  "cmd": "Colondash",
+  "latex": "\\Colondash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "coloncolonminus"
+  ]
+ },
+ {
+  "id": "Coloneq",
+  "cmd": "Coloneq",
+  "latex": "\\Coloneq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "coloncolonequals"
+  ]
+ },
+ {
+  "id": "coloneqq",
+  "cmd": "coloneqq",
+  "latex": "\\coloneqq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "coloneq",
+   "colonequals"
+  ],
+  "pkg": "mathtools"
+ },
+ {
+  "id": "Colonsim",
+  "cmd": "Colonsim",
+  "latex": "\\Colonsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "coloncolonsim"
+  ]
+ },
+ {
+  "id": "complement",
+  "cmd": "complement",
+  "latex": "\\complement",
+  "cat": "set",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "cong",
+  "cmd": "cong",
+  "latex": "\\cong",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "coppa",
+  "cmd": "coppa",
+  "latex": "\\coppa",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts",
+  "aliases": [
+   "koppa"
+  ]
+ },
+ {
+  "id": "Coppa",
+  "cmd": "Coppa",
+  "latex": "\\Coppa",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts",
+  "aliases": [
+   "Koppa"
+  ]
+ },
+ {
+  "id": "coprod",
+  "cmd": "coprod",
+  "latex": "\\coprod",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "cos",
+  "cmd": "cos",
+  "latex": "\\cos",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "cosec",
+  "cmd": "cosec",
+  "latex": "\\cosec",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "cosh",
+  "cmd": "cosh",
+  "latex": "\\cosh",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "cot",
+  "cmd": "cot",
+  "latex": "\\cot",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "cotg",
+  "cmd": "cotg",
+  "latex": "\\cotg",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "coth",
+  "cmd": "coth",
+  "latex": "\\coth",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "csc",
+  "cmd": "csc",
+  "latex": "\\csc",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ctg",
+  "cmd": "ctg",
+  "latex": "\\ctg",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "cth",
+  "cmd": "cth",
+  "latex": "\\cth",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "cup",
+  "cmd": "cup",
+  "latex": "\\cup",
+  "cat": "binop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "并集",
+   "union"
+  ]
+ },
+ {
+  "id": "Cup",
+  "cmd": "Cup",
+  "latex": "\\Cup",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curlyeqprec",
+  "cmd": "curlyeqprec",
+  "latex": "\\curlyeqprec",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curlyeqsucc",
+  "cmd": "curlyeqsucc",
+  "latex": "\\curlyeqsucc",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curlyvee",
+  "cmd": "curlyvee",
+  "latex": "\\curlyvee",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curlywedge",
+  "cmd": "curlywedge",
+  "latex": "\\curlywedge",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curvearrowleft",
+  "cmd": "curvearrowleft",
+  "latex": "\\curvearrowleft",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "curvearrowright",
+  "cmd": "curvearrowright",
+  "latex": "\\curvearrowright",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dagger",
+  "cmd": "dagger",
+  "latex": "\\dagger",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "dag"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "daleth",
+  "cmd": "daleth",
+  "latex": "\\daleth",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dashcolon",
+  "cmd": "dashcolon",
+  "latex": "\\dashcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "minuscolon"
+  ]
+ },
+ {
+  "id": "Dashcolon",
+  "cmd": "Dashcolon",
+  "latex": "\\Dashcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "minuscoloncolon"
+  ]
+ },
+ {
+  "id": "dashleftarrow",
+  "cmd": "dashleftarrow",
+  "latex": "\\dashleftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dashrightarrow",
+  "cmd": "dashrightarrow",
+  "latex": "\\dashrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dashv",
+  "cmd": "dashv",
+  "latex": "\\dashv",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "dbinom",
+  "cmd": "dbinom",
+  "latex": "\\dbinom{#0}{#?}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "dblcolon",
+  "cmd": "dblcolon",
+  "latex": "\\dblcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "coloncolon"
+  ]
+ },
+ {
+  "id": "ddagger",
+  "cmd": "ddagger",
+  "latex": "\\ddagger",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "ddag"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "ddot",
+  "cmd": "ddot",
+  "latex": "\\ddot{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ddots",
+  "cmd": "ddots",
+  "latex": "\\ddots",
+  "cat": "misc",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "deg",
+  "cmd": "deg",
+  "latex": "\\deg",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "degree",
+  "cmd": "degree",
+  "latex": "\\degree",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "siunitx"
+ },
+ {
+  "id": "delta",
+  "cmd": "delta",
+  "latex": "\\delta",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Delta",
+  "cmd": "Delta",
+  "latex": "\\Delta",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "det",
+  "cmd": "det",
+  "latex": "\\det",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "dfrac",
+  "cmd": "dfrac",
+  "latex": "\\dfrac{#0}{#?}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "diagup",
+  "cmd": "diagup",
+  "latex": "\\diagup",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "diamond",
+  "cmd": "diamond",
+  "latex": "\\diamond",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Diamond",
+  "cmd": "Diamond",
+  "latex": "\\Diamond",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "diamondsuit",
+  "cmd": "diamondsuit",
+  "latex": "\\diamondsuit",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "differencedelta",
+  "cmd": "differencedelta",
+  "latex": "\\differencedelta",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "digamma",
+  "cmd": "digamma",
+  "latex": "\\digamma",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dim",
+  "cmd": "dim",
+  "latex": "\\dim",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "div",
+  "cmd": "div",
+  "latex": "\\div",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "divideontimes",
+  "cmd": "divideontimes",
+  "latex": "\\divideontimes",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "divides",
+  "cmd": "divides",
+  "latex": "\\divides",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "dot",
+  "cmd": "dot",
+  "latex": "\\dot{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "doteq",
+  "cmd": "doteq",
+  "latex": "\\doteq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Doteq",
+  "cmd": "Doteq",
+  "latex": "\\Doteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb",
+  "aliases": [
+   "doteqdot"
+  ]
+ },
+ {
+  "id": "dotplus",
+  "cmd": "dotplus",
+  "latex": "\\dotplus",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "doublebarwedge",
+  "cmd": "doublebarwedge",
+  "latex": "\\doublebarwedge",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "doubleprime",
+  "cmd": "doubleprime",
+  "latex": "\\doubleprime",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "downarrow",
+  "cmd": "downarrow",
+  "latex": "\\downarrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "darr"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "Downarrow",
+  "cmd": "Downarrow",
+  "latex": "\\Downarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "downdownarrows",
+  "cmd": "downdownarrows",
+  "latex": "\\downdownarrows",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "downharpoonleft",
+  "cmd": "downharpoonleft",
+  "latex": "\\downharpoonleft",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "downharpoonright",
+  "cmd": "downharpoonright",
+  "latex": "\\downharpoonright",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ell",
+  "cmd": "ell",
+  "latex": "\\ell",
+  "cat": "letter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "emph",
+  "cmd": "emph",
+  "latex": "\\emph{#0}",
+  "cat": "font",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "emptyset",
+  "cmd": "emptyset",
+  "latex": "\\emptyset",
+  "cat": "set",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "enclose",
+  "cmd": "enclose",
+  "latex": "\\enclose{#?}{#0}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "enskip",
+  "cmd": "enskip",
+  "latex": "\\enskip",
+  "cat": "space",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "enspace",
+  "cmd": "enspace",
+  "latex": "\\enspace",
+  "cat": "space",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "epsilon",
+  "cmd": "epsilon",
+  "latex": "\\epsilon",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "eqcirc",
+  "cmd": "eqcirc",
+  "latex": "\\eqcirc",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "eqcolon",
+  "cmd": "eqcolon",
+  "latex": "\\eqcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "equalscolon"
+  ]
+ },
+ {
+  "id": "Eqcolon",
+  "cmd": "Eqcolon",
+  "latex": "\\Eqcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools",
+  "aliases": [
+   "equalscoloncolon"
+  ]
+ },
+ {
+  "id": "eqdef",
+  "cmd": "eqdef",
+  "latex": "\\eqdef",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "eqsim",
+  "cmd": "eqsim",
+  "latex": "\\eqsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "eqslantgtr",
+  "cmd": "eqslantgtr",
+  "latex": "\\eqslantgtr",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "eqslantless",
+  "cmd": "eqslantless",
+  "latex": "\\eqslantless",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "equiv",
+  "cmd": "equiv",
+  "latex": "\\equiv",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "等价",
+   "equivalent"
+  ]
+ },
+ {
+  "id": "eta",
+  "cmd": "eta",
+  "latex": "\\eta",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "eth",
+  "cmd": "eth",
+  "latex": "\\eth",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "euro",
+  "cmd": "euro",
+  "latex": "\\euro",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts"
+ },
+ {
+  "id": "exists",
+  "cmd": "exists",
+  "latex": "\\exists",
+  "cat": "logic",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "exp",
+  "cmd": "exp",
+  "latex": "\\exp",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "fallingdotseq",
+  "cmd": "fallingdotseq",
+  "latex": "\\fallingdotseq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "fatsemi",
+  "cmd": "fatsemi",
+  "latex": "\\fatsemi",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "Finv",
+  "cmd": "Finv",
+  "latex": "\\Finv",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "flat",
+  "cmd": "flat",
+  "latex": "\\flat",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "forall",
+  "cmd": "forall",
+  "latex": "\\forall",
+  "cat": "logic",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "frac",
+  "cmd": "frac",
+  "latex": "\\frac{#0}{#?}",
+  "cat": "structure",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "分数",
+   "fraction"
+  ]
+ },
+ {
+  "id": "frown",
+  "cmd": "frown",
+  "latex": "\\frown",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Game",
+  "cmd": "Game",
+  "latex": "\\Game",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gamma",
+  "cmd": "gamma",
+  "latex": "\\gamma",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Gamma",
+  "cmd": "Gamma",
+  "latex": "\\Gamma",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "gcd",
+  "cmd": "gcd",
+  "latex": "\\gcd",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "geq",
+  "cmd": "geq",
+  "latex": "\\geq",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "ge"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "geqq",
+  "cmd": "geqq",
+  "latex": "\\geqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "geqslant",
+  "cmd": "geqslant",
+  "latex": "\\geqslant",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gg",
+  "cmd": "gg",
+  "latex": "\\gg",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ggg",
+  "cmd": "ggg",
+  "latex": "\\ggg",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "aliases": [
+   "gggtr"
+  ],
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gimel",
+  "cmd": "gimel",
+  "latex": "\\gimel",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gnapprox",
+  "cmd": "gnapprox",
+  "latex": "\\gnapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gneq",
+  "cmd": "gneq",
+  "latex": "\\gneq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gneqq",
+  "cmd": "gneqq",
+  "latex": "\\gneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gnsim",
+  "cmd": "gnsim",
+  "latex": "\\gnsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gothicCapitalC",
+  "cmd": "gothicCapitalC",
+  "latex": "\\gothicCapitalC",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "gothicCapitalH",
+  "cmd": "gothicCapitalH",
+  "latex": "\\gothicCapitalH",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "gothicCapitalI",
+  "cmd": "gothicCapitalI",
+  "latex": "\\gothicCapitalI",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "gothicCapitalR",
+  "cmd": "gothicCapitalR",
+  "latex": "\\gothicCapitalR",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "grave",
+  "cmd": "grave",
+  "latex": "\\grave{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "gt",
+  "cmd": "gt",
+  "latex": "\\gt",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "gtrapprox",
+  "cmd": "gtrapprox",
+  "latex": "\\gtrapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gtrdot",
+  "cmd": "gtrdot",
+  "latex": "\\gtrdot",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gtreqless",
+  "cmd": "gtreqless",
+  "latex": "\\gtreqless",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gtreqqless",
+  "cmd": "gtreqqless",
+  "latex": "\\gtreqqless",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gtrless",
+  "cmd": "gtrless",
+  "latex": "\\gtrless",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gtrsim",
+  "cmd": "gtrsim",
+  "latex": "\\gtrsim",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "gvertneqq",
+  "cmd": "gvertneqq",
+  "latex": "\\gvertneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "H",
+  "cmd": "H",
+  "latex": "\\H{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hat",
+  "cmd": "hat",
+  "latex": "\\hat{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hbar",
+  "cmd": "hbar",
+  "latex": "\\hbar",
+  "cat": "letter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "heartsuit",
+  "cmd": "heartsuit",
+  "latex": "\\heartsuit",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hom",
+  "cmd": "hom",
+  "latex": "\\hom",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hookleftarrow",
+  "cmd": "hookleftarrow",
+  "latex": "\\hookleftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hookrightarrow",
+  "cmd": "hookrightarrow",
+  "latex": "\\hookrightarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hphantom",
+  "cmd": "hphantom",
+  "latex": "\\hphantom{#0}",
+  "cat": "space",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "hslash",
+  "cmd": "hslash",
+  "latex": "\\hslash",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "hspace",
+  "cmd": "hspace",
+  "latex": "\\hspace{#?}",
+  "cat": "space",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "iff",
+  "cmd": "iff",
+  "latex": "\\iff",
+  "cat": "logic",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "当且仅当"
+  ]
+ },
+ {
+  "id": "iiint",
+  "cmd": "iiint",
+  "latex": "\\iiint",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "iint",
+  "cmd": "iint",
+  "latex": "\\iint",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "Im",
+  "cmd": "Im",
+  "latex": "\\Im",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "imageof",
+  "cmd": "imageof",
+  "latex": "\\imageof",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "imaginaryJ",
+  "cmd": "imaginaryJ",
+  "latex": "\\imaginaryJ",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "imath",
+  "cmd": "imath",
+  "latex": "\\imath",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "impliedby",
+  "cmd": "impliedby",
+  "latex": "\\impliedby",
+  "cat": "logic",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "implies",
+  "cmd": "implies",
+  "latex": "\\implies",
+  "cat": "logic",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "in",
+  "cmd": "in",
+  "latex": "\\in",
+  "cat": "relation",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "属于",
+   "element of"
+  ]
+ },
+ {
+  "id": "inf",
+  "cmd": "inf",
+  "latex": "\\inf",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "infty",
+  "cmd": "infty",
+  "latex": "\\infty",
+  "cat": "misc",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "无穷",
+   "infinity"
+  ]
+ },
+ {
+  "id": "injlim",
+  "cmd": "injlim",
+  "latex": "\\injlim",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "int",
+  "cmd": "int",
+  "latex": "\\int",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "积分",
+   "integral"
+  ]
+ },
+ {
+  "id": "intclockwise",
+  "cmd": "intclockwise",
+  "latex": "\\intclockwise",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "intctrclockwise",
+  "cmd": "intctrclockwise",
+  "latex": "\\intctrclockwise",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "intercal",
+  "cmd": "intercal",
+  "latex": "\\intercal",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "interleave",
+  "cmd": "interleave",
+  "latex": "\\interleave",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "intop",
+  "cmd": "intop",
+  "latex": "\\intop",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "iota",
+  "cmd": "iota",
+  "latex": "\\iota",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "jmath",
+  "cmd": "jmath",
+  "latex": "\\jmath",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "kappa",
+  "cmd": "kappa",
+  "latex": "\\kappa",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Kappa",
+  "cmd": "Kappa",
+  "latex": "\\Kappa",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "ker",
+  "cmd": "ker",
+  "latex": "\\ker",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "lambda",
+  "cmd": "lambda",
+  "latex": "\\lambda",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Lambda",
+  "cmd": "Lambda",
+  "latex": "\\Lambda",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "langle",
+  "cmd": "langle",
+  "latex": "\\langle",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "laplace",
+  "cmd": "laplace",
+  "latex": "\\laplace",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "Laplace",
+  "cmd": "Laplace",
+  "latex": "\\Laplace",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "Lbag",
+  "cmd": "Lbag",
+  "latex": "\\Lbag",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "lbrace",
+  "cmd": "lbrace",
+  "latex": "\\lbrace",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "lbrack",
+  "cmd": "lbrack",
+  "latex": "\\lbrack",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "lb"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "lceil",
+  "cmd": "lceil",
+  "latex": "\\lceil",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ldotp",
+  "cmd": "ldotp",
+  "latex": "\\ldotp",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ldots",
+  "cmd": "ldots",
+  "latex": "\\ldots",
+  "cat": "misc",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "mathellipsis"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "leadsto",
+  "cmd": "leadsto",
+  "latex": "\\leadsto",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb",
+  "aliases": [
+   "rightsquigarrow"
+  ]
+ },
+ {
+  "id": "leftarrow",
+  "cmd": "leftarrow",
+  "latex": "\\leftarrow",
+  "cat": "arrow",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "gets",
+   "larr"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "左箭头",
+   "left arrow"
+  ]
+ },
+ {
+  "id": "Leftarrow",
+  "cmd": "Leftarrow",
+  "latex": "\\Leftarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "lArr"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "leftarrowtail",
+  "cmd": "leftarrowtail",
+  "latex": "\\leftarrowtail",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftarrowtriangle",
+  "cmd": "leftarrowtriangle",
+  "latex": "\\leftarrowtriangle",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "leftharpoondown",
+  "cmd": "leftharpoondown",
+  "latex": "\\leftharpoondown",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "leftharpoonup",
+  "cmd": "leftharpoonup",
+  "latex": "\\leftharpoonup",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "leftleftarrows",
+  "cmd": "leftleftarrows",
+  "latex": "\\leftleftarrows",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftrightarrow",
+  "cmd": "leftrightarrow",
+  "latex": "\\leftrightarrow",
+  "cat": "arrow",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "harr"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "双向箭头",
+   "double arrow"
+  ]
+ },
+ {
+  "id": "Leftrightarrow",
+  "cmd": "Leftrightarrow",
+  "latex": "\\Leftrightarrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "hArr",
+   "lrArr"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "leftrightarrows",
+  "cmd": "leftrightarrows",
+  "latex": "\\leftrightarrows",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftrightarrowtriangle",
+  "cmd": "leftrightarrowtriangle",
+  "latex": "\\leftrightarrowtriangle",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "leftrightharpoons",
+  "cmd": "leftrightharpoons",
+  "latex": "\\leftrightharpoons",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftrightsquigarrow",
+  "cmd": "leftrightsquigarrow",
+  "latex": "\\leftrightsquigarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftslice",
+  "cmd": "leftslice",
+  "latex": "\\leftslice",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leftthreetimes",
+  "cmd": "leftthreetimes",
+  "latex": "\\leftthreetimes",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leq",
+  "cmd": "leq",
+  "latex": "\\leq",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "le"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "leqq",
+  "cmd": "leqq",
+  "latex": "\\leqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "leqslant",
+  "cmd": "leqslant",
+  "latex": "\\leqslant",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lessapprox",
+  "cmd": "lessapprox",
+  "latex": "\\lessapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lessdot",
+  "cmd": "lessdot",
+  "latex": "\\lessdot",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lesseqgtr",
+  "cmd": "lesseqgtr",
+  "latex": "\\lesseqgtr",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lesseqqgtr",
+  "cmd": "lesseqqgtr",
+  "latex": "\\lesseqqgtr",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lessgtr",
+  "cmd": "lessgtr",
+  "latex": "\\lessgtr",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lesssim",
+  "cmd": "lesssim",
+  "latex": "\\lesssim",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lfloor",
+  "cmd": "lfloor",
+  "latex": "\\lfloor",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "lg",
+  "cmd": "lg",
+  "latex": "\\lg",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "lgroup",
+  "cmd": "lgroup",
+  "latex": "\\lgroup",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "lhd",
+  "cmd": "lhd",
+  "latex": "\\lhd",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lightning",
+  "cmd": "lightning",
+  "latex": "\\lightning",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "lim",
+  "cmd": "lim",
+  "latex": "\\lim",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "liminf",
+  "cmd": "liminf",
+  "latex": "\\liminf",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "limsup",
+  "cmd": "limsup",
+  "latex": "\\limsup",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ll",
+  "cmd": "ll",
+  "latex": "\\ll",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "llbracket",
+  "cmd": "llbracket",
+  "latex": "\\llbracket",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "llcorner",
+  "cmd": "llcorner",
+  "latex": "\\llcorner",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Lleftarrow",
+  "cmd": "Lleftarrow",
+  "latex": "\\Lleftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lll",
+  "cmd": "lll",
+  "latex": "\\lll",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "aliases": [
+   "llless"
+  ],
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lmoustache",
+  "cmd": "lmoustache",
+  "latex": "\\lmoustache",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ln",
+  "cmd": "ln",
+  "latex": "\\ln",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "自然对数",
+   "natural log"
+  ]
+ },
+ {
+  "id": "lnapprox",
+  "cmd": "lnapprox",
+  "latex": "\\lnapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lneq",
+  "cmd": "lneq",
+  "latex": "\\lneq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lneqq",
+  "cmd": "lneqq",
+  "latex": "\\lneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lnsim",
+  "cmd": "lnsim",
+  "latex": "\\lnsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "log",
+  "cmd": "log",
+  "latex": "\\log",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "对数",
+   "log"
+  ]
+ },
+ {
+  "id": "longleftarrow",
+  "cmd": "longleftarrow",
+  "latex": "\\longleftarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Longleftarrow",
+  "cmd": "Longleftarrow",
+  "latex": "\\Longleftarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "longleftrightarrow",
+  "cmd": "longleftrightarrow",
+  "latex": "\\longleftrightarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Longleftrightarrow",
+  "cmd": "Longleftrightarrow",
+  "latex": "\\Longleftrightarrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "longleftrightarrows",
+  "cmd": "longleftrightarrows",
+  "latex": "\\longleftrightarrows",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "longLeftrightharpoons",
+  "cmd": "longLeftrightharpoons",
+  "latex": "\\longLeftrightharpoons",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "longmapsfrom",
+  "cmd": "longmapsfrom",
+  "latex": "\\longmapsfrom",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "Longmapsfrom",
+  "cmd": "Longmapsfrom",
+  "latex": "\\Longmapsfrom",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "longmapsto",
+  "cmd": "longmapsto",
+  "latex": "\\longmapsto",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Longmapsto",
+  "cmd": "Longmapsto",
+  "latex": "\\Longmapsto",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "longrightarrow",
+  "cmd": "longrightarrow",
+  "latex": "\\longrightarrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Longrightarrow",
+  "cmd": "Longrightarrow",
+  "latex": "\\Longrightarrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "longrightleftharpoons",
+  "cmd": "longrightleftharpoons",
+  "latex": "\\longrightleftharpoons",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "longRightleftharpoons",
+  "cmd": "longRightleftharpoons",
+  "latex": "\\longRightleftharpoons",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "looparrowleft",
+  "cmd": "looparrowleft",
+  "latex": "\\looparrowleft",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "looparrowright",
+  "cmd": "looparrowright",
+  "latex": "\\looparrowright",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lozenge",
+  "cmd": "lozenge",
+  "latex": "\\lozenge",
+  "cat": "logic",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lparen",
+  "cmd": "lparen",
+  "latex": "\\lparen",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "lrcorner",
+  "cmd": "lrcorner",
+  "latex": "\\lrcorner",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Lsh",
+  "cmd": "Lsh",
+  "latex": "\\Lsh",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lt",
+  "cmd": "lt",
+  "latex": "\\lt",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "ltimes",
+  "cmd": "ltimes",
+  "latex": "\\ltimes",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "lvert",
+  "cmd": "lvert",
+  "latex": "\\lvert",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "lVert",
+  "cmd": "lVert",
+  "latex": "\\lVert",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "lvertneqq",
+  "cmd": "lvertneqq",
+  "latex": "\\lvertneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "maltese",
+  "cmd": "maltese",
+  "latex": "\\maltese",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "mapsfrom",
+  "cmd": "mapsfrom",
+  "latex": "\\mapsfrom",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "aliases": [
+   "Mapsfrom",
+   "originalof"
+  ],
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "mapsto",
+  "cmd": "mapsto",
+  "latex": "\\mapsto",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "MapsTo"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "mathbb",
+  "cmd": "mathbb",
+  "latex": "\\mathbb{#0}",
+  "cat": "font",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "Bbb"
+  ],
+  "pkg": "amsfonts"
+ },
+ {
+  "id": "mathbf",
+  "cmd": "mathbf",
+  "latex": "\\mathbf{#0}",
+  "cat": "font",
+  "prior": 5,
+  "src": "cmd",
+  "aliases": [
+   "bf",
+   "bold"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "mathbfit",
+  "cmd": "mathbfit",
+  "latex": "\\mathbfit{#0}",
+  "cat": "font",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "mathcal",
+  "cmd": "mathcal",
+  "latex": "\\mathcal{#0}",
+  "cat": "font",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathfrak",
+  "cmd": "mathfrak",
+  "latex": "\\mathfrak{#0}",
+  "cat": "font",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "frak"
+  ],
+  "pkg": "amsfonts"
+ },
+ {
+  "id": "mathit",
+  "cmd": "mathit",
+  "latex": "\\mathit{#0}",
+  "cat": "font",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathllap",
+  "cmd": "mathllap",
+  "latex": "\\mathllap{#0}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "mathnormal",
+  "cmd": "mathnormal",
+  "latex": "\\mathnormal{#0}",
+  "cat": "font",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathring",
+  "cmd": "mathring",
+  "latex": "\\mathring{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathrm",
+  "cmd": "mathrm",
+  "latex": "\\mathrm{#0}",
+  "cat": "font",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathscr",
+  "cmd": "mathscr",
+  "latex": "\\mathscr{#0}",
+  "cat": "font",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathrsfs"
+ },
+ {
+  "id": "mathsf",
+  "cmd": "mathsf",
+  "latex": "\\mathsf{#0}",
+  "cat": "font",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mathtt",
+  "cmd": "mathtt",
+  "latex": "\\mathtt{#0}",
+  "cat": "font",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "max",
+  "cmd": "max",
+  "latex": "\\max",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "measeq",
+  "cmd": "measeq",
+  "latex": "\\measeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "measuredangle",
+  "cmd": "measuredangle",
+  "latex": "\\measuredangle",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "mho",
+  "cmd": "mho",
+  "latex": "\\mho",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "mid",
+  "cmd": "mid",
+  "latex": "\\mid",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "min",
+  "cmd": "min",
+  "latex": "\\min",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mod",
+  "cmd": "mod",
+  "latex": "\\mod",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "models",
+  "cmd": "models",
+  "latex": "\\models",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mp",
+  "cmd": "mp",
+  "latex": "\\mp",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "mu",
+  "cmd": "mu",
+  "latex": "\\mu",
+  "cat": "greek",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "multimap",
+  "cmd": "multimap",
+  "latex": "\\multimap",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "mVert",
+  "cmd": "mVert",
+  "latex": "\\mVert",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "nabla",
+  "cmd": "nabla",
+  "latex": "\\nabla",
+  "cat": "letter",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "梯度",
+   "gradient"
+  ]
+ },
+ {
+  "id": "natural",
+  "cmd": "natural",
+  "latex": "\\natural",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ncong",
+  "cmd": "ncong",
+  "latex": "\\ncong",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nearrow",
+  "cmd": "nearrow",
+  "latex": "\\nearrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "neg",
+  "cmd": "neg",
+  "latex": "\\neg",
+  "cat": "logic",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "lnot"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "逻辑非",
+   "logical not"
+  ]
+ },
+ {
+  "id": "neq",
+  "cmd": "neq",
+  "latex": "\\neq",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "ne"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "nexists",
+  "cmd": "nexists",
+  "latex": "\\nexists",
+  "cat": "logic",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ngeq",
+  "cmd": "ngeq",
+  "latex": "\\ngeq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ngeqq",
+  "cmd": "ngeqq",
+  "latex": "\\ngeqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ngeqslant",
+  "cmd": "ngeqslant",
+  "latex": "\\ngeqslant",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ngtr",
+  "cmd": "ngtr",
+  "latex": "\\ngtr",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ni",
+  "cmd": "ni",
+  "latex": "\\ni",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "owns"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "nicefrac",
+  "cmd": "nicefrac",
+  "latex": "\\nicefrac{#0}{#?}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "nleftarrow",
+  "cmd": "nleftarrow",
+  "latex": "\\nleftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nLeftarrow",
+  "cmd": "nLeftarrow",
+  "latex": "\\nLeftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nleftrightarrow",
+  "cmd": "nleftrightarrow",
+  "latex": "\\nleftrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nLeftrightarrow",
+  "cmd": "nLeftrightarrow",
+  "latex": "\\nLeftrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nleq",
+  "cmd": "nleq",
+  "latex": "\\nleq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nleqq",
+  "cmd": "nleqq",
+  "latex": "\\nleqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nleqslant",
+  "cmd": "nleqslant",
+  "latex": "\\nleqslant",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nless",
+  "cmd": "nless",
+  "latex": "\\nless",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nmid",
+  "cmd": "nmid",
+  "latex": "\\nmid",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "not",
+  "cmd": "not",
+  "latex": "\\not",
+  "cat": "logic",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "notin",
+  "cmd": "notin",
+  "latex": "\\notin",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "不属于"
+  ]
+ },
+ {
+  "id": "notni",
+  "cmd": "notni",
+  "latex": "\\notni",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nparallel",
+  "cmd": "nparallel",
+  "latex": "\\nparallel",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nprec",
+  "cmd": "nprec",
+  "latex": "\\nprec",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "npreceq",
+  "cmd": "npreceq",
+  "latex": "\\npreceq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nrightarrow",
+  "cmd": "nrightarrow",
+  "latex": "\\nrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nRightarrow",
+  "cmd": "nRightarrow",
+  "latex": "\\nRightarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nshortmid",
+  "cmd": "nshortmid",
+  "latex": "\\nshortmid",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nshortparallel",
+  "cmd": "nshortparallel",
+  "latex": "\\nshortparallel",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsim",
+  "cmd": "nsim",
+  "latex": "\\nsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsubset",
+  "cmd": "nsubset",
+  "latex": "\\nsubset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsubseteq",
+  "cmd": "nsubseteq",
+  "latex": "\\nsubseteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsubseteqq",
+  "cmd": "nsubseteqq",
+  "latex": "\\nsubseteqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsucc",
+  "cmd": "nsucc",
+  "latex": "\\nsucc",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsucceq",
+  "cmd": "nsucceq",
+  "latex": "\\nsucceq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsupset",
+  "cmd": "nsupset",
+  "latex": "\\nsupset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsupseteq",
+  "cmd": "nsupseteq",
+  "latex": "\\nsupseteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nsupseteqq",
+  "cmd": "nsupseteqq",
+  "latex": "\\nsupseteqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ntriangleleft",
+  "cmd": "ntriangleleft",
+  "latex": "\\ntriangleleft",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ntrianglelefteq",
+  "cmd": "ntrianglelefteq",
+  "latex": "\\ntrianglelefteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ntriangleright",
+  "cmd": "ntriangleright",
+  "latex": "\\ntriangleright",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "ntrianglerighteq",
+  "cmd": "ntrianglerighteq",
+  "latex": "\\ntrianglerighteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nu",
+  "cmd": "nu",
+  "latex": "\\nu",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "nvdash",
+  "cmd": "nvdash",
+  "latex": "\\nvdash",
+  "cat": "logic",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nvDash",
+  "cmd": "nvDash",
+  "latex": "\\nvDash",
+  "cat": "logic",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nVdash",
+  "cmd": "nVdash",
+  "latex": "\\nVdash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nVDash",
+  "cmd": "nVDash",
+  "latex": "\\nVDash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "nvrightarrow",
+  "cmd": "nvrightarrow",
+  "latex": "\\nvrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "nvrightarrowtail",
+  "cmd": "nvrightarrowtail",
+  "latex": "\\nvrightarrowtail",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "nvtwoheadrightarrow",
+  "cmd": "nvtwoheadrightarrow",
+  "latex": "\\nvtwoheadrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "nvtwoheadrightarrowtail",
+  "cmd": "nvtwoheadrightarrowtail",
+  "latex": "\\nvtwoheadrightarrowtail",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "nwarrow",
+  "cmd": "nwarrow",
+  "latex": "\\nwarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "odif",
+  "cmd": "odif",
+  "latex": "\\odif{#0}",
+  "cat": "calculus",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "odot",
+  "cmd": "odot",
+  "latex": "\\odot",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "oiiint",
+  "cmd": "oiiint",
+  "latex": "\\oiiint",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "oiint",
+  "cmd": "oiint",
+  "latex": "\\oiint",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "oint",
+  "cmd": "oint",
+  "latex": "\\oint",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ointctrclockwise",
+  "cmd": "ointctrclockwise",
+  "latex": "\\ointctrclockwise",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "omega",
+  "cmd": "omega",
+  "latex": "\\omega",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Omega",
+  "cmd": "Omega",
+  "latex": "\\Omega",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "omicron",
+  "cmd": "omicron",
+  "latex": "\\omicron",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "ominus",
+  "cmd": "ominus",
+  "latex": "\\ominus",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "operatorname",
+  "cmd": "operatorname",
+  "latex": "\\operatorname{#0}",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "oplus",
+  "cmd": "oplus",
+  "latex": "\\oplus",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "oslash",
+  "cmd": "oslash",
+  "latex": "\\oslash",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "otimes",
+  "cmd": "otimes",
+  "latex": "\\otimes",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "overarc",
+  "cmd": "overarc",
+  "latex": "\\overarc{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "overbrace",
+  "cmd": "overbrace",
+  "latex": "\\overbrace{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "overgroup",
+  "cmd": "overgroup",
+  "latex": "\\overgroup{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "overleftarrow",
+  "cmd": "overleftarrow",
+  "latex": "\\overleftarrow{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "overleftharpoon",
+  "cmd": "overleftharpoon",
+  "latex": "\\overleftharpoon{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "overleftrightarrow",
+  "cmd": "overleftrightarrow",
+  "latex": "\\overleftrightarrow{#0}",
+  "cat": "accent",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "overline",
+  "cmd": "overline",
+  "latex": "\\overline{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "overlinesegment",
+  "cmd": "overlinesegment",
+  "latex": "\\overlinesegment{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "overparen",
+  "cmd": "overparen",
+  "latex": "\\overparen{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "overrightarrow",
+  "cmd": "overrightarrow",
+  "latex": "\\overrightarrow{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "Overrightarrow"
+  ],
+  "pkg": "amsmath"
+ },
+ {
+  "id": "overrightharpoon",
+  "cmd": "overrightharpoon",
+  "latex": "\\overrightharpoon{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "overset",
+  "cmd": "overset",
+  "latex": "\\overset{#?}{#0}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "overunderset",
+  "cmd": "overunderset",
+  "latex": "\\overunderset{#?}{#?}{#0}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "parallel",
+  "cmd": "parallel",
+  "latex": "\\parallel",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "parallelogram",
+  "cmd": "parallelogram",
+  "latex": "\\parallelogram",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts"
+ },
+ {
+  "id": "partial",
+  "cmd": "partial",
+  "latex": "\\partial",
+  "cat": "letter",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "pdiff"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "perp",
+  "cmd": "perp",
+  "latex": "\\perp",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "phantom",
+  "cmd": "phantom",
+  "latex": "\\phantom{#0}",
+  "cat": "space",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "phase",
+  "cmd": "phase",
+  "latex": "\\phase",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "physics"
+ },
+ {
+  "id": "phi",
+  "cmd": "phi",
+  "latex": "\\phi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Phi",
+  "cmd": "Phi",
+  "latex": "\\Phi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "pi",
+  "cmd": "pi",
+  "latex": "\\pi",
+  "cat": "greek",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Pi",
+  "cmd": "Pi",
+  "latex": "\\Pi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "pitchfork",
+  "cmd": "pitchfork",
+  "latex": "\\pitchfork",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "plim",
+  "cmd": "plim",
+  "latex": "\\plim",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "pm",
+  "cmd": "pm",
+  "latex": "\\pm",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "pounds",
+  "cmd": "pounds",
+  "latex": "\\pounds",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Pr",
+  "cmd": "Pr",
+  "latex": "\\Pr",
+  "cat": "probability",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "prec",
+  "cmd": "prec",
+  "latex": "\\prec",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "precapprox",
+  "cmd": "precapprox",
+  "latex": "\\precapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "preccurlyeq",
+  "cmd": "preccurlyeq",
+  "latex": "\\preccurlyeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "preceq",
+  "cmd": "preceq",
+  "latex": "\\preceq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "precnapprox",
+  "cmd": "precnapprox",
+  "latex": "\\precnapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "precneqq",
+  "cmd": "precneqq",
+  "latex": "\\precneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "precnsim",
+  "cmd": "precnsim",
+  "latex": "\\precnsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "precsim",
+  "cmd": "precsim",
+  "latex": "\\precsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "prime",
+  "cmd": "prime",
+  "latex": "\\prime",
+  "cat": "misc",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "prod",
+  "cmd": "prod",
+  "latex": "\\prod",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "projlim",
+  "cmd": "projlim",
+  "latex": "\\projlim",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "propto",
+  "cmd": "propto",
+  "latex": "\\propto",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "varpropto"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "psi",
+  "cmd": "psi",
+  "latex": "\\psi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Psi",
+  "cmd": "Psi",
+  "latex": "\\Psi",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "pu",
+  "cmd": "pu",
+  "latex": "\\pu{#0}",
+  "cat": "chemistry",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mhchem"
+ },
+ {
+  "id": "qquad",
+  "cmd": "qquad",
+  "latex": "\\qquad",
+  "cat": "space",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "quad",
+  "cmd": "quad",
+  "latex": "\\quad",
+  "cat": "space",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "questeq",
+  "cmd": "questeq",
+  "latex": "\\questeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts"
+ },
+ {
+  "id": "rangle",
+  "cmd": "rangle",
+  "latex": "\\rangle",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "ratio",
+  "cmd": "ratio",
+  "latex": "\\ratio",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Rbag",
+  "cmd": "Rbag",
+  "latex": "\\Rbag",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "rbrace",
+  "cmd": "rbrace",
+  "latex": "\\rbrace",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rbrack",
+  "cmd": "rbrack",
+  "latex": "\\rbrack",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rceil",
+  "cmd": "rceil",
+  "latex": "\\rceil",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rD",
+  "cmd": "rD",
+  "latex": "\\rD",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "Re",
+  "cmd": "Re",
+  "latex": "\\Re",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "restriction",
+  "cmd": "restriction",
+  "latex": "\\restriction",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb",
+  "aliases": [
+   "upharpoonright"
+  ]
+ },
+ {
+  "id": "rfloor",
+  "cmd": "rfloor",
+  "latex": "\\rfloor",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rgroup",
+  "cmd": "rgroup",
+  "latex": "\\rgroup",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rhd",
+  "cmd": "rhd",
+  "latex": "\\rhd",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rho",
+  "cmd": "rho",
+  "latex": "\\rho",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rightarrow",
+  "cmd": "rightarrow",
+  "latex": "\\rightarrow",
+  "cat": "arrow",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "rarr",
+   "to"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "箭头",
+   "右箭头",
+   "arrow",
+   "right arrow"
+  ]
+ },
+ {
+  "id": "Rightarrow",
+  "cmd": "Rightarrow",
+  "latex": "\\Rightarrow",
+  "cat": "arrow",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "rArr"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "推出",
+   "implies"
+  ]
+ },
+ {
+  "id": "rightarrowtail",
+  "cmd": "rightarrowtail",
+  "latex": "\\rightarrowtail",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightarrowtriangle",
+  "cmd": "rightarrowtriangle",
+  "latex": "\\rightarrowtriangle",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "rightharpoondown",
+  "cmd": "rightharpoondown",
+  "latex": "\\rightharpoondown",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightharpoonup",
+  "cmd": "rightharpoonup",
+  "latex": "\\rightharpoonup",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightleftarrows",
+  "cmd": "rightleftarrows",
+  "latex": "\\rightleftarrows",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightleftharpoons",
+  "cmd": "rightleftharpoons",
+  "latex": "\\rightleftharpoons",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightrightarrows",
+  "cmd": "rightrightarrows",
+  "latex": "\\rightrightarrows",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rightslice",
+  "cmd": "rightslice",
+  "latex": "\\rightslice",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "rightthreetimes",
+  "cmd": "rightthreetimes",
+  "latex": "\\rightthreetimes",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "risingdotseq",
+  "cmd": "risingdotseq",
+  "latex": "\\risingdotseq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rmoustache",
+  "cmd": "rmoustache",
+  "latex": "\\rmoustache",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "roundimplies",
+  "cmd": "roundimplies",
+  "latex": "\\roundimplies",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "rparen",
+  "cmd": "rparen",
+  "latex": "\\rparen",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "rrbracket",
+  "cmd": "rrbracket",
+  "latex": "\\rrbracket",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "Rrightarrow",
+  "cmd": "Rrightarrow",
+  "latex": "\\Rrightarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Rsh",
+  "cmd": "Rsh",
+  "latex": "\\Rsh",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rtimes",
+  "cmd": "rtimes",
+  "latex": "\\rtimes",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "rule",
+  "cmd": "rule",
+  "latex": "\\rule{#0}{#?}",
+  "cat": "other",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "rvert",
+  "cmd": "rvert",
+  "latex": "\\rvert",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "rVert",
+  "cmd": "rVert",
+  "latex": "\\rVert",
+  "cat": "delimiter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "S",
+  "cmd": "S",
+  "latex": "\\S",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sampi",
+  "cmd": "sampi",
+  "latex": "\\sampi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts"
+ },
+ {
+  "id": "Sampi",
+  "cmd": "Sampi",
+  "latex": "\\Sampi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "txfonts"
+ },
+ {
+  "id": "scriptCapitalE",
+  "cmd": "scriptCapitalE",
+  "latex": "\\scriptCapitalE",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "scriptCapitalH",
+  "cmd": "scriptCapitalH",
+  "latex": "\\scriptCapitalH",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "scriptCapitalL",
+  "cmd": "scriptCapitalL",
+  "latex": "\\scriptCapitalL",
+  "cat": "letter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "searrow",
+  "cmd": "searrow",
+  "latex": "\\searrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "aliases": [
+   "rd"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "sec",
+  "cmd": "sec",
+  "latex": "\\sec",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "set",
+  "cmd": "set",
+  "latex": "\\set{#0}",
+  "cat": "set",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "braket",
+  "defaults": [
+   "集合",
+   "set"
+  ]
+ },
+ {
+  "id": "setminus",
+  "cmd": "setminus",
+  "latex": "\\setminus",
+  "cat": "set",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sh",
+  "cmd": "sh",
+  "latex": "\\sh",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "sharp",
+  "cmd": "sharp",
+  "latex": "\\sharp",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "shortmid",
+  "cmd": "shortmid",
+  "latex": "\\shortmid",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "shortparallel",
+  "cmd": "shortparallel",
+  "latex": "\\shortparallel",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "sigma",
+  "cmd": "sigma",
+  "latex": "\\sigma",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Sigma",
+  "cmd": "Sigma",
+  "latex": "\\Sigma",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sim",
+  "cmd": "sim",
+  "latex": "\\sim",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "simcolon",
+  "cmd": "simcolon",
+  "latex": "\\simcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "Simcolon",
+  "cmd": "Simcolon",
+  "latex": "\\Simcolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "simcoloncolon",
+  "cmd": "simcoloncolon",
+  "latex": "\\simcoloncolon",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "simeq",
+  "cmd": "simeq",
+  "latex": "\\simeq",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sin",
+  "cmd": "sin",
+  "latex": "\\sin",
+  "cat": "function",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sinh",
+  "cmd": "sinh",
+  "latex": "\\sinh",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "smallfrown",
+  "cmd": "smallfrown",
+  "latex": "\\smallfrown",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "smallint",
+  "cmd": "smallint",
+  "latex": "\\smallint",
+  "cat": "bigop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "smallsetminus",
+  "cmd": "smallsetminus",
+  "latex": "\\smallsetminus",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "smallsmile",
+  "cmd": "smallsmile",
+  "latex": "\\smallsmile",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "smile",
+  "cmd": "smile",
+  "latex": "\\smile",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "space",
+  "cmd": "space",
+  "latex": "\\space",
+  "cat": "space",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "spadesuit",
+  "cmd": "spadesuit",
+  "latex": "\\spadesuit",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sphericalangle",
+  "cmd": "sphericalangle",
+  "latex": "\\sphericalangle",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "sqcap",
+  "cmd": "sqcap",
+  "latex": "\\sqcap",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sqcup",
+  "cmd": "sqcup",
+  "latex": "\\sqcup",
+  "cat": "binop",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sqrt",
+  "cmd": "sqrt",
+  "latex": "\\sqrt{#0}",
+  "cat": "structure",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "根号",
+   "root"
+  ]
+ },
+ {
+  "id": "sqsubset",
+  "cmd": "sqsubset",
+  "latex": "\\sqsubset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "sqsubseteq",
+  "cmd": "sqsubseteq",
+  "latex": "\\sqsubseteq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sqsupset",
+  "cmd": "sqsupset",
+  "latex": "\\sqsupset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "sqsupseteq",
+  "cmd": "sqsupseteq",
+  "latex": "\\sqsupseteq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sslash",
+  "cmd": "sslash",
+  "latex": "\\sslash",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "stackbin",
+  "cmd": "stackbin",
+  "latex": "\\stackbin{#?}{#0}",
+  "cat": "structure",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "stackrel",
+  "cmd": "stackrel",
+  "latex": "\\stackrel{#?}{#0}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "star",
+  "cmd": "star",
+  "latex": "\\star",
+  "cat": "binop",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "subset",
+  "cmd": "subset",
+  "latex": "\\subset",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "sub"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "Subset",
+  "cmd": "Subset",
+  "latex": "\\Subset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "subseteq",
+  "cmd": "subseteq",
+  "latex": "\\subseteq",
+  "cat": "relation",
+  "prior": 4,
+  "src": "cmd",
+  "aliases": [
+   "sube"
+  ],
+  "pkg": "latex",
+  "defaults": [
+   "子集",
+   "subset"
+  ]
+ },
+ {
+  "id": "subseteqq",
+  "cmd": "subseteqq",
+  "latex": "\\subseteqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "subsetneq",
+  "cmd": "subsetneq",
+  "latex": "\\subsetneq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "subsetneqq",
+  "cmd": "subsetneqq",
+  "latex": "\\subsetneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succ",
+  "cmd": "succ",
+  "latex": "\\succ",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "succapprox",
+  "cmd": "succapprox",
+  "latex": "\\succapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succcurlyeq",
+  "cmd": "succcurlyeq",
+  "latex": "\\succcurlyeq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succeq",
+  "cmd": "succeq",
+  "latex": "\\succeq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "succnapprox",
+  "cmd": "succnapprox",
+  "latex": "\\succnapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succneqq",
+  "cmd": "succneqq",
+  "latex": "\\succneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succnsim",
+  "cmd": "succnsim",
+  "latex": "\\succnsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "succsim",
+  "cmd": "succsim",
+  "latex": "\\succsim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "sum",
+  "cmd": "sum",
+  "latex": "\\sum",
+  "cat": "bigop",
+  "prior": 5,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "sup",
+  "cmd": "sup",
+  "latex": "\\sup",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "supset",
+  "cmd": "supset",
+  "latex": "\\supset",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Supset",
+  "cmd": "Supset",
+  "latex": "\\Supset",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "supseteq",
+  "cmd": "supseteq",
+  "latex": "\\supseteq",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "supe"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "supseteqq",
+  "cmd": "supseteqq",
+  "latex": "\\supseteqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "supsetneq",
+  "cmd": "supsetneq",
+  "latex": "\\supsetneq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "supsetneqq",
+  "cmd": "supsetneqq",
+  "latex": "\\supsetneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "surd",
+  "cmd": "surd",
+  "latex": "\\surd",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "swarrow",
+  "cmd": "swarrow",
+  "latex": "\\swarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "talloblong",
+  "cmd": "talloblong",
+  "latex": "\\talloblong",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "tan",
+  "cmd": "tan",
+  "latex": "\\tan",
+  "cat": "function",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "tg"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "tanh",
+  "cmd": "tanh",
+  "latex": "\\tanh",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "tau",
+  "cmd": "tau",
+  "latex": "\\tau",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "tbinom",
+  "cmd": "tbinom",
+  "latex": "\\tbinom{#0}{#?}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "tfrac",
+  "cmd": "tfrac",
+  "latex": "\\tfrac{#0}{#?}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "therefore",
+  "cmd": "therefore",
+  "latex": "\\therefore",
+  "cat": "logic",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "theta",
+  "cmd": "theta",
+  "latex": "\\theta",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Theta",
+  "cmd": "Theta",
+  "latex": "\\Theta",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "thickapprox",
+  "cmd": "thickapprox",
+  "latex": "\\thickapprox",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "thicksim",
+  "cmd": "thicksim",
+  "latex": "\\thicksim",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "tilde",
+  "cmd": "tilde",
+  "latex": "\\tilde{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "times",
+  "cmd": "times",
+  "latex": "\\times",
+  "cat": "binop",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "top",
+  "cmd": "top",
+  "latex": "\\top",
+  "cat": "relation",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "triangle",
+  "cmd": "triangle",
+  "latex": "\\triangle",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "triangledown",
+  "cmd": "triangledown",
+  "latex": "\\triangledown",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "triangleleft",
+  "cmd": "triangleleft",
+  "latex": "\\triangleleft",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "trianglelefteq",
+  "cmd": "trianglelefteq",
+  "latex": "\\trianglelefteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "aliases": [
+   "unlhd"
+  ],
+  "pkg": "amssymb"
+ },
+ {
+  "id": "triangleq",
+  "cmd": "triangleq",
+  "latex": "\\triangleq",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "triangleright",
+  "cmd": "triangleright",
+  "latex": "\\triangleright",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "trianglerighteq",
+  "cmd": "trianglerighteq",
+  "latex": "\\trianglerighteq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "aliases": [
+   "unrhd"
+  ],
+  "pkg": "amssymb"
+ },
+ {
+  "id": "tripledash",
+  "cmd": "tripledash",
+  "latex": "\\tripledash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "twoheadleftarrow",
+  "cmd": "twoheadleftarrow",
+  "latex": "\\twoheadleftarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "twoheadrightarrow",
+  "cmd": "twoheadrightarrow",
+  "latex": "\\twoheadrightarrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "twoheadrightarrowtail",
+  "cmd": "twoheadrightarrowtail",
+  "latex": "\\twoheadrightarrowtail",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "ulcorner",
+  "cmd": "ulcorner",
+  "latex": "\\ulcorner",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "underarc",
+  "cmd": "underarc",
+  "latex": "\\underarc{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "underbrace",
+  "cmd": "underbrace",
+  "latex": "\\underbrace{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "undergroup",
+  "cmd": "undergroup",
+  "latex": "\\undergroup{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "underleftarrow",
+  "cmd": "underleftarrow",
+  "latex": "\\underleftarrow{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "underleftrightarrow",
+  "cmd": "underleftrightarrow",
+  "latex": "\\underleftrightarrow{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "underline",
+  "cmd": "underline",
+  "latex": "\\underline{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "underlinesegment",
+  "cmd": "underlinesegment",
+  "latex": "\\underlinesegment{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "underparen",
+  "cmd": "underparen",
+  "latex": "\\underparen{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "underrightarrow",
+  "cmd": "underrightarrow",
+  "latex": "\\underrightarrow{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "underset",
+  "cmd": "underset",
+  "latex": "\\underset{#?}{#0}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "uparrow",
+  "cmd": "uparrow",
+  "latex": "\\uparrow",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "uarr"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "Uparrow",
+  "cmd": "Uparrow",
+  "latex": "\\Uparrow",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "updownarrow",
+  "cmd": "updownarrow",
+  "latex": "\\updownarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Updownarrow",
+  "cmd": "Updownarrow",
+  "latex": "\\Updownarrow",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "upharpoonleft",
+  "cmd": "upharpoonleft",
+  "latex": "\\upharpoonleft",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "uplus",
+  "cmd": "uplus",
+  "latex": "\\uplus",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "upshape",
+  "cmd": "upshape",
+  "latex": "\\upshape",
+  "cat": "font",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "upsilon",
+  "cmd": "upsilon",
+  "latex": "\\upsilon",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Upsilon",
+  "cmd": "Upsilon",
+  "latex": "\\Upsilon",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "upuparrows",
+  "cmd": "upuparrows",
+  "latex": "\\upuparrows",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "urcorner",
+  "cmd": "urcorner",
+  "latex": "\\urcorner",
+  "cat": "delimiter",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "utilde",
+  "cmd": "utilde",
+  "latex": "\\utilde{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varDelta",
+  "cmd": "varDelta",
+  "latex": "\\varDelta",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varepsilon",
+  "cmd": "varepsilon",
+  "latex": "\\varepsilon",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varinjlim",
+  "cmd": "varinjlim",
+  "latex": "\\varinjlim",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varkappa",
+  "cmd": "varkappa",
+  "latex": "\\varkappa",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varLambda",
+  "cmd": "varLambda",
+  "latex": "\\varLambda",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varliminf",
+  "cmd": "varliminf",
+  "latex": "\\varliminf",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varlimsup",
+  "cmd": "varlimsup",
+  "latex": "\\varlimsup",
+  "cat": "function",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varnothing",
+  "cmd": "varnothing",
+  "latex": "\\varnothing",
+  "cat": "set",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varointclockwise",
+  "cmd": "varointclockwise",
+  "latex": "\\varointclockwise",
+  "cat": "bigop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "esint"
+ },
+ {
+  "id": "varOmega",
+  "cmd": "varOmega",
+  "latex": "\\varOmega",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varphi",
+  "cmd": "varphi",
+  "latex": "\\varphi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varPhi",
+  "cmd": "varPhi",
+  "latex": "\\varPhi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varpi",
+  "cmd": "varpi",
+  "latex": "\\varpi",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varPi",
+  "cmd": "varPi",
+  "latex": "\\varPi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varprojlim",
+  "cmd": "varprojlim",
+  "latex": "\\varprojlim",
+  "cat": "function",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varPsi",
+  "cmd": "varPsi",
+  "latex": "\\varPsi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varrho",
+  "cmd": "varrho",
+  "latex": "\\varrho",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varsigma",
+  "cmd": "varsigma",
+  "latex": "\\varsigma",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varSigma",
+  "cmd": "varSigma",
+  "latex": "\\varSigma",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varsubsetneq",
+  "cmd": "varsubsetneq",
+  "latex": "\\varsubsetneq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varsubsetneqq",
+  "cmd": "varsubsetneqq",
+  "latex": "\\varsubsetneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varsupsetneq",
+  "cmd": "varsupsetneq",
+  "latex": "\\varsupsetneq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varsupsetneqq",
+  "cmd": "varsupsetneqq",
+  "latex": "\\varsupsetneqq",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "vartheta",
+  "cmd": "vartheta",
+  "latex": "\\vartheta",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "varTheta",
+  "cmd": "varTheta",
+  "latex": "\\varTheta",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "vartriangle",
+  "cmd": "vartriangle",
+  "latex": "\\vartriangle",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "vartriangleleft",
+  "cmd": "vartriangleleft",
+  "latex": "\\vartriangleleft",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "vartriangleright",
+  "cmd": "vartriangleright",
+  "latex": "\\vartriangleright",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "varUpsilon",
+  "cmd": "varUpsilon",
+  "latex": "\\varUpsilon",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "varXi",
+  "cmd": "varXi",
+  "latex": "\\varXi",
+  "cat": "greek",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "vcentcolon",
+  "cmd": "vcentcolon",
+  "latex": "\\vcentcolon",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "vdash",
+  "cmd": "vdash",
+  "latex": "\\vdash",
+  "cat": "logic",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "vDash",
+  "cmd": "vDash",
+  "latex": "\\vDash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Vdash",
+  "cmd": "Vdash",
+  "latex": "\\Vdash",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "vdots",
+  "cmd": "vdots",
+  "latex": "\\vdots",
+  "cat": "misc",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "vec",
+  "cmd": "vec",
+  "latex": "\\vec{#0}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex",
+  "defaults": [
+   "向量",
+   "vector"
+  ]
+ },
+ {
+  "id": "vee",
+  "cmd": "vee",
+  "latex": "\\vee",
+  "cat": "logic",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "lor"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "veebar",
+  "cmd": "veebar",
+  "latex": "\\veebar",
+  "cat": "logic",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "vert",
+  "cmd": "vert",
+  "latex": "\\vert",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "mvert"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "Vert",
+  "cmd": "Vert",
+  "latex": "\\Vert",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "vphantom",
+  "cmd": "vphantom",
+  "latex": "\\vphantom{#0}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Vvdash",
+  "cmd": "Vvdash",
+  "latex": "\\Vvdash",
+  "cat": "relation",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "wedge",
+  "cmd": "wedge",
+  "latex": "\\wedge",
+  "cat": "logic",
+  "prior": 3,
+  "src": "cmd",
+  "aliases": [
+   "land"
+  ],
+  "pkg": "latex"
+ },
+ {
+  "id": "widecheck",
+  "cmd": "widecheck",
+  "latex": "\\widecheck{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "widehat",
+  "cmd": "widehat",
+  "latex": "\\widehat{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "wideparen",
+  "cmd": "wideparen",
+  "latex": "\\wideparen{#0}",
+  "cat": "accent",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathlive"
+ },
+ {
+  "id": "widetilde",
+  "cmd": "widetilde",
+  "latex": "\\widetilde{#0}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "wp",
+  "cmd": "wp",
+  "latex": "\\wp",
+  "cat": "letter",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "wr",
+  "cmd": "wr",
+  "latex": "\\wr",
+  "cat": "binop",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "xcancel",
+  "cmd": "xcancel",
+  "latex": "\\xcancel{#0}",
+  "cat": "misc",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "cancel"
+ },
+ {
+  "id": "xhookleftarrow",
+  "cmd": "xhookleftarrow",
+  "latex": "\\xhookleftarrow{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xhookrightarrow",
+  "cmd": "xhookrightarrow",
+  "latex": "\\xhookrightarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xi",
+  "cmd": "xi",
+  "latex": "\\xi",
+  "cat": "greek",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "Xi",
+  "cmd": "Xi",
+  "latex": "\\Xi",
+  "cat": "greek",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "xleftarrow",
+  "cmd": "xleftarrow",
+  "latex": "\\xleftarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "amsmath"
+ },
+ {
+  "id": "xLeftarrow",
+  "cmd": "xLeftarrow",
+  "latex": "\\xLeftarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xleftharpoondown",
+  "cmd": "xleftharpoondown",
+  "latex": "\\xleftharpoondown{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xleftharpoonup",
+  "cmd": "xleftharpoonup",
+  "latex": "\\xleftharpoonup{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xleftrightarrow",
+  "cmd": "xleftrightarrow",
+  "latex": "\\xleftrightarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xLeftrightarrow",
+  "cmd": "xLeftrightarrow",
+  "latex": "\\xLeftrightarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xleftrightarrows",
+  "cmd": "xleftrightarrows",
+  "latex": "\\xleftrightarrows{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xleftrightharpoons",
+  "cmd": "xleftrightharpoons",
+  "latex": "\\xleftrightharpoons{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xLeftrightharpoons",
+  "cmd": "xLeftrightharpoons",
+  "latex": "\\xLeftrightharpoons{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xlongequal",
+  "cmd": "xlongequal",
+  "latex": "\\xlongequal{#?}",
+  "cat": "relation",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xmapsto",
+  "cmd": "xmapsto",
+  "latex": "\\xmapsto{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xrightarrow",
+  "cmd": "xrightarrow",
+  "latex": "\\xrightarrow{#?}",
+  "cat": "arrow",
+  "prior": 4,
+  "src": "cmd",
+  "pkg": "amsmath",
+  "defaults": [
+   "长箭头",
+   "long arrow"
+  ]
+ },
+ {
+  "id": "xRightarrow",
+  "cmd": "xRightarrow",
+  "latex": "\\xRightarrow{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xrightharpoondown",
+  "cmd": "xrightharpoondown",
+  "latex": "\\xrightharpoondown{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xrightharpoonup",
+  "cmd": "xrightharpoonup",
+  "latex": "\\xrightharpoonup{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xrightleftharpoons",
+  "cmd": "xrightleftharpoons",
+  "latex": "\\xrightleftharpoons{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xRightleftharpoons",
+  "cmd": "xRightleftharpoons",
+  "latex": "\\xRightleftharpoons{#?}",
+  "cat": "arrow",
+  "prior": 2,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xtofrom",
+  "cmd": "xtofrom",
+  "latex": "\\xtofrom{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xtwoheadleftarrow",
+  "cmd": "xtwoheadleftarrow",
+  "latex": "\\xtwoheadleftarrow{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "xtwoheadrightarrow",
+  "cmd": "xtwoheadrightarrow",
+  "latex": "\\xtwoheadrightarrow{#?}",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "mathtools"
+ },
+ {
+  "id": "yen",
+  "cmd": "yen",
+  "latex": "\\yen",
+  "cat": "misc",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "amssymb"
+ },
+ {
+  "id": "Yup",
+  "cmd": "Yup",
+  "latex": "\\Yup",
+  "cat": "arrow",
+  "prior": 1,
+  "src": "cmd",
+  "pkg": "stmaryrd"
+ },
+ {
+  "id": "zeta",
+  "cmd": "zeta",
+  "latex": "\\zeta",
+  "cat": "greek",
+  "prior": 3,
+  "src": "cmd",
+  "pkg": "latex"
+ },
+ {
+  "id": "s:superscript-square",
+  "latex": "#@^{2}",
+  "cat": "script",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "平方",
+   "squared"
+  ]
+ },
+ {
+  "id": "s:superscript-cube",
+  "latex": "#@^{3}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "立方",
+   "cubed"
+  ]
+ },
+ {
+  "id": "s:superscript",
+  "latex": "#@^{#?}",
+  "cat": "script",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "上标",
+   "superscript"
+  ]
+ },
+ {
+  "id": "s:subscript",
+  "latex": "#@_{#?}",
+  "cat": "script",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "下标",
+   "subscript"
+  ]
+ },
+ {
+  "id": "s:sub-superscript",
+  "latex": "#@_{#?}^{#?}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "上下标",
+   "sub and superscript"
+  ]
+ },
+ {
+  "id": "s:inverse",
+  "latex": "#@^{-1}",
+  "cat": "script",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "逆",
+   "inverse"
+  ]
+ },
+ {
+  "id": "s:transpose-top",
+  "latex": "#@^{\\top}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:transpose-t",
+  "latex": "#@^{T}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:conjugate-transpose-dagger",
+  "latex": "#@^{\\dagger}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:conjugate-transpose-h",
+  "latex": "#@^{\\mathsf{H}}",
+  "cat": "script",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:star-superscript",
+  "latex": "#@^{*}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:complement",
+  "latex": "#@^{c}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:derivative-prime",
+  "latex": "#@'",
+  "cat": "script",
+  "prior": 5,
+  "src": "structure"
+ },
+ {
+  "id": "s:derivative-double-prime",
+  "latex": "#@''",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:derivative-nth",
+  "latex": "#@^{(#?)}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:cube-root",
+  "latex": "\\sqrt[3]{#0}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "立方根",
+   "cube root"
+  ]
+ },
+ {
+  "id": "s:nth-root",
+  "latex": "\\sqrt[#?]{#0}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "n次方根",
+   "nth root"
+  ]
+ },
+ {
+  "id": "s:parentheses",
+  "latex": "\\left( #0 \\right)",
+  "cat": "delimiter",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "括号",
+   "圆括号",
+   "bracket"
+  ]
+ },
+ {
+  "id": "s:square-brackets",
+  "latex": "\\left[ #0 \\right]",
+  "cat": "delimiter",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "方括号",
+   "square bracket"
+  ]
+ },
+ {
+  "id": "s:braces",
+  "latex": "\\left\\{ #0 \\right\\}",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "花括号",
+   "braces"
+  ]
+ },
+ {
+  "id": "s:angle-brackets",
+  "latex": "\\left\\langle #0 \\right\\rangle",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "尖括号",
+   "angle bracket"
+  ]
+ },
+ {
+  "id": "s:absolute-value",
+  "latex": "\\left| #0 \\right|",
+  "cat": "delimiter",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "绝对值",
+   "absolute value"
+  ]
+ },
+ {
+  "id": "s:norm",
+  "latex": "\\left\\| #0 \\right\\|",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "范数",
+   "norm"
+  ]
+ },
+ {
+  "id": "s:floor",
+  "latex": "\\left\\lfloor #0 \\right\\rfloor",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "向下取整"
+  ]
+ },
+ {
+  "id": "s:ceiling",
+  "latex": "\\left\\lceil #0 \\right\\rceil",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "向上取整"
+  ]
+ },
+ {
+  "id": "s:inner-product",
+  "latex": "\\left\\langle #0, #? \\right\\rangle",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "内积",
+   "inner product"
+  ]
+ },
+ {
+  "id": "s:closed-interval",
+  "latex": "\\left[ #0, #? \\right]",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "闭区间"
+  ]
+ },
+ {
+  "id": "s:open-interval",
+  "latex": "\\left( #0, #? \\right)",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "开区间"
+  ]
+ },
+ {
+  "id": "s:bra",
+  "latex": "\\left\\langle #0 \\right|",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:ket",
+  "latex": "\\left| #0 \\right\\rangle",
+  "cat": "delimiter",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:underbrace",
+  "latex": "\\underbrace{#0}_{#?}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:overbrace",
+  "latex": "\\overbrace{#0}^{#?}",
+  "cat": "accent",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:overset-equals",
+  "latex": "\\overset{#?}{=}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:underset-equals",
+  "latex": "\\underset{#?}{=}",
+  "cat": "structure",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:arrow-overset",
+  "latex": "\\overset{#?}{\\longrightarrow}",
+  "cat": "arrow",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:defined-as",
+  "latex": "#0 := #?",
+  "cat": "relation",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:definition-overset",
+  "latex": "#0 \\overset{\\mathrm{def}}{=} #?",
+  "cat": "relation",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-leibniz-d",
+  "latex": "\\frac{\\mathrm{d}#0}{\\mathrm{d}#?}",
+  "cat": "calculus",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "导数",
+   "derivative"
+  ]
+ },
+ {
+  "id": "s:deriv-leibniz-plain",
+  "latex": "\\frac{d#0}{d#?}",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-operator-d",
+  "latex": "\\frac{\\mathrm{d}}{\\mathrm{d}#0}",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-operator-plain",
+  "latex": "\\frac{d}{d#0}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-second-d",
+  "latex": "\\frac{\\mathrm{d}^{2}#0}{\\mathrm{d}#?^{2}}",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "二阶导数",
+   "second derivative"
+  ]
+ },
+ {
+  "id": "s:deriv-second-plain",
+  "latex": "\\frac{d^{2}#0}{d#?^{2}}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-nth-d",
+  "latex": "\\frac{\\mathrm{d}^{#?}#0}{\\mathrm{d}#?^{#?}}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "n阶导数",
+   "nth derivative"
+  ]
+ },
+ {
+  "id": "s:deriv-partial",
+  "latex": "\\frac{\\partial #0}{\\partial #?}",
+  "cat": "calculus",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "偏导",
+   "partial derivative"
+  ]
+ },
+ {
+  "id": "s:deriv-partial-operator",
+  "latex": "\\frac{\\partial}{\\partial #0}",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-partial-second",
+  "latex": "\\frac{\\partial^{2}#0}{\\partial #?^{2}}",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "二阶偏导",
+   "second partial derivative"
+  ]
+ },
+ {
+  "id": "s:deriv-partial-mixed",
+  "latex": "\\frac{\\partial^{2}#0}{\\partial #? \\partial #?}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-partial-nth",
+  "latex": "\\frac{\\partial^{#?}#0}{\\partial #?^{#?}}",
+  "cat": "calculus",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:deriv-partial-subscript",
+  "latex": "#0_{#?}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:differential-d",
+  "latex": "\\mathrm{d}#0",
+  "cat": "calculus",
+  "prior": 5,
+  "src": "structure",
+  "aliases": [
+   "differentialD"
+  ],
+  "defaults": [
+   "微分",
+   "differential"
+  ]
+ },
+ {
+  "id": "s:differential-plain",
+  "latex": "d#0",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:integral-indefinite",
+  "latex": "\\int #0 \\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "不定积分",
+   "indefinite integral"
+  ]
+ },
+ {
+  "id": "s:integral-definite",
+  "latex": "\\int_{#?}^{#?} #0 \\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "定积分",
+   "definite integral"
+  ]
+ },
+ {
+  "id": "s:integral-definite-plain",
+  "latex": "\\int_{#?}^{#?} #0 \\,d#?",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:integral-double",
+  "latex": "\\iint_{#?} #0 \\,\\mathrm{d}#?\\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "二重积分",
+   "double integral"
+  ]
+ },
+ {
+  "id": "s:integral-triple",
+  "latex": "\\iiint_{#?} #0 \\,\\mathrm{d}#?\\,\\mathrm{d}#?\\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "三重积分",
+   "triple integral"
+  ]
+ },
+ {
+  "id": "s:integral-contour",
+  "latex": "\\oint_{#?} #0 \\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "环路积分",
+   "contour integral"
+  ]
+ },
+ {
+  "id": "s:integral-line",
+  "latex": "\\int_{#?} #0 \\,\\mathrm{d}#?",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "曲线积分",
+   "line integral"
+  ]
+ },
+ {
+  "id": "s:integral-surface",
+  "latex": "\\iint_{#?} #0 \\,\\mathrm{d}S",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "曲面积分",
+   "surface integral"
+  ]
+ },
+ {
+  "id": "s:limit",
+  "latex": "\\lim_{#? \\to #?} #0",
+  "cat": "calculus",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "极限",
+   "limit"
+  ]
+ },
+ {
+  "id": "s:limit-infinity",
+  "latex": "\\lim_{#? \\to \\infty} #0",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:limit-left",
+  "latex": "\\lim_{#? \\to #?^{-}} #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "左极限",
+   "left limit"
+  ]
+ },
+ {
+  "id": "s:limit-right",
+  "latex": "\\lim_{#? \\to #?^{+}} #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "右极限",
+   "right limit"
+  ]
+ },
+ {
+  "id": "s:limsup",
+  "latex": "\\limsup_{#? \\to #?} #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:liminf",
+  "latex": "\\liminf_{#? \\to #?} #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:sum-bounds",
+  "latex": "\\sum_{#?=#?}^{#?} #0",
+  "cat": "bigop",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "求和",
+   "summation"
+  ]
+ },
+ {
+  "id": "s:sum-from",
+  "latex": "\\sum_{#?=#?} #0",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:sum-over",
+  "latex": "\\sum_{#?} #0",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:product-bounds",
+  "latex": "\\prod_{#?=#?}^{#?} #0",
+  "cat": "bigop",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "连乘",
+   "product notation"
+  ]
+ },
+ {
+  "id": "s:product-from",
+  "latex": "\\prod_{#?=#?} #0",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:bigcup-bounds",
+  "latex": "\\bigcup_{#?=#?}^{#?} #0",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:bigcap-bounds",
+  "latex": "\\bigcap_{#?=#?}^{#?} #0",
+  "cat": "bigop",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:eval-bar",
+  "latex": "\\left.#0\\right|_{#?}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:eval-bar-at",
+  "latex": "\\left.#0\\right|_{#?=#?}",
+  "cat": "structure",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:derivative-at-point",
+  "latex": "\\left.\\frac{\\mathrm{d}#0}{\\mathrm{d}#?}\\right|_{#?}",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:divergence",
+  "latex": "\\nabla \\cdot #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "散度",
+   "divergence"
+  ]
+ },
+ {
+  "id": "s:curl",
+  "latex": "\\nabla \\times #0",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "旋度",
+   "curl"
+  ]
+ },
+ {
+  "id": "s:laplacian-nabla",
+  "latex": "\\nabla^{2} #0",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "拉普拉斯",
+   "laplacian"
+  ]
+ },
+ {
+  "id": "s:big-o",
+  "latex": "\\mathcal{O}\\left(#0\\right)",
+  "cat": "calculus",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:little-o",
+  "latex": "o\\left(#0\\right)",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:big-theta",
+  "latex": "\\Theta\\left(#0\\right)",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:big-omega",
+  "latex": "\\Omega\\left(#0\\right)",
+  "cat": "calculus",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:pmatrix-2x2",
+  "latex": "\\begin{pmatrix} #? & #? \\\\ #? & #? \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "矩阵",
+   "方阵",
+   "matrix"
+  ]
+ },
+ {
+  "id": "s:bmatrix-2x2",
+  "latex": "\\begin{bmatrix} #? & #? \\\\ #? & #? \\end{bmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:vmatrix-2x2",
+  "latex": "\\begin{vmatrix} #? & #? \\\\ #? & #? \\end{vmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "行列式",
+   "determinant"
+  ]
+ },
+ {
+  "id": "s:curly-bmatrix-2x2",
+  "latex": "\\begin{Bmatrix} #? & #? \\\\ #? & #? \\end{Bmatrix}",
+  "cat": "matrix",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:double-bar-vmatrix-2x2",
+  "latex": "\\begin{Vmatrix} #? & #? \\\\ #? & #? \\end{Vmatrix}",
+  "cat": "matrix",
+  "prior": 1,
+  "src": "structure"
+ },
+ {
+  "id": "s:smallmatrix-2x2",
+  "latex": "\\begin{smallmatrix} #? & #? \\\\ #? & #? \\end{smallmatrix}",
+  "cat": "matrix",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:pmatrix-ellipsis-3x3",
+  "latex": "\\begin{pmatrix} #? & \\cdots & #? \\\\ \\vdots & \\ddots & \\vdots \\\\ #? & \\cdots & #? \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:plain-matrix-2x2",
+  "latex": "\\begin{matrix} #? & #? \\\\ #? & #? \\end{matrix}",
+  "cat": "matrix",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:column-vector-pmatrix",
+  "latex": "\\begin{pmatrix} #? \\\\ #? \\\\ #? \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "列向量",
+   "column vector"
+  ]
+ },
+ {
+  "id": "s:column-vector-bmatrix",
+  "latex": "\\begin{bmatrix} #? \\\\ #? \\\\ #? \\end{bmatrix}",
+  "cat": "matrix",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:row-vector-pmatrix",
+  "latex": "\\begin{pmatrix} #? & #? & #? \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "行向量",
+   "row vector"
+  ]
+ },
+ {
+  "id": "s:identity-matrix-2x2",
+  "latex": "\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "单位矩阵",
+   "identity matrix"
+  ]
+ },
+ {
+  "id": "s:diagonal-matrix-3x3",
+  "latex": "\\begin{pmatrix} #? & & \\\\ & \\ddots & \\\\ & & #? \\end{pmatrix}",
+  "cat": "matrix",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "对角矩阵",
+   "diagonal matrix"
+  ]
+ },
+ {
+  "id": "s:augmented-matrix",
+  "latex": "\\left[\\begin{array}{cc|c} #? & #? & #? \\\\ #? & #? & #? \\end{array}\\right]",
+  "cat": "matrix",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "增广矩阵",
+   "augmented matrix"
+  ]
+ },
+ {
+  "id": "s:cases-two-branches",
+  "latex": "\\begin{cases} #? & #? \\\\ #? & #? \\end{cases}",
+  "cat": "environment",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "分段函数",
+   "piecewise"
+  ]
+ },
+ {
+  "id": "s:cases-system-two",
+  "latex": "\\begin{cases} #? &= #? \\\\ #? &= #? \\end{cases}",
+  "cat": "environment",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "方程组",
+   "system of equations"
+  ]
+ },
+ {
+  "id": "s:dcases-two-branches",
+  "latex": "\\begin{dcases} #? & #? \\\\ #? & #? \\end{dcases}",
+  "cat": "environment",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:rcases-two-branches",
+  "latex": "\\begin{rcases} #? & #? \\\\ #? & #? \\end{rcases}",
+  "cat": "environment",
+  "prior": 1,
+  "src": "structure"
+ },
+ {
+  "id": "s:aligned-equals",
+  "latex": "\\begin{aligned} #? &= #? \\\\ &= #? \\end{aligned}",
+  "cat": "environment",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "对齐",
+   "aligned equations"
+  ]
+ },
+ {
+  "id": "s:aligned-lines",
+  "latex": "\\begin{aligned} &#? \\\\ &#? \\end{aligned}",
+  "cat": "environment",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:gather-lines",
+  "latex": "\\begin{gather} #? \\\\ #? \\end{gather}",
+  "cat": "environment",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:gathered-lines",
+  "latex": "\\begin{gathered} #? \\\\ #? \\end{gathered}",
+  "cat": "environment",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:split-equals",
+  "latex": "\\begin{split} #? &= #? \\\\ &= #? \\end{split}",
+  "cat": "environment",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:multline-lines",
+  "latex": "\\begin{multline} #? \\\\ #? \\end{multline}",
+  "cat": "environment",
+  "prior": 2,
+  "src": "structure"
+ },
+ {
+  "id": "s:array-two-columns",
+  "latex": "\\begin{array}{cc} #? & #? \\\\ #? & #? \\end{array}",
+  "cat": "environment",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:equation-environment",
+  "latex": "\\begin{equation} #? \\end{equation}",
+  "cat": "environment",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:hat-mathbf-unit-vector",
+  "latex": "\\hat{\\mathbf{#0}}",
+  "cat": "accent",
+  "prior": 3,
+  "src": "structure"
+ },
+ {
+  "id": "s:dot-product",
+  "latex": "\\mathbf{#0} \\cdot \\mathbf{#?}",
+  "cat": "binop",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "点积",
+   "dot product"
+  ]
+ },
+ {
+  "id": "s:cross-product",
+  "latex": "\\mathbf{#0} \\times \\mathbf{#?}",
+  "cat": "binop",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "叉乘",
+   "cross product"
+  ]
+ },
+ {
+  "id": "s:trace-operator",
+  "latex": "\\operatorname{tr}\\left(#0\\right)",
+  "cat": "function",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "迹",
+   "trace"
+  ]
+ },
+ {
+  "id": "s:rank-operator",
+  "latex": "\\operatorname{rank}\\left(#0\\right)",
+  "cat": "function",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "秩",
+   "rank"
+  ]
+ },
+ {
+  "id": "s:det-operator",
+  "latex": "\\det\\left(#0\\right)",
+  "cat": "function",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:transpose-superscript",
+  "latex": "#@^{\\mathrm{T}}",
+  "cat": "script",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "转置",
+   "transpose"
+  ]
+ },
+ {
+  "id": "s:conjugate-transpose",
+  "latex": "#@^{\\mathrm{H}}",
+  "cat": "script",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "共轭转置",
+   "conjugate transpose"
+  ]
+ },
+ {
+  "id": "s:expectation-bracket",
+  "latex": "\\mathbb{E}\\left[#0\\right]",
+  "cat": "probability",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "期望",
+   "expectation"
+  ]
+ },
+ {
+  "id": "s:expectation-paren",
+  "latex": "\\mathbb{E}\\left(#0\\right)",
+  "cat": "probability",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:variance-operatorname",
+  "latex": "\\operatorname{Var}\\left(#0\\right)",
+  "cat": "probability",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "方差",
+   "variance"
+  ]
+ },
+ {
+  "id": "s:covariance",
+  "latex": "\\operatorname{Cov}\\left(#0, #?\\right)",
+  "cat": "probability",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "协方差",
+   "covariance"
+  ]
+ },
+ {
+  "id": "s:probability",
+  "latex": "P\\left(#0\\right)",
+  "cat": "probability",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "概率",
+   "probability"
+  ]
+ },
+ {
+  "id": "s:conditional-probability",
+  "latex": "P\\left(#0 \\mid #?\\right)",
+  "cat": "probability",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "条件概率",
+   "conditional probability"
+  ]
+ },
+ {
+  "id": "s:normal-distribution",
+  "latex": "\\mathcal{N}\\left(#0, #?\\right)",
+  "cat": "probability",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "正态分布",
+   "normal distribution"
+  ]
+ },
+ {
+  "id": "s:combination-c",
+  "latex": "C_{#0}^{#?}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "组合数",
+   "combination"
+  ]
+ },
+ {
+  "id": "s:permutation-a",
+  "latex": "A_{#0}^{#?}",
+  "cat": "structure",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "排列数",
+   "permutation"
+  ]
+ },
+ {
+  "id": "s:factorial-postfix",
+  "latex": "#@!",
+  "cat": "structure",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "阶乘",
+   "factorial"
+  ]
+ },
+ {
+  "id": "s:set-builder",
+  "latex": "\\left\\{ #0 \\mid #? \\right\\}",
+  "cat": "set",
+  "prior": 5,
+  "src": "structure",
+  "defaults": [
+   "集合描述法",
+   "set builder"
+  ]
+ },
+ {
+  "id": "s:real-set",
+  "latex": "\\mathbb{R}",
+  "cat": "set",
+  "prior": 5,
+  "src": "structure",
+  "aliases": [
+   "doubleStruckCapitalR",
+   "R"
+  ]
+ },
+ {
+  "id": "s:natural-set",
+  "latex": "\\mathbb{N}",
+  "cat": "set",
+  "prior": 5,
+  "src": "structure",
+  "aliases": [
+   "doubleStruckCapitalN",
+   "N"
+  ]
+ },
+ {
+  "id": "s:integer-set",
+  "latex": "\\mathbb{Z}",
+  "cat": "set",
+  "prior": 5,
+  "src": "structure",
+  "aliases": [
+   "doubleStruckCapitalZ",
+   "Z"
+  ]
+ },
+ {
+  "id": "s:rational-set",
+  "latex": "\\mathbb{Q}",
+  "cat": "set",
+  "prior": 4,
+  "src": "structure",
+  "aliases": [
+   "doubleStruckCapitalQ",
+   "Q"
+  ]
+ },
+ {
+  "id": "s:complex-set",
+  "latex": "\\mathbb{C}",
+  "cat": "set",
+  "prior": 4,
+  "src": "structure",
+  "aliases": [
+   "C"
+  ]
+ },
+ {
+  "id": "s:real-power",
+  "latex": "\\mathbb{R}^{#0}",
+  "cat": "set",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:power-set",
+  "latex": "\\mathcal{P}\\left(#0\\right)",
+  "cat": "set",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "幂集",
+   "power set"
+  ]
+ },
+ {
+  "id": "s:congruence-mod",
+  "latex": "#0 \\equiv #? \\pmod{#?}",
+  "cat": "relation",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "同余",
+   "congruence"
+  ]
+ },
+ {
+  "id": "s:gcd",
+  "latex": "\\gcd\\left(#0, #?\\right)",
+  "cat": "function",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "最大公约数",
+   "gcd"
+  ]
+ },
+ {
+  "id": "s:forall-in",
+  "latex": "\\forall #0 \\in #?",
+  "cat": "logic",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "任意",
+   "for all"
+  ]
+ },
+ {
+  "id": "s:exists-in",
+  "latex": "\\exists #0 \\in #?",
+  "cat": "logic",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "存在"
+  ]
+ },
+ {
+  "id": "s:logical-and",
+  "latex": "#0 \\land #?",
+  "cat": "logic",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "逻辑与",
+   "logical and"
+  ]
+ },
+ {
+  "id": "s:logical-or",
+  "latex": "#0 \\lor #?",
+  "cat": "logic",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "逻辑或",
+   "logical or"
+  ]
+ },
+ {
+  "id": "s:mapping",
+  "latex": "#0\\colon #? \\to #?",
+  "cat": "function",
+  "prior": 4,
+  "src": "structure",
+  "defaults": [
+   "映射",
+   "mapping"
+  ]
+ },
+ {
+  "id": "s:braket",
+  "latex": "\\left\\langle #0 \\mid #? \\right\\rangle",
+  "cat": "delimiter",
+  "prior": 4,
+  "src": "structure"
+ },
+ {
+  "id": "s:unit-suffix",
+  "latex": "#0\\,\\mathrm{#?}",
+  "cat": "other",
+  "prior": 3,
+  "src": "structure",
+  "defaults": [
+   "单位",
+   "unit"
+  ]
+ },
+ {
+  "id": "c:four-gradient",
+  "latex": "\\partial_{#?}",
+  "cat": "physics",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:stress-tensor",
+  "latex": "\\sigma_{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:legendre-symbol",
+  "latex": "\\left(\\frac{#?}{#?}\\right)",
+  "cat": "number",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:kronecker-delta",
+  "latex": "\\delta_{#?}",
+  "cat": "linear",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:gamma-matrix",
+  "latex": "\\gamma_{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:multi-index-derivative",
+  "latex": "\\partial^{#?}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:levi-civita-symbol-2",
+  "latex": "\\epsilon_{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:levi-civita-symbol",
+  "latex": "\\varepsilon_{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:dirac-matrices",
+  "latex": "\\gamma^{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:minkowski-metric",
+  "latex": "\\eta_{#?}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:homotopy-group",
+  "latex": "\\pi_{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:laplace-transform",
+  "latex": "\\mathcal{L}",
+  "cat": "analysis",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:fourier-transform",
+  "latex": "\\mathcal{F}",
+  "cat": "analysis",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:big-o",
+  "latex": "\\mathcal{O}",
+  "cat": "cs",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:covariant-derivative",
+  "latex": "\\nabla_{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:bohr-radius",
+  "latex": "a_{0}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:differential-form-sheaf",
+  "latex": "\\Omega^{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:probability",
+  "latex": "\\mathbb{P}",
+  "cat": "probability",
+  "prior": 4,
+  "src": "combo",
+  "aliases": [
+   "doubleStruckCapitalP"
+  ]
+ },
+ {
+  "id": "c:expectation",
+  "latex": "\\mathbb{E}",
+  "cat": "probability",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:hilbert-space",
+  "latex": "\\mathcal{H}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:euler-s-number",
+  "latex": "\\mathrm{e}",
+  "cat": "analysis",
+  "prior": 4,
+  "src": "combo",
+  "aliases": [
+   "exponentialE"
+  ]
+ },
+ {
+  "id": "c:trace",
+  "latex": "\\operatorname{tr}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:trace-2",
+  "latex": "\\operatorname{Tr}",
+  "cat": "linear",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:power-set",
+  "latex": "\\mathcal{P}",
+  "cat": "logic",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:vacuum-permeability",
+  "latex": "\\mu_{0}",
+  "cat": "physics",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:borel-sigma-algebra",
+  "latex": "\\mathcal{B}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:lie-algebra",
+  "latex": "\\mathfrak{g}",
+  "cat": "algebra",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:transpose",
+  "latex": "\\mathsf{T}",
+  "cat": "linear",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:mellin-transform",
+  "latex": "\\mathcal{M}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:test-function-space",
+  "latex": "\\mathcal{D}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:primitive-root-of-unity",
+  "latex": "\\zeta_{#?}",
+  "cat": "number",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:hamiltonian-operator",
+  "latex": "\\hat{H}",
+  "cat": "physics",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:schwartz-space",
+  "latex": "\\mathcal{S}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:normal-distribution",
+  "latex": "\\mathcal{N}",
+  "cat": "probability",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:position-operator",
+  "latex": "\\hat{x}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:real-part",
+  "latex": "\\operatorname{Re}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:dirac-adjoint",
+  "latex": "\\bar{\\psi}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:vacuum-permittivity",
+  "latex": "\\varepsilon_{0}",
+  "cat": "physics",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:field",
+  "latex": "\\mathbb{F}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:identity-matrix",
+  "latex": "\\mathbf{I}",
+  "cat": "linear",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:structure-sheaf",
+  "latex": "\\mathcal{O}_{#?}",
+  "cat": "geometry",
+  "prior": 4,
+  "src": "combo"
+ },
+ {
+  "id": "c:imaginary-unit",
+  "latex": "\\mathrm{i}",
+  "cat": "other",
+  "prior": 4,
+  "src": "combo",
+  "aliases": [
+   "imaginaryI"
+  ]
+ },
+ {
+  "id": "c:ell-p-space",
+  "latex": "\\ell^{#?}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:conjugate-transpose",
+  "latex": "\\mathrm{H}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:zero-matrix",
+  "latex": "\\mathbf{0}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:momentum-operator",
+  "latex": "\\hat{p}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:fundamental-group",
+  "latex": "\\pi_{1}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:imaginary-part",
+  "latex": "\\operatorname{Im}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:prime-ideal",
+  "latex": "\\mathfrak{p}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:annihilation-operator",
+  "latex": "\\hat{a}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:variance",
+  "latex": "\\operatorname{Var}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:finite-field",
+  "latex": "\\mathbb{F}_{#?}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:homomorphism",
+  "latex": "\\operatorname{Hom}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:christoffel-symbols-2",
+  "latex": "\\Gamma^{#?}_{#?}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:topology",
+  "latex": "\\mathcal{T}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:basic-reproduction-number",
+  "latex": "R_{0}",
+  "cat": "other",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:projective-space",
+  "latex": "\\mathbb{P}^{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:number-operator",
+  "latex": "\\hat{n}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:radon-transform",
+  "latex": "\\mathcal{R}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:c-0-space",
+  "latex": "C_0",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:chi-square-distribution",
+  "latex": "\\chi^2",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:christoffel-symbols",
+  "latex": "\\Gamma^{#?}_{#?#?}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:closure",
+  "latex": "\\operatorname{cl}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:identity-map",
+  "latex": "\\operatorname{id}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:general-linear-group",
+  "latex": "\\operatorname{GL}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:quaternions",
+  "latex": "\\mathbb{H}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:uniform-distribution",
+  "latex": "\\mathcal{U}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:dolbeault-operator",
+  "latex": "\\bar{\\partial}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:boltzmann-constant",
+  "latex": "k_{\\mathrm{B}}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:maximal-ideal",
+  "latex": "\\mathfrak{m}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:anti-up-quark",
+  "latex": "\\bar{u}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:spectrum",
+  "latex": "\\operatorname{Spec}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:circle-group",
+  "latex": "\\mathbb{T}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:anti-charm-quark",
+  "latex": "\\bar{c}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:diag",
+  "latex": "\\operatorname{diag}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:sphere",
+  "latex": "\\mathbb{S}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:field-2",
+  "latex": "\\mathbb{K}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:magnetic-flux-quantum",
+  "latex": "\\Phi_{0}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:orthogonal-group",
+  "latex": "\\operatorname{O}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-orthogonal-group",
+  "latex": "\\operatorname{SO}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:clifford-algebra",
+  "latex": "\\operatorname{Cl}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:pauli-vector",
+  "latex": "\\vec{\\sigma}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:density-operator",
+  "latex": "\\hat{\\rho}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:mass-flow-rate",
+  "latex": "\\dot{m}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:interior",
+  "latex": "\\operatorname{int}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-linear-group",
+  "latex": "\\operatorname{SL}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:divergence",
+  "latex": "\\operatorname{div}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:cartan-subalgebra",
+  "latex": "\\mathfrak{h}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:partition-function",
+  "latex": "\\mathcal{Z}",
+  "cat": "physics",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:bessel-function-of-the-first-kind-of-ord",
+  "latex": "J_{0}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:logarithmic-integral",
+  "latex": "\\operatorname{Li}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:integers-modulo-n",
+  "latex": "\\mathbb{Z}/#?\\mathbb{Z}",
+  "cat": "number",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:covariance",
+  "latex": "\\operatorname{cov}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:adjoint-representation",
+  "latex": "\\operatorname{ad}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:unit-disk",
+  "latex": "\\mathbb{D}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:lambert-w-function-principal-branch",
+  "latex": "W_{0}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:automorphism-group",
+  "latex": "\\operatorname{Aut}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:error-function",
+  "latex": "\\operatorname{erf}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-unitary-group",
+  "latex": "\\operatorname{SU}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:unitary-group",
+  "latex": "\\operatorname{U}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:indicator-function",
+  "latex": "\\mathbf{1}_{#?}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:zeroth-homotopy-group",
+  "latex": "\\pi_{0}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:symplectic-group",
+  "latex": "\\operatorname{Sp}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:image",
+  "latex": "\\operatorname{im}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:affine-space",
+  "latex": "\\mathbb{A}^{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:endomorphism-ring",
+  "latex": "\\operatorname{End}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:c-infty",
+  "latex": "C^{\\infty}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:covariance-2",
+  "latex": "\\operatorname{Cov}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:spin-group",
+  "latex": "\\operatorname{Spin}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:rank",
+  "latex": "\\operatorname{rank}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:aleph-naught",
+  "latex": "\\aleph_{0}",
+  "cat": "logic",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:identity-matrix-2",
+  "latex": "\\mathbf{I}_{#?}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-linear-lie-algebra",
+  "latex": "\\mathfrak{sl}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:sinc-function",
+  "latex": "\\operatorname{sinc}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:residue",
+  "latex": "\\operatorname{Res}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:span",
+  "latex": "\\operatorname{span}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:volume",
+  "latex": "\\operatorname{vol}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:angular-momentum-operator",
+  "latex": "\\hat{L}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:adjoint",
+  "latex": "\\operatorname{Ad}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:l",
+  "latex": "\\mathsf{L}",
+  "cat": "cs",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:identity",
+  "latex": "\\operatorname{Id}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:sign",
+  "latex": "\\operatorname{sgn}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:galois-group",
+  "latex": "\\operatorname{Gal}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:radical",
+  "latex": "\\operatorname{rad}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:ext-functor",
+  "latex": "\\operatorname{Ext}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:sign-2",
+  "latex": "\\operatorname{sign}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:hyperbolic-secant",
+  "latex": "\\operatorname{sech}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:jacobi-elliptic-function-sn",
+  "latex": "\\operatorname{sn}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:adjugate",
+  "latex": "\\operatorname{adj}",
+  "cat": "linear",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:symmetric-group",
+  "latex": "\\operatorname{Sym}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:support",
+  "latex": "\\operatorname{supp}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:tor-functor",
+  "latex": "\\operatorname{Tor}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:l-infty-space",
+  "latex": "L^{\\infty}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:p",
+  "latex": "\\mathsf{P}",
+  "cat": "cs",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:ricci-tensor",
+  "latex": "\\operatorname{Ric}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:complementary-error-function",
+  "latex": "\\operatorname{erfc}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:torus",
+  "latex": "\\mathbb{T}^{#?}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:gradient",
+  "latex": "\\operatorname{grad}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:diffeomorphism-group",
+  "latex": "\\operatorname{Diff}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:domain",
+  "latex": "\\operatorname{dom}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:interior-2",
+  "latex": "\\operatorname{Int}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:stirling-number-of-the-second-kind",
+  "latex": "\\left\\{ {#? \\atop #?} \\right\\}",
+  "cat": "other",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:complex-projective-space",
+  "latex": "\\mathbb{CP}^{#?}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:bohr-magneton",
+  "latex": "\\mu_{\\mathrm{B}}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:least-common-multiple",
+  "latex": "\\operatorname{lcm}",
+  "cat": "number",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:vectorization",
+  "latex": "\\operatorname{vec}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:logarithmic-integral-2",
+  "latex": "\\operatorname{li}",
+  "cat": "number",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:volume-2",
+  "latex": "\\operatorname{Vol}",
+  "cat": "geometry",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:galois-field",
+  "latex": "\\operatorname{GF}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:grassmannian",
+  "latex": "\\operatorname{Gr}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:jacobi-elliptic-function-cn",
+  "latex": "\\operatorname{cn}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:order",
+  "latex": "\\operatorname{ord}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:borel-subalgebra",
+  "latex": "\\mathfrak{b}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:jacobi-elliptic-function-dn",
+  "latex": "\\operatorname{dn}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:inverse-fourier-transform",
+  "latex": "\\mathcal{F}^{-1}",
+  "cat": "analysis",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-linear-lie-algebra-2",
+  "latex": "\\mathfrak{sl}_{#?}",
+  "cat": "algebra",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:c-c-space",
+  "latex": "C_c",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:continuum",
+  "latex": "\\mathfrak{c}",
+  "cat": "logic",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:kl-divergence",
+  "latex": "D_{\\mathrm{KL}}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:exponential-distribution",
+  "latex": "\\operatorname{Exp}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:principal-argument",
+  "latex": "\\operatorname{Arg}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:projective-special-linear-group",
+  "latex": "\\operatorname{PSL}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:electron-mass",
+  "latex": "m_{\\mathrm{e}}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:proj",
+  "latex": "\\operatorname{Proj}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:curl",
+  "latex": "\\operatorname{rot}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:principal-value",
+  "latex": "\\operatorname{PV}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:induced-representation",
+  "latex": "\\operatorname{Ind}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:beta-distribution",
+  "latex": "\\operatorname{Beta}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:picard-group",
+  "latex": "\\operatorname{Pic}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:inverse-laplace-transform",
+  "latex": "\\mathcal{L}^{-1}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:projective-general-linear-group",
+  "latex": "\\operatorname{PGL}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:mean-squared-error",
+  "latex": "\\operatorname{MSE}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:rydberg-constant",
+  "latex": "R_{\\infty}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:bounded-variation",
+  "latex": "\\operatorname{BV}",
+  "cat": "analysis",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-orthogonal-lie-algebra",
+  "latex": "\\mathfrak{so}_{#?}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:real-projective-space",
+  "latex": "\\mathbb{RP}^{#?}",
+  "cat": "geometry",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:outer-automorphism-group",
+  "latex": "\\operatorname{Out}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:con",
+  "latex": "\\operatorname{Con}",
+  "cat": "logic",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:gamma-distribution",
+  "latex": "\\operatorname{Gamma}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:stirling-number-of-the-first-kind",
+  "latex": "\\left[ {#? \\atop #?} \\right]",
+  "cat": "other",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:distributions",
+  "latex": "\\mathcal{D}'",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:dtime",
+  "latex": "\\mathsf{DTIME}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:np",
+  "latex": "\\mathsf{NP}",
+  "cat": "cs",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:tempered-distributions",
+  "latex": "\\mathcal{S}'",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:general-linear-lie-algebra",
+  "latex": "\\mathfrak{gl}_{#?}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:alternating-group",
+  "latex": "\\operatorname{Alt}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:category-of-sets",
+  "latex": "\\operatorname{Set}",
+  "cat": "other",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:standard-error",
+  "latex": "\\operatorname{SE}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:avogadro-constant",
+  "latex": "N_{\\mathrm{A}}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:proton-mass",
+  "latex": "m_{\\mathrm{p}}",
+  "cat": "physics",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:characteristic",
+  "latex": "\\operatorname{char}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:c-c-infty",
+  "latex": "C_c^{\\infty}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:symplectic-lie-algebra",
+  "latex": "\\mathfrak{sp}_{#?}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:matrix-ring",
+  "latex": "\\operatorname{Mat}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:nc",
+  "latex": "\\mathsf{NC}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:poisson-distribution",
+  "latex": "\\operatorname{Poisson}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:poly",
+  "latex": "\\operatorname{poly}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:cauchy-distribution",
+  "latex": "\\operatorname{Cauchy}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:dspace",
+  "latex": "\\mathsf{DSPACE}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:bernoulli-distribution",
+  "latex": "\\operatorname{Ber}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:ac",
+  "latex": "\\mathsf{AC}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:pspace",
+  "latex": "\\mathsf{PSPACE}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:ntime",
+  "latex": "\\mathsf{NTIME}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:nspace",
+  "latex": "\\mathsf{NSPACE}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:multiset-coefficient",
+  "latex": "\\left(\\!\\!\\binom{#?}{#?}\\!\\!\\right)",
+  "cat": "other",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:th",
+  "latex": "\\operatorname{Th}",
+  "cat": "logic",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:bmo-space",
+  "latex": "\\operatorname{BMO}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:special-unitary-lie-algebra",
+  "latex": "\\mathfrak{su}_{#?}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:binomial-distribution",
+  "latex": "\\operatorname{Bin}",
+  "cat": "probability",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:bias",
+  "latex": "\\operatorname{Bias}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:stabilizer",
+  "latex": "\\operatorname{Stab}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:correlation-coefficient",
+  "latex": "\\operatorname{Corr}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:nexp",
+  "latex": "\\mathsf{NEXP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:h-0-1",
+  "latex": "H_0^{1}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:inner-automorphism-group",
+  "latex": "\\operatorname{Inn}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:category-of-topological-spaces",
+  "latex": "\\operatorname{Top}",
+  "cat": "other",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:lipschitz-space",
+  "latex": "\\operatorname{Lip}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:uniform-distribution-2",
+  "latex": "\\operatorname{Unif}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:essential-supremum",
+  "latex": "\\operatorname{ess\\,sup}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:exp",
+  "latex": "\\mathsf{EXP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:bqp",
+  "latex": "\\mathsf{BQP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:nullity",
+  "latex": "\\operatorname{nullity}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:geometric-distribution",
+  "latex": "\\operatorname{Geom}",
+  "cat": "probability",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:ph",
+  "latex": "\\mathsf{PH}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:homotopy-category",
+  "latex": "\\operatorname{Ho}",
+  "cat": "other",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:conp",
+  "latex": "\\mathsf{coNP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:nl",
+  "latex": "\\mathsf{NL}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:bpp",
+  "latex": "\\mathsf{BPP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:beta-reduction",
+  "latex": "\\to_{\\beta}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:many-one-reduction",
+  "latex": "\\leq_{\\mathrm{m}}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:i-p",
+  "latex": "\\Sigma_{#?}^{\\mathsf{P}}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:parity-p",
+  "latex": "\\oplus\\mathsf{P}",
+  "cat": "cs",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:essential-infimum",
+  "latex": "\\operatorname{ess\\,inf}",
+  "cat": "analysis",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:pa",
+  "latex": "\\mathrm{PA}",
+  "cat": "logic",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:combinations",
+  "latex": "\\mathrm{C}_{#?}^{#?}",
+  "cat": "other",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:sat",
+  "latex": "\\mathrm{SAT}",
+  "cat": "cs",
+  "prior": 3,
+  "src": "combo"
+ },
+ {
+  "id": "c:tqbf",
+  "latex": "\\mathrm{TQBF}",
+  "cat": "cs",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:i-p-2",
+  "latex": "\\Pi_{#?}^{\\mathsf{P}}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:zfc",
+  "latex": "\\mathrm{ZFC}",
+  "cat": "logic",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:condition-number",
+  "latex": "\\operatorname{cond}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:null-space",
+  "latex": "\\operatorname{Null}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:ip",
+  "latex": "\\mathsf{IP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:arccotangent",
+  "latex": "\\operatorname{arccot}",
+  "cat": "analysis",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:column-space",
+  "latex": "\\operatorname{Col}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:permutations",
+  "latex": "\\mathrm{A}_{#?}^{#?}",
+  "cat": "other",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:zpp",
+  "latex": "\\mathsf{ZPP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:alpha-equivalence",
+  "latex": "\\equiv_{\\alpha}",
+  "cat": "logic",
+  "prior": 1,
+  "src": "combo"
+ },
+ {
+  "id": "c:orbit",
+  "latex": "\\operatorname{Orb}",
+  "cat": "algebra",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:row-space",
+  "latex": "\\operatorname{Row}",
+  "cat": "linear",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:rp",
+  "latex": "\\mathsf{RP}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:turing-reduction",
+  "latex": "\\leq_{\\mathrm{T}}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:polynomial-time-reduction",
+  "latex": "\\leq_{\\mathrm{p}}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:3sat",
+  "latex": "\\mathrm{3SAT}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ },
+ {
+  "id": "c:halt",
+  "latex": "\\mathrm{HALT}",
+  "cat": "cs",
+  "prior": 2,
+  "src": "combo"
+ }
+]

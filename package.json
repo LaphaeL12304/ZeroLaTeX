@@ -1,0 +1,27 @@
+{
+  "name": "zerolatex",
+  "version": "0.1.0",
+  "description": "Type LaTeX formulas by pinyin, English or Chinese: fuzzy candidates on top of MathLive",
+  "scripts": {
+    "dev": "node dict/build.ts && vite",
+    "build": "node dict/build.ts && vite build",
+    "preview": "vite preview",
+    "test": "node dict/build.ts && vitest run",
+    "typecheck": "tsc --noEmit",
+    "dict:build": "node dict/build.ts",
+    "pipeline": "node pipeline/dict.ts",
+    "review": "node dict/build.ts && vite --config pipeline/review/vite.config.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "mathlive": "0.111.4"
+  },
+  "devDependencies": {
+    "@types/node": "25.9.9",
+    "pinyin-pro": "3.29.5",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.1"
+  },
+  "private": true
+}

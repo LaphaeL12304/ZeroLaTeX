@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dict/dist/
+# Dictionary pipeline: corpora (see pipeline/README.md) and model answers / intermediate files, not published
+pipeline/data/
+pipeline/work/
+# Local tool settings
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.log

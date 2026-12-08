@@ -1,0 +1,36 @@
+/* Review page (review.html); colors come from the tokens in ../ui/style.css. */
+main.review { max-width: 960px; }
+.muted { color: var(--muted); font-size: 13px; }
+.bar {
+  position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  padding: 10px 0; margin-bottom: 8px; background: var(--bg); border-bottom: 1px solid var(--line); font-size: 14px;
+}
+.bar .spacer { flex: 1; }
+.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.tabs button, .bar button, .acts button {
+  font: inherit; font-size: 13px; padding: 4px 12px; cursor: pointer;
+  border: 0; background: var(--card); color: var(--fg);
+}
+.tabs button + button { border-left: 1px solid var(--line); }
+.tabs button.on { background: var(--accent-soft); color: var(--accent); }
+.bar button.primary { border-radius: 8px; background: var(--accent); color: var(--card); }
+
+.row, .card {
+  display: grid; gap: 12px; align-items: center; padding: 10px 12px; margin: 6px 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+}
+.row { grid-template-columns: minmax(180px, 1.2fr) 2fr auto; }
+.row.done, .card.done { opacity: .6; }
+.who, .owner { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.pv { font-size: 20px; white-space: nowrap; }
+.nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.what b { font-size: 16px; }
+.tag { font-size: 11px; padding: 1px 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.acts { display: flex; gap: 6px; }
+.acts button { border: 1px solid var(--line); border-radius: 6px; }
+.choice.on { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.card-head b { font-size: 16px; margin-right: 6px; }
+.owner { cursor: pointer; padding: 2px 0; }
+@media (max-width: 640px) {
+  .row { grid-template-columns: 1fr; }
+}

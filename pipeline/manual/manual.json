@@ -1,0 +1,266 @@
+{
+  "fixes": [
+    {
+      "id": "s:pmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "圆括号矩阵",
+        "kw": [
+          "矩阵",
+          "方阵",
+          "圆括号",
+          "小括号矩阵",
+          "二阶矩阵",
+          "三阶矩阵"
+        ]
+      },
+      "en": {
+        "name": "matrix in parentheses",
+        "kw": [
+          "matrix",
+          "pmatrix",
+          "parentheses"
+        ]
+      }
+    },
+    {
+      "id": "s:bmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "方括号矩阵",
+        "kw": [
+          "中括号矩阵",
+          "方括号"
+        ]
+      },
+      "en": {
+        "name": "matrix in brackets",
+        "kw": [
+          "bmatrix",
+          "bracket matrix",
+          "square brackets"
+        ]
+      }
+    },
+    {
+      "id": "s:vmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "行列式（竖线矩阵）",
+        "kw": [
+          "行列式",
+          "竖线矩阵"
+        ]
+      },
+      "en": {
+        "name": "determinant",
+        "kw": [
+          "determinant",
+          "vmatrix",
+          "vertical bars"
+        ]
+      }
+    },
+    {
+      "id": "s:curly-bmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "花括号矩阵",
+        "kw": [
+          "大括号矩阵",
+          "花括号"
+        ]
+      },
+      "en": {
+        "name": "matrix in braces",
+        "kw": [
+          "Bmatrix",
+          "braces",
+          "curly brackets"
+        ]
+      }
+    },
+    {
+      "id": "s:double-bar-vmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "双竖线矩阵",
+        "kw": [
+          "双竖线",
+          "范数矩阵"
+        ]
+      },
+      "en": {
+        "name": "matrix in double bars",
+        "kw": [
+          "Vmatrix",
+          "double bars",
+          "norm matrix"
+        ]
+      }
+    },
+    {
+      "id": "s:smallmatrix-2x2",
+      "reason": "size is adjusted after insertion",
+      "zh": {
+        "name": "行内小矩阵",
+        "kw": [
+          "小矩阵",
+          "行内矩阵",
+          "紧凑矩阵"
+        ]
+      },
+      "en": {
+        "name": "small matrix",
+        "kw": [
+          "smallmatrix",
+          "inline matrix"
+        ]
+      }
+    },
+    {
+      "id": "s:identity-matrix-2x2",
+      "reason": "one identity matrix is enough",
+      "zh": {
+        "name": "单位矩阵",
+        "kw": [
+          "单位阵",
+          "恒等矩阵",
+          "单位方阵"
+        ]
+      },
+      "en": {
+        "name": "identity matrix",
+        "kw": [
+          "identity",
+          "unit matrix"
+        ]
+      }
+    },
+    {
+      "id": "s:aligned-lines",
+      "reason": "flush-left lines; the right-aligned version without & was rarely wanted",
+      "latex": "\\begin{aligned} &#? \\\\ &#? \\end{aligned}"
+    },
+    {
+      "id": "Rsh",
+      "zh": {
+        "name": "右移箭头",
+        "kw": [
+          "右移符号",
+          "右上折箭头",
+          "向上右折箭头"
+        ]
+      },
+      "en": {
+        "name": "right shift",
+        "kw": [
+          "right shift arrow",
+          "shift right",
+          "up then right arrow"
+        ]
+      },
+      "reason": "↱ is the mirror of \\Lsh (left shift), not a harpoon"
+    }
+  ],
+  "drops": [
+    {
+      "id": "s:pmatrix-3x3",
+      "reason": "3×3 = 2×2 plus a row and a column (Ctrl+Enter, Ctrl+,)"
+    },
+    {
+      "id": "s:bmatrix-3x3",
+      "reason": "3×3 = 2×2 plus a row and a column"
+    },
+    {
+      "id": "s:vmatrix-3x3",
+      "reason": "3×3 = 2×2 plus a row and a column"
+    },
+    {
+      "id": "s:identity-matrix-3x3",
+      "reason": "one identity matrix is enough"
+    },
+    {
+      "id": "s:cases-three-branches",
+      "reason": "add a row with Ctrl+Enter"
+    },
+    {
+      "id": "color",
+      "reason": "colors live in the right-click menu (文字颜色 / 背景色)"
+    },
+    {
+      "id": "colorbox",
+      "reason": "colors live in the right-click menu (文字颜色 / 背景色)"
+    },
+    {
+      "id": "fcolorbox",
+      "reason": "colors live in the right-click menu (文字颜色 / 背景色)"
+    },
+    {
+      "id": "textcolor",
+      "reason": "colors live in the right-click menu (文字颜色 / 背景色)"
+    },
+    {
+      "id": "text",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "mbox",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textbf",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textit",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textrm",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textsf",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "texttt",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "s:text",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textmd",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textnormal",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textsc",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textsl",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    },
+    {
+      "id": "textup",
+      "reason": "text goes through text mode (\" or right-click 切换到文本输入)"
+    }
+  ],
+  "names": {
+    "s:identity-matrix-2x2": {
+      "zh": "单位矩阵",
+      "en": "identity matrix"
+    },
+    "s:diagonal-matrix-3x3": {
+      "zh": "对角矩阵",
+      "en": "diagonal matrix"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模糊公式输入</title>
+</head>
+<body>
+<main>
+  <h1>模糊公式输入</h1>
+  <p class="lead">
+    在公式框里直接打英文、拼音或中文，弹出候选后按 <kbd>空格</kbd> 或行号选择，<kbd>回车</kbd> 原样输入，
+    <kbd>↑</kbd><kbd>↓</kbd> 切换（到头会翻页），<kbd>PgUp</kbd><kbd>PgDn</kbd> 翻页，<kbd>Esc</kbd> 取消。
+    带 › 的是选项集或矩阵：选中后展开，再选一次才插入。打 <kbd>Tab</kbd><kbd>+</kbd><kbd>^</kbd> 等其他键时，已打的字母原样进入公式，这个键照常生效。
+  </p>
+
+  <div id="mfSlot"></div>
+
+  <div class="row">
+    <span class="label">点一下试试：</span>
+    <button class="chip" data-try="genhao">genhao</button>
+    <button class="chip" data-try="kaifang">kaifang</button>
+    <button class="chip" data-try="gh">gh</button>
+    <button class="chip" data-try="pf">pf</button>
+    <button class="chip" data-try="fang">fang</button>
+    <button class="chip" data-try="a">a</button>
+    <button class="chip" data-try="G">G</button>
+    <button class="chip" data-try="fen">fen</button>
+    <button class="chip" data-try="sqtr">sqtr（打错）</button>
+    <button class="chip" data-try="juzhen">juzhen</button>
+    <button class="chip" data-try="kuohao">kuohao</button>
+    <button class="chip" data-try="根号">根号</button>
+  </div>
+  <p class="tip">
+    框选后套用：先选中一段（鼠标拖选，或 <kbd>Shift</kbd>+<kbd>←</kbd>），再打 <code>gh</code> 按空格，选中的内容会进根号；
+    打 <code>pf</code> 会给它加括号再平方。中文输入法打出的汉字也会进候选框。
+    公式上方的工具栏里有文本 / 公式切换（也可以按 <kbd>"</kbd>）、字体、文字颜色、背景色，以及候选框开关
+    （<kbd>Ctrl</kbd>+<kbd>'</kbd>；关掉后字母直接进入公式，打简单公式更快）。右键菜单里也有这些。
+    <kbd>Shift</kbd>+<kbd>Enter</kbd> 换行：多行公式按等号（关系符）对齐，下一行打 <code>=</code> 会自动对齐到上一行的等号下，
+    右上角的设置按钮里可以改成左对齐或居中；在空行（或刚开、还没填的一行）按 <kbd>Backspace</kbd> 删掉这一行。
+    插入矩阵时先选括号再选尺寸（方向键或连按两个数字）；行向量、列向量、单位矩阵按一个数字定长度或阶数，增广矩阵选行数和系数列数。
+    鼠标移到矩阵上、或光标在矩阵里时，右上角会出现矩阵设置按钮，可以加删行列、换括号、调尺寸；
+    也可以用 <kbd>Ctrl</kbd>+<kbd>Enter</kbd> 加行、<kbd>Ctrl</kbd>+<kbd>,</kbd> 加列，<kbd>Shift</kbd>+<kbd>F10</kbd> 打开这个菜单。
+    公式太长时，框底部会出现横向滚动条。
+  </p>
+
+  <section>
+    <h2>LaTeX 源码（可直接改，双向同步；光标在公式或源码里移动时，另一边对应的部分会高亮）</h2>
+    <textarea id="src" spellcheck="false"></textarea>
+    <div class="tools">
+      <label><input type="checkbox" id="linkSource" checked> 源码联动高亮（实验）</label>
+      <label><input type="checkbox" id="showScores"> 候选框显示得分</label>
+      <button id="resetFreq" type="button">清空调频记录</button>
+      <span id="freqInfo"></span>
+    </div>
+  </section>
+
+  <section>
+    <details id="dictBox">
+      <summary>词库 <span class="count" id="dictCount"></span></summary>
+      <input type="search" id="dictFilter" placeholder="按名称、关键词或命令筛选">
+      <div class="table-wrap"><table>
+        <thead><tr><th>效果</th><th>名称</th><th>插入</th><th>关键词</th></tr></thead>
+        <tbody id="dictBody"></tbody>
+      </table></div>
+    </details>
+  </section>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

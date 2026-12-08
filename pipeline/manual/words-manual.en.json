@@ -1,0 +1,17 @@
+{
+  "dbinom": {
+    "keep": [
+      "combination"
+    ]
+  },
+  "s:mapping": {
+    "keep": [
+      "maps to"
+    ]
+  },
+  "times": {
+    "add": [
+      "x"
+    ]
+  }
+}

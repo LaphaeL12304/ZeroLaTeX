@@ -1,0 +1,1162 @@
+{
+  "aleph": {
+    "keep": [
+      "阿列夫数"
+    ]
+  },
+  "angle": {
+    "keep": [
+      "角度"
+    ]
+  },
+  "approx": {
+    "keep": [
+      "大约"
+    ]
+  },
+  "arsinh": {
+    "keep": [
+      "双曲正弦反函数"
+    ]
+  },
+  "artanh": {
+    "keep": [
+      "双曲正切反函数"
+    ]
+  },
+  "ast": {
+    "keep": [
+      "卷积"
+    ]
+  },
+  "bar": {
+    "keep": [
+      "平均值",
+      "共轭",
+      "平均数"
+    ]
+  },
+  "beth": {
+    "drop": [
+      "贝特数"
+    ]
+  },
+  "between": {
+    "drop": [
+      "介于"
+    ]
+  },
+  "biginterleave": {
+    "keep": [
+      "双竖线交织"
+    ]
+  },
+  "bigodot": {
+    "keep": [
+      "圆点求和"
+    ]
+  },
+  "bigoplus": {
+    "keep": [
+      "异或和"
+    ]
+  },
+  "bigtriangledown": {
+    "keep": [
+      "倒三角"
+    ]
+  },
+  "bigvee": {
+    "keep": [
+      "逻辑或"
+    ]
+  },
+  "bigwedge": {
+    "keep": [
+      "逻辑与"
+    ]
+  },
+  "binom": {
+    "keep": [
+      "从n中选k"
+    ]
+  },
+  "boldsymbol": {
+    "keep": [
+      "希腊字母加粗",
+      "向量粗体"
+    ]
+  },
+  "bot": {
+    "keep": [
+      "正交"
+    ]
+  },
+  "boxed": {
+    "keep": [
+      "框起来"
+    ]
+  },
+  "cancel": {
+    "keep": [
+      "约分"
+    ]
+  },
+  "ce": {
+    "drop": [
+      "化学符号"
+    ]
+  },
+  "cfrac": {
+    "keep": [
+      "多层分数",
+      "繁分数"
+    ]
+  },
+  "checkmark": {
+    "keep": [
+      "打勾",
+      "勾选"
+    ]
+  },
+  "colon": {
+    "drop": [
+      "映射冒号",
+      "函数冒号"
+    ]
+  },
+  "coloneqq": {
+    "keep": [
+      "冒号等号"
+    ]
+  },
+  "cong": {
+    "keep": [
+      "同构"
+    ]
+  },
+  "cup": {
+    "keep": [
+      "并运算"
+    ]
+  },
+  "dagger": {
+    "keep": [
+      "共轭转置符号",
+      "伴随符号"
+    ]
+  },
+  "ddot": {
+    "keep": [
+      "双点导数",
+      "对时间二阶求导",
+      "加速度记号"
+    ]
+  },
+  "ddots": {
+    "keep": [
+      "矩阵省略号"
+    ]
+  },
+  "delta": {
+    "keep": [
+      "变分符号"
+    ]
+  },
+  "Delta": {
+    "keep": [
+      "增量",
+      "变化量",
+      "对称差"
+    ]
+  },
+  "det": {
+    "drop": [
+      "矩阵行列式",
+      "求行列式"
+    ],
+    "keep": [
+      "行列式"
+    ]
+  },
+  "dfrac": {
+    "drop": [
+      "分之"
+    ]
+  },
+  "differentialD": {
+    "keep": [
+      "直立体d"
+    ]
+  },
+  "div": {
+    "keep": [
+      "除",
+      "除法"
+    ]
+  },
+  "dot": {
+    "keep": [
+      "导数点",
+      "点导数",
+      "时间导数",
+      "对时间求导"
+    ]
+  },
+  "doubleStruckCapitalP": {
+    "keep": [
+      "射影空间"
+    ]
+  },
+  "downarrow": {
+    "keep": [
+      "递减",
+      "下方向"
+    ]
+  },
+  "ell": {
+    "keep": [
+      "长度符号"
+    ]
+  },
+  "eqcolon": {
+    "keep": [
+      "等号后冒号"
+    ]
+  },
+  "Eqcolon": {
+    "keep": [
+      "等号后双冒号"
+    ]
+  },
+  "equiv": {
+    "keep": [
+      "等价"
+    ]
+  },
+  "eta": {
+    "keep": [
+      "粘度符号"
+    ]
+  },
+  "forall": {
+    "keep": [
+      "所有",
+      "任意"
+    ],
+    "drop": [
+      "每一个"
+    ]
+  },
+  "frac": {
+    "keep": [
+      "比",
+      "除法",
+      "分之"
+    ]
+  },
+  "gamma": {
+    "drop": [
+      "伽马射线"
+    ]
+  },
+  "gt": {
+    "drop": [
+      "超过"
+    ]
+  },
+  "H": {
+    "keep": [
+      "匈牙利长音"
+    ]
+  },
+  "hat": {
+    "keep": [
+      "戴帽"
+    ]
+  },
+  "hom": {
+    "drop": [
+      "同态集",
+      "Hom函子"
+    ]
+  },
+  "hookrightarrow": {
+    "keep": [
+      "包含映射",
+      "单射"
+    ]
+  },
+  "hslash": {
+    "keep": [
+      "h加斜线"
+    ]
+  },
+  "iff": {
+    "keep": [
+      "充要条件",
+      "当且仅当"
+    ]
+  },
+  "imageof": {
+    "keep": [
+      "映射的像"
+    ]
+  },
+  "imath": {
+    "keep": [
+      "i无点"
+    ]
+  },
+  "implies": {
+    "drop": [
+      "可得"
+    ]
+  },
+  "in": {
+    "drop": [
+      "在集合中"
+    ]
+  },
+  "ker": {
+    "keep": [
+      "核空间",
+      "零空间"
+    ]
+  },
+  "lambda": {
+    "keep": [
+      "拉姆达",
+      "兰姆达"
+    ]
+  },
+  "Lambda": {
+    "keep": [
+      "兰姆达"
+    ]
+  },
+  "Leftrightarrow": {
+    "keep": [
+      "等价箭头"
+    ]
+  },
+  "leq": {
+    "drop": [
+      "至多"
+    ],
+    "keep": [
+      "不大于"
+    ]
+  },
+  "lim": {
+    "drop": [
+      "求极限"
+    ]
+  },
+  "log": {
+    "drop": [
+      "对数函数"
+    ]
+  },
+  "Longleftrightarrow": {
+    "keep": [
+      "长等价",
+      "长当且仅当"
+    ]
+  },
+  "longrightarrow": {
+    "keep": [
+      "趋于长箭头"
+    ]
+  },
+  "Longrightarrow": {
+    "keep": [
+      "长蕴含"
+    ]
+  },
+  "mathbf": {
+    "keep": [
+      "粗体向量"
+    ]
+  },
+  "mathcal": {
+    "keep": [
+      "手写体",
+      "书法体"
+    ]
+  },
+  "mathscr": {
+    "keep": [
+      "手写体",
+      "书法体"
+    ]
+  },
+  "max": {
+    "keep": [
+      "最大数"
+    ]
+  },
+  "mho": {
+    "keep": [
+      "欧姆倒置"
+    ]
+  },
+  "mid": {
+    "keep": [
+      "整除",
+      "使得",
+      "竖线"
+    ]
+  },
+  "mod": {
+    "keep": [
+      "模"
+    ]
+  },
+  "mu": {
+    "keep": [
+      "微",
+      "磁导率",
+      "摩擦系数"
+    ]
+  },
+  "mVert": {
+    "keep": [
+      "双竖线"
+    ]
+  },
+  "nabla": {
+    "keep": [
+      "倒三角"
+    ]
+  },
+  "natural": {
+    "keep": [
+      "音乐还原"
+    ]
+  },
+  "neg": {
+    "keep": [
+      "取反"
+    ]
+  },
+  "ngeq": {
+    "keep": [
+      "不满足大于等于",
+      "大于等于否定"
+    ]
+  },
+  "ngeqq": {
+    "keep": [
+      "双线大于等于否定"
+    ]
+  },
+  "ngtr": {
+    "keep": [
+      "不大于"
+    ]
+  },
+  "not": {
+    "drop": [
+      "取反"
+    ]
+  },
+  "odot": {
+    "keep": [
+      "哈达玛积"
+    ]
+  },
+  "omega": {
+    "keep": [
+      "角频率"
+    ]
+  },
+  "operatorname": {
+    "keep": [
+      "自定义算子",
+      "函数名"
+    ]
+  },
+  "overline": {
+    "keep": [
+      "平均"
+    ]
+  },
+  "perp": {
+    "keep": [
+      "正交"
+    ]
+  },
+  "pi": {
+    "keep": [
+      "圆周率"
+    ]
+  },
+  "prime": {
+    "keep": [
+      "一撇"
+    ]
+  },
+  "propto": {
+    "keep": [
+      "正比例",
+      "成比例"
+    ],
+    "drop": [
+      "正比关系"
+    ]
+  },
+  "psi": {
+    "keep": [
+      "波函数"
+    ]
+  },
+  "Psi": {
+    "keep": [
+      "波函数"
+    ]
+  },
+  "questeq": {
+    "keep": [
+      "不确定等于",
+      "等于问号"
+    ]
+  },
+  "rD": {
+    "keep": [
+      "斜下双箭头"
+    ]
+  },
+  "rho": {
+    "keep": [
+      "密度",
+      "电阻率"
+    ]
+  },
+  "rightarrow": {
+    "keep": [
+      "箭头向右",
+      "趋于"
+    ]
+  },
+  "rightleftharpoons": {
+    "keep": [
+      "化学平衡"
+    ]
+  },
+  "rightrightarrows": {
+    "keep": [
+      "两个右箭头"
+    ]
+  },
+  "s:absolute-value": {
+    "keep": [
+      "模"
+    ],
+    "drop": [
+      "元素个数",
+      "集合大小",
+      "行列式"
+    ]
+  },
+  "s:angle-brackets": {
+    "keep": [
+      "量子平均",
+      "期望值"
+    ]
+  },
+  "s:arrow-overset": {
+    "keep": [
+      "箭头上标注"
+    ]
+  },
+  "s:augmented-matrix": {
+    "drop": [
+      "带竖线矩阵"
+    ]
+  },
+  "s:big-o": {
+    "keep": [
+      "渐近上界"
+    ]
+  },
+  "s:big-omega": {
+    "keep": [
+      "渐近下界",
+      "下界记号"
+    ]
+  },
+  "s:big-theta": {
+    "keep": [
+      "渐近紧确界"
+    ]
+  },
+  "s:bigcap-bounds": {
+    "keep": [
+      "求交"
+    ]
+  },
+  "s:bigcup-bounds": {
+    "keep": [
+      "求并"
+    ]
+  },
+  "s:braces": {
+    "drop": [
+      "列举法集合"
+    ]
+  },
+  "s:braket": {
+    "keep": [
+      "量子内积",
+      "态内积",
+      "左矢右矢",
+      "内积"
+    ]
+  },
+  "s:cases-system-two": {
+    "keep": [
+      "二元方程组"
+    ]
+  },
+  "s:cases-two-branches": {
+    "keep": [
+      "大括号分支",
+      "分段函数"
+    ]
+  },
+  "s:ceiling": {
+    "keep": [
+      "取整向上"
+    ]
+  },
+  "s:closed-interval": {
+    "keep": [
+      "中括号区间",
+      "方括号区间"
+    ]
+  },
+  "s:complex-set": {
+    "keep": [
+      "复数"
+    ]
+  },
+  "s:composition": {
+    "drop": [
+      "复合函数"
+    ]
+  },
+  "s:conditional-probability": {
+    "drop": [
+      "条件概率公式"
+    ]
+  },
+  "s:conjugate-transpose-dagger": {
+    "keep": [
+      "伴随"
+    ]
+  },
+  "s:cross-product": {
+    "keep": [
+      "叉乘"
+    ]
+  },
+  "s:cube-root": {
+    "keep": [
+      "开立方"
+    ]
+  },
+  "s:curl": {
+    "drop": [
+      "求旋度"
+    ]
+  },
+  "s:dcases-two-branches": {
+    "keep": [
+      "分段函数"
+    ]
+  },
+  "s:defined-as": {
+    "keep": [
+      "赋值",
+      "冒号等号"
+    ]
+  },
+  "s:definition-overset": {
+    "keep": [
+      "等号上定义",
+      "定义为等号"
+    ]
+  },
+  "s:deriv-leibniz-d": {
+    "keep": [
+      "求导"
+    ]
+  },
+  "s:deriv-leibniz-plain": {
+    "keep": [
+      "求导"
+    ]
+  },
+  "s:deriv-operator-d": {
+    "add": [
+      "求导"
+    ]
+  },
+  "s:deriv-operator-plain": {
+    "add": [
+      "求导"
+    ]
+  },
+  "s:deriv-partial": {
+    "keep": [
+      "偏微分"
+    ]
+  },
+  "s:deriv-second-d": {
+    "drop": [
+      "求二阶导"
+    ]
+  },
+  "s:derivative-at-point": {
+    "keep": [
+      "导数值",
+      "竖线求导"
+    ]
+  },
+  "s:derivative-prime": {
+    "keep": [
+      "一撇"
+    ],
+    "add": [
+      "求导"
+    ]
+  },
+  "s:det-operator": {
+    "drop": [
+      "求行列式"
+    ],
+    "keep": [
+      "行列式"
+    ]
+  },
+  "s:differential-d": {
+    "keep": [
+      "全微分",
+      "直立体d"
+    ]
+  },
+  "s:divergence": {
+    "drop": [
+      "求散度"
+    ]
+  },
+  "s:equation-environment": {
+    "keep": [
+      "自动编号"
+    ]
+  },
+  "s:eval-bar": {
+    "keep": [
+      "竖线求值"
+    ]
+  },
+  "s:eval-bar-at": {
+    "keep": [
+      "代入求值",
+      "定点代入",
+      "竖线代入"
+    ]
+  },
+  "s:expectation-bracket": {
+    "keep": [
+      "均值",
+      "期望值"
+    ]
+  },
+  "s:floor": {
+    "keep": [
+      "取整向下"
+    ]
+  },
+  "s:forall-in": {
+    "keep": [
+      "任意"
+    ]
+  },
+  "s:gradient": {
+    "drop": [
+      "求梯度"
+    ]
+  },
+  "s:iff": {
+    "keep": [
+      "充分必要",
+      "当且仅当",
+      "等价"
+    ]
+  },
+  "s:inner-product": {
+    "keep": [
+      "内积"
+    ]
+  },
+  "s:integer-set": {
+    "keep": [
+      "整数"
+    ]
+  },
+  "s:integral-definite": {
+    "drop": [
+      "积分上下限",
+      "定积分号",
+      "积分限"
+    ]
+  },
+  "s:integral-definite-plain": {
+    "drop": [
+      "积分上下限",
+      "定积分号",
+      "积分限"
+    ]
+  },
+  "s:integral-double": {
+    "drop": [
+      "二重积分号",
+      "二重积分符号"
+    ]
+  },
+  "s:integral-indefinite": {
+    "drop": [
+      "原函数",
+      "不定积分号"
+    ]
+  },
+  "s:integral-surface": {
+    "drop": [
+      "曲面积分号"
+    ]
+  },
+  "s:integral-triple": {
+    "drop": [
+      "三重积分号",
+      "三重积分符号"
+    ]
+  },
+  "s:inverse": {
+    "keep": [
+      "逆矩阵",
+      "逆元",
+      "倒数",
+      "反函数",
+      "逆映射"
+    ],
+    "drop": [
+      "反函数符号"
+    ]
+  },
+  "s:laplacian-nabla": {
+    "keep": [
+      "拉普拉斯算子"
+    ]
+  },
+  "s:limit": {
+    "drop": [
+      "求极限"
+    ]
+  },
+  "s:limit-infinity": {
+    "keep": [
+      "趋向无穷"
+    ]
+  },
+  "s:little-o": {
+    "keep": [
+      "低阶无穷小"
+    ]
+  },
+  "s:logical-and": {
+    "keep": [
+      "逻辑与"
+    ]
+  },
+  "s:logical-not": {
+    "keep": [
+      "取反"
+    ]
+  },
+  "s:logical-or": {
+    "keep": [
+      "逻辑或"
+    ]
+  },
+  "s:mapping": {
+    "drop": [
+      "映射关系"
+    ]
+  },
+  "s:natural-set": {
+    "keep": [
+      "自然数"
+    ]
+  },
+  "s:norm": {
+    "keep": [
+      "向量长度",
+      "双竖线"
+    ]
+  },
+  "s:normal-distribution": {
+    "keep": [
+      "钟形曲线"
+    ],
+    "drop": [
+      "正态"
+    ]
+  },
+  "s:nth-root": {
+    "keep": [
+      "任意次根",
+      "开n次方"
+    ]
+  },
+  "s:open-interval": {
+    "keep": [
+      "圆括号区间"
+    ]
+  },
+  "s:plain-matrix-2x2": {
+    "drop": [
+      "无括号"
+    ]
+  },
+  "s:product-bounds": {
+    "keep": [
+      "乘积号"
+    ]
+  },
+  "s:product-from": {
+    "keep": [
+      "从某项连乘"
+    ]
+  },
+  "s:rational-set": {
+    "keep": [
+      "有理数"
+    ]
+  },
+  "s:rcases-two-branches": {
+    "keep": [
+      "分段函数"
+    ]
+  },
+  "s:real-power": {
+    "keep": [
+      "欧几里得空间"
+    ]
+  },
+  "s:real-set": {
+    "keep": [
+      "实数"
+    ]
+  },
+  "s:set-builder": {
+    "keep": [
+      "竖线集合"
+    ]
+  },
+  "s:star-superscript": {
+    "keep": [
+      "共轭星"
+    ]
+  },
+  "s:subscript": {
+    "keep": [
+      "右下角"
+    ]
+  },
+  "s:subset": {
+    "keep": [
+      "被包含"
+    ]
+  },
+  "s:superscript": {
+    "keep": [
+      "指数",
+      "幂",
+      "次方",
+      "右上角"
+    ],
+    "add": [
+      "的"
+    ]
+  },
+  "s:superscript-square": {
+    "add": [
+      "方"
+    ]
+  },
+  "s:union": {
+    "drop": [
+      "求并集"
+    ]
+  },
+  "s:unit-suffix": {
+    "keep": [
+      "国际单位"
+    ]
+  },
+  "sharp": {
+    "keep": [
+      "升半音"
+    ]
+  },
+  "sigma": {
+    "keep": [
+      "标准差"
+    ]
+  },
+  "sim": {
+    "keep": [
+      "服从分布",
+      "波浪号",
+      "波浪线"
+    ]
+  },
+  "sin": {
+    "drop": [
+      "正弦值"
+    ]
+  },
+  "sinh": {
+    "drop": [
+      "双曲正弦值"
+    ]
+  },
+  "sqrt": {
+    "keep": [
+      "开方",
+      "开平方",
+      "根式"
+    ]
+  },
+  "square": {
+    "keep": [
+      "正方形",
+      "证毕"
+    ]
+  },
+  "star": {
+    "keep": [
+      "卷积星号"
+    ]
+  },
+  "subset": {
+    "keep": [
+      "包含于"
+    ]
+  },
+  "surd": {
+    "keep": [
+      "开方"
+    ]
+  },
+  "tan": {
+    "drop": [
+      "正切值"
+    ]
+  },
+  "tau": {
+    "keep": [
+      "时间常数",
+      "剪应力"
+    ]
+  },
+  "theta": {
+    "keep": [
+      "角度"
+    ]
+  },
+  "tilde": {
+    "keep": [
+      "波浪号",
+      "波浪线"
+    ]
+  },
+  "times": {
+    "keep": [
+      "乘法"
+    ]
+  },
+  "top": {
+    "keep": [
+      "恒真",
+      "最大元",
+      "顶元"
+    ]
+  },
+  "trianglelefteq": {
+    "keep": [
+      "左正规子群"
+    ]
+  },
+  "trianglerighteq": {
+    "keep": [
+      "右正规子群"
+    ]
+  },
+  "varointclockwise": {
+    "keep": [
+      "顺时针路径积分"
+    ]
+  },
+  "vee": {
+    "keep": [
+      "逻辑或"
+    ]
+  },
+  "vert": {
+    "keep": [
+      "分隔线",
+      "竖线"
+    ]
+  },
+  "Vert": {
+    "keep": [
+      "双竖线"
+    ]
+  },
+  "wedge": {
+    "keep": [
+      "楔积",
+      "逻辑与"
+    ]
+  },
+  "widecheck": {
+    "keep": [
+      "宽帽反置"
+    ]
+  },
+  "xLeftrightarrow": {
+    "keep": [
+      "双线双箭头",
+      "等价箭头"
+    ]
+  },
+  "xrightarrow": {
+    "keep": [
+      "箭头文字",
+      "右箭头标注"
+    ]
+  },
+  "xtofrom": {
+    "keep": [
+      "双向变换箭头"
+    ]
+  },
+  "yen": {
+    "keep": [
+      "人民币符号"
+    ]
+  }
+}

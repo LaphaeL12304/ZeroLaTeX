@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关联词审阅</title>
+</head>
+<body>
+<main class="review">
+  <h1>关联词审阅</h1>
+  <p class="lead">
+    流水线自动决定了绝大多数关联词：正式名和通用名直接保留，其余的人体工学词按"这个符号的使用人群会不会这么搜"打分，
+    线附近的再由更强的模型判一遍。这里只剩连它也拿不准的。
+    每个决定会马上写进 <code>pipeline/manual/words-manual.&lt;语言&gt;.json</code>，优先于自动判定；看完一批后点「应用并重建词库」生效。
+    列表按词条的常用度从高到低排，越往后越冷门，可以随时停。
+  </p>
+  <div class="bar">
+    <div class="tabs" role="tablist">
+      <button data-lang="zh-Hans" role="tab">中文</button>
+      <button data-lang="en" role="tab">English</button>
+    </div>
+    <label><input type="checkbox" id="pendingOnly" checked> 只看未处理</label>
+    <span class="spacer"></span>
+    <span id="status" class="muted"></span>
+    <button id="rebuild" class="primary">应用并重建词库</button>
+  </div>
+  <section>
+    <h2>拿不准的人体工学词 <span id="shortcutCount" class="muted"></span></h2>
+    <p class="muted">判断标准：想插入这个符号的人（会用它的人群），有没有足够的可能打这个词来找它。保留 = 作为人体工学词留在这个词条上。按钮上预选的是目前的暂定结果。</p>
+    <div id="shortcuts"></div>
+    <details id="dropsBox"><summary>暂定去掉的（<span id="dropCount"></span>）</summary><div id="drops"></div></details>
+  </section>
+  <section>
+    <h2>多个词条共用的名称 <span id="sharedCount" class="muted"></span></h2>
+    <p class="muted">勾选这个名称真正指的词条（预先勾的是模型的建议），点「确认」：勾上的保留，没勾的去掉。</p>
+    <div id="shared"></div>
+    <details id="agreedBox"><summary>模型认为都没问题的（<span id="agreedCount"></span>）</summary><div id="agreed"></div></details>
+  </section>
+</main>
+<script type="module" src="./main.ts"></script>
+</body>
+</html>

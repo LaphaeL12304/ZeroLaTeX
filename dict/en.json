@@ -1,0 +1,10907 @@
+{
+ "acute": {
+  "name": "acute accent",
+  "kw": [
+   "stress mark",
+   "stress"
+  ]
+ },
+ "aleph": {
+  "name": "aleph",
+  "kw": [
+   "cardinality",
+   "aleph number",
+   "transfinite",
+   "infinite cardinal",
+   "cardinal number",
+   "transfinite number"
+  ]
+ },
+ "alpha": {
+  "name": "alpha",
+  "kw": [
+   "angle"
+  ]
+ },
+ "amalg": {
+  "name": "amalgamation",
+  "kw": [
+   "coproduct",
+   "disjoint union",
+   "amalgamated sum",
+   "amalgamated product"
+  ]
+ },
+ "And": {
+  "name": "ampersand",
+  "kw": [
+   "and sign",
+   "and symbol"
+  ]
+ },
+ "ang": {
+  "name": "angle symbol",
+  "kw": [
+   "angle"
+  ]
+ },
+ "angl": {
+  "name": "left angle bracket",
+  "kw": [
+   "angle left"
+  ]
+ },
+ "angle": {
+  "name": "angle",
+  "kw": [
+   "plane angle"
+  ]
+ },
+ "anglk": {
+  "name": "measured angle k",
+  "kw": [
+   "angle k",
+   "angle at k",
+   "measured angle at k",
+   "k angle"
+  ]
+ },
+ "angln": {
+  "name": "angle n",
+  "kw": [
+   "angle at n",
+   "n angle"
+  ]
+ },
+ "anglr": {
+  "name": "right angle",
+  "kw": [
+   "90 degree angle",
+   "90 degrees",
+   "square corner"
+  ]
+ },
+ "approx": {
+  "name": "approximately equal",
+  "kw": [
+   "about",
+   "almost equal",
+   "approximately",
+   "roughly equal",
+   "roughly"
+  ]
+ },
+ "approxcolon": {
+  "name": "approx colon",
+  "kw": [
+   "approximately colon",
+   "colon approx",
+   "approx with colon",
+   "approximately equal colon",
+   "colon approximately",
+   "colon approximation"
+  ]
+ },
+ "approxcoloncolon": {
+  "name": "approx double colon",
+  "kw": [
+   "approximately double colon",
+   "double colon approx",
+   "approx colon colon",
+   "colon colon approx",
+   "approximately equal double colon",
+   "double colon approximately"
+  ]
+ },
+ "approxeq": {
+  "name": "approximately equal or equal",
+  "kw": [
+   "approximately equals",
+   "approx equals",
+   "almost equal or equal",
+   "equal with tolerance"
+  ]
+ },
+ "arccos": {
+  "name": "arccos",
+  "kw": [
+   "inverse cosine",
+   "arc cosine",
+   "cos inverse",
+   "cosine inverse"
+  ]
+ },
+ "arccsc": {
+  "name": "arccsc",
+  "kw": [
+   "inverse cosecant",
+   "acsc",
+   "arc cosecant",
+   "csc inverse",
+   "cosecant inverse"
+  ]
+ },
+ "arccsch": {
+  "name": "arccsch",
+  "kw": [
+   "inverse hyperbolic cosecant",
+   "arc hyperbolic cosecant",
+   "hyperbolic cosecant inverse",
+   "csch inverse"
+  ]
+ },
+ "arcctg": {
+  "name": "arcctg",
+  "kw": [
+   "inverse cotangent",
+   "cot inverse",
+   "arc cotangent",
+   "arccotangent",
+   "cotangent inverse",
+   "inverse ctg",
+   "ctg inverse"
+  ]
+ },
+ "arcosh": {
+  "name": "arcosh",
+  "kw": [
+   "inverse hyperbolic cosine",
+   "arc hyperbolic cosine",
+   "hyperbolic cosine inverse",
+   "cosh inverse"
+  ]
+ },
+ "arcsec": {
+  "name": "arcsec",
+  "kw": [
+   "inverse secant",
+   "arc secant",
+   "sec inverse",
+   "secant inverse"
+  ]
+ },
+ "arcsech": {
+  "name": "arcsech",
+  "kw": [
+   "inverse hyperbolic secant",
+   "arc hyperbolic secant",
+   "hyperbolic secant inverse",
+   "sech inverse"
+  ]
+ },
+ "arcsin": {
+  "name": "arcsin",
+  "kw": [
+   "inverse sine",
+   "arc sine",
+   "sin inverse",
+   "sine inverse"
+  ]
+ },
+ "arctan": {
+  "name": "arctan",
+  "kw": [
+   "inverse tangent",
+   "arc tangent",
+   "tan inverse",
+   "tangent inverse"
+  ]
+ },
+ "arctg": {
+  "name": "arctg",
+  "kw": [
+   "inverse tangent",
+   "inverse tg",
+   "tg inverse",
+   "arc tangent",
+   "arctangent",
+   "tangent inverse",
+   "tan inverse"
+  ]
+ },
+ "arg": {
+  "name": "arg",
+  "kw": [
+   "argument",
+   "phase",
+   "complex argument",
+   "angle",
+   "complex phase",
+   "amplitude",
+   "phase angle",
+   "argument of complex number"
+  ]
+ },
+ "argmax": {
+  "name": "arg max",
+  "kw": [
+   "maximum argument",
+   "argument of maximum",
+   "maximizer",
+   "maximizing argument",
+   "maximum point",
+   "argument that maximizes"
+  ]
+ },
+ "argmin": {
+  "name": "arg min",
+  "kw": [
+   "minimum argument",
+   "argument of minimum",
+   "minimizer",
+   "minimizing argument",
+   "minimum point",
+   "argument that minimizes"
+  ]
+ },
+ "arsinh": {
+  "name": "arsinh",
+  "kw": [
+   "inverse hyperbolic sine",
+   "area hyperbolic sine",
+   "hyperbolic arcsine",
+   "inverse sinh"
+  ]
+ },
+ "artanh": {
+  "name": "artanh",
+  "kw": [
+   "inverse hyperbolic tangent",
+   "area hyperbolic tangent",
+   "hyperbolic arctangent",
+   "inverse tanh"
+  ]
+ },
+ "ast": {
+  "name": "asterisk",
+  "kw": [
+   "star",
+   "convolution",
+   "asterisk operator",
+   "star symbol",
+   "star operator"
+  ]
+ },
+ "asymp": {
+  "name": "asymptotically equal",
+  "kw": [
+   "asymptotic equivalence",
+   "asymptotically equivalent",
+   "asymptotic equality",
+   "asymptotically equal to",
+   "asymptotic to"
+  ]
+ },
+ "backdoubleprime": {
+  "name": "back double prime",
+  "kw": [
+   "reverse double prime",
+   "double backprime",
+   "backward double prime",
+   "reversed double prime",
+   "double prime reversed"
+  ]
+ },
+ "backepsilon": {
+  "name": "back epsilon",
+  "kw": [
+   "reverse epsilon",
+   "reversed epsilon",
+   "such that",
+   "backwards epsilon",
+   "epsilon back"
+  ]
+ },
+ "backprime": {
+  "name": "back prime",
+  "kw": [
+   "reverse prime",
+   "reversed prime",
+   "prime reversed",
+   "backward prime",
+   "prime back"
+  ]
+ },
+ "backsim": {
+  "name": "backsim",
+  "kw": [
+   "reverse sim",
+   "back sim",
+   "reversed tilde",
+   "reverse tilde",
+   "backwards sim",
+   "reverse similar",
+   "back similar",
+   "reversed similarity"
+  ]
+ },
+ "backsimeq": {
+  "name": "reverse similar or equal",
+  "kw": [
+   "reversed approx",
+   "back simeq",
+   "reverse equiv",
+   "reversed similar or equal",
+   "back similar or equal",
+   "reverse approx equal",
+   "reversed approx equal",
+   "backwards simeq",
+   "reverse simeq"
+  ]
+ },
+ "backslash": {
+  "name": "backslash",
+  "kw": [
+   "reverse slash"
+  ]
+ },
+ "bar": {
+  "name": "bar",
+  "kw": [
+   "mean",
+   "conjugate",
+   "average",
+   "sample mean",
+   "bar over",
+   "line over",
+   "complex conjugate",
+   "average bar",
+   "overbar"
+  ]
+ },
+ "barwedge": {
+  "name": "bar wedge",
+  "kw": [
+   "nand",
+   "wedge bar",
+   "barred wedge",
+   "not and",
+   "alternative denial",
+   "nand operator",
+   "wedge with bar"
+  ]
+ },
+ "Bbbk": {
+  "name": "blackboard bold k",
+  "kw": [
+   "double-struck k",
+   "field k",
+   "bold k",
+   "blackboard font k"
+  ]
+ },
+ "bcancel": {
+  "name": "back cancel",
+  "kw": [
+   "reverse cancel",
+   "backslash strike",
+   "backslash cancel",
+   "back cancellation",
+   "reverse strike",
+   "reverse strikethrough",
+   "backslash strikeout",
+   "backslash cancellation"
+  ]
+ },
+ "because": {
+  "name": "because",
+  "kw": [
+   "since"
+  ]
+ },
+ "beta": {
+  "name": "lowercase beta",
+  "kw": [
+   "greek beta",
+   "lower case beta",
+   "small beta",
+   "small letter beta"
+  ]
+ },
+ "beth": {
+  "name": "beth",
+  "kw": [
+   "beth number"
+  ]
+ },
+ "between": {
+  "name": "between",
+  "kw": [
+   "betweenness",
+   "betweenness relation"
+  ]
+ },
+ "biconditional": {
+  "name": "biconditional",
+  "kw": [
+   "double arrow",
+   "logical equivalence",
+   "equivalence symbol"
+  ]
+ },
+ "bigcap": {
+  "name": "big cap",
+  "kw": [
+   "n-ary intersection",
+   "big intersection",
+   "large intersection",
+   "indexed intersection",
+   "intersection over set"
+  ]
+ },
+ "bigcirc": {
+  "name": "big circle",
+  "kw": [
+   "circle operator",
+   "large circle",
+   "circle",
+   "big circular operator"
+  ]
+ },
+ "bigcup": {
+  "name": "big cup",
+  "kw": [
+   "n-ary union",
+   "big union",
+   "large union",
+   "indexed union",
+   "union over set"
+  ]
+ },
+ "biginterleave": {
+  "name": "big interleave",
+  "kw": [
+   "interleave operator",
+   "large interleave",
+   "interleave symbol",
+   "big interleaving",
+   "shuffle operator",
+   "interleaving"
+  ]
+ },
+ "bigodot": {
+  "name": "big odot",
+  "kw": [
+   "circled dot sum",
+   "odot operator",
+   "circled dot operator",
+   "dot in circle",
+   "large circled dot"
+  ]
+ },
+ "bigoplus": {
+  "name": "big oplus",
+  "kw": [
+   "direct sum",
+   "circled plus",
+   "oplus operator",
+   "circled plus operator"
+  ]
+ },
+ "bigotimes": {
+  "name": "big otimes",
+  "kw": [
+   "circled times",
+   "otimes operator",
+   "circled times operator"
+  ]
+ },
+ "bigsqcup": {
+  "name": "large square union",
+  "kw": [
+   "big sqcup",
+   "disjoint union",
+   "square cup",
+   "indexed disjoint union",
+   "large square cup",
+   "square cup operator"
+  ]
+ },
+ "bigstar": {
+  "name": "large star",
+  "kw": [
+   "filled star",
+   "big star",
+   "black star",
+   "five-pointed star",
+   "solid star",
+   "filled five-pointed star",
+   "black five-pointed star"
+  ]
+ },
+ "bigtriangledown": {
+  "name": "large down triangle",
+  "kw": [
+   "big triangle down",
+   "downward triangle",
+   "big down triangle",
+   "downward pointing triangle",
+   "triangle pointing down",
+   "open down triangle"
+  ]
+ },
+ "bigtriangleup": {
+  "name": "large up triangle",
+  "kw": [
+   "big triangle up",
+   "upward triangle",
+   "big up triangle",
+   "upward pointing triangle",
+   "triangle pointing up",
+   "open up triangle"
+  ]
+ },
+ "biguplus": {
+  "name": "large union plus",
+  "kw": [
+   "big uplus",
+   "multiset union",
+   "union plus operator",
+   "plus union",
+   "union with plus"
+  ]
+ },
+ "bigvee": {
+  "name": "large logical or",
+  "kw": [
+   "big vee",
+   "disjunction",
+   "join",
+   "supremum",
+   "large vee",
+   "logical or",
+   "indexed disjunction",
+   "least upper bound"
+  ]
+ },
+ "bigwedge": {
+  "name": "large logical and",
+  "kw": [
+   "big wedge",
+   "conjunction",
+   "meet",
+   "infimum",
+   "large wedge",
+   "logical and",
+   "indexed conjunction",
+   "greatest lower bound"
+  ]
+ },
+ "binom": {
+  "name": "binomial coefficient",
+  "kw": [
+   "choose",
+   "n choose k",
+   "combinations",
+   "combination",
+   "ncr",
+   "n choose r"
+  ]
+ },
+ "blacklozenge": {
+  "name": "black lozenge",
+  "kw": [
+   "filled diamond",
+   "solid diamond",
+   "diamond",
+   "filled lozenge",
+   "solid lozenge",
+   "black diamond",
+   "lozenge operator",
+   "diamond operator"
+  ]
+ },
+ "blacksquare": {
+  "name": "black square",
+  "kw": [
+   "filled square",
+   "solid square",
+   "qed",
+   "end of proof",
+   "tombstone",
+   "halmos",
+   "end proof",
+   "proof marker",
+   "filled box",
+   "black box"
+  ]
+ },
+ "blacktriangle": {
+  "name": "black up triangle",
+  "kw": [
+   "filled triangle",
+   "solid triangle",
+   "upward triangle",
+   "filled up triangle",
+   "solid up triangle",
+   "filled upward triangle",
+   "black upward triangle"
+  ]
+ },
+ "blacktriangledown": {
+  "name": "black down triangle",
+  "kw": [
+   "filled down triangle",
+   "solid down triangle",
+   "downward triangle",
+   "filled downward triangle",
+   "solid downward triangle",
+   "black downward triangle"
+  ]
+ },
+ "blacktriangleleft": {
+  "name": "black left triangle",
+  "kw": [
+   "filled left triangle",
+   "solid left triangle",
+   "leftward triangle",
+   "filled leftward triangle",
+   "solid leftward triangle",
+   "left pointing triangle",
+   "leftward pointing triangle"
+  ]
+ },
+ "blacktriangleright": {
+  "name": "black right triangle",
+  "kw": [
+   "filled right triangle",
+   "solid right triangle",
+   "rightward triangle",
+   "filled rightward triangle",
+   "solid rightward triangle",
+   "right pointing triangle",
+   "rightward pointing triangle"
+  ]
+ },
+ "bmod": {
+  "name": "binary mod",
+  "kw": [
+   "mod",
+   "modulo",
+   "remainder",
+   "modulo operator",
+   "remainder operator",
+   "binary modulo",
+   "modulo operation"
+  ]
+ },
+ "boldsymbol": {
+  "name": "bold symbol",
+  "kw": [
+   "bold math",
+   "bold italic",
+   "boldface",
+   "vector notation",
+   "vector bold",
+   "bold",
+   "italic bold",
+   "bold greek",
+   "bold matrix"
+  ]
+ },
+ "bot": {
+  "name": "bottom",
+  "kw": [
+   "false",
+   "bottom element",
+   "least element",
+   "falsum"
+  ]
+ },
+ "bowtie": {
+  "name": "bow tie",
+  "kw": [
+   "join",
+   "natural join",
+   "database join",
+   "relational join"
+  ]
+ },
+ "Box": {
+  "name": "open square",
+  "kw": [
+   "modal box",
+   "necessity",
+   "open box",
+   "qed",
+   "white square",
+   "empty box",
+   "box operator",
+   "necessity operator",
+   "modal square"
+  ]
+ },
+ "boxast": {
+  "name": "squared asterisk",
+  "kw": [
+   "box asterisk",
+   "asterisk in box",
+   "boxed asterisk",
+   "asterisk square",
+   "star in box",
+   "boxed star",
+   "asterisk box",
+   "box with asterisk"
+  ]
+ },
+ "boxbar": {
+  "name": "squared bar",
+  "kw": [
+   "bar in box",
+   "barred square",
+   "bar square",
+   "boxed bar",
+   "vertical bar in box",
+   "bar in square",
+   "box with bar",
+   "square with bar"
+  ]
+ },
+ "boxbox": {
+  "name": "squared square",
+  "kw": [
+   "box in box",
+   "double square",
+   "nested square",
+   "boxed box",
+   "double box",
+   "square in square",
+   "nested box",
+   "two squares",
+   "box within box"
+  ]
+ },
+ "boxbslash": {
+  "name": "squared backslash",
+  "kw": [
+   "box backslash",
+   "backslash in box",
+   "backslash square",
+   "boxed backslash",
+   "backslash in square",
+   "slashed square",
+   "diagonal in box",
+   "box with backslash",
+   "square with backslash"
+  ]
+ },
+ "boxcircle": {
+  "name": "squared circle",
+  "kw": [
+   "circle in box",
+   "small circle in square",
+   "boxed circle",
+   "circle box",
+   "circle square",
+   "circle inside box",
+   "box with circle"
+  ]
+ },
+ "boxdot": {
+  "name": "boxed dot",
+  "kw": [
+   "squared dot",
+   "dot in box",
+   "dot box",
+   "dot in square",
+   "square dot",
+   "dot inside box"
+  ]
+ },
+ "boxed": {
+  "name": "boxed formula",
+  "kw": [
+   "framed",
+   "frame",
+   "framed equation",
+   "boxed equation",
+   "box around formula",
+   "highlight formula"
+  ]
+ },
+ "boxminus": {
+  "name": "boxed minus",
+  "kw": [
+   "squared minus",
+   "minus in box",
+   "minus box",
+   "minus in square",
+   "square minus",
+   "minus inside box",
+   "box subtraction"
+  ]
+ },
+ "boxplus": {
+  "name": "boxed plus",
+  "kw": [
+   "squared plus",
+   "plus in box",
+   "plus box",
+   "plus in square",
+   "square plus",
+   "plus inside box",
+   "box addition"
+  ]
+ },
+ "boxslash": {
+  "name": "squared slash",
+  "kw": [
+   "box slash",
+   "slash in box",
+   "slash box",
+   "boxed slash",
+   "slash in square",
+   "diagonal in box",
+   "box diagonal",
+   "slashed box"
+  ]
+ },
+ "boxtimes": {
+  "name": "boxed times",
+  "kw": [
+   "box times",
+   "squared times",
+   "external tensor product",
+   "times box",
+   "times in square",
+   "square times",
+   "box multiplication",
+   "tensor box"
+  ]
+ },
+ "breve": {
+  "name": "breve accent",
+  "kw": [
+   "short accent",
+   "curved accent",
+   "short mark",
+   "u shaped accent",
+   "short vowel mark"
+  ]
+ },
+ "bullet": {
+  "name": "bullet",
+  "kw": [
+   "dot",
+   "filled circle",
+   "list marker",
+   "bullet point",
+   "solid dot",
+   "filled dot",
+   "black dot",
+   "list dot"
+  ]
+ },
+ "bumpeq": {
+  "name": "bump equals",
+  "kw": [
+   "bumpy equal",
+   "equals with bump"
+  ]
+ },
+ "Bumpeq": {
+  "name": "geometrically equivalent",
+  "kw": [
+   "bumpy equals",
+   "bump equals",
+   "geometric equivalence",
+   "bump equivalence",
+   "double bump equals",
+   "equiv with bump",
+   "geometric equals"
+  ]
+ },
+ "c": {
+  "name": "cedilla",
+  "kw": [
+   "descender hook",
+   "cedilla accent",
+   "soft accent",
+   "tail accent"
+  ]
+ },
+ "cancel": {
+  "name": "cancel",
+  "kw": [
+   "strike out",
+   "cancellation",
+   "strikethrough",
+   "cross out",
+   "slash through",
+   "strike through",
+   "cross through",
+   "crossing out"
+  ]
+ },
+ "cap": {
+  "name": "intersection",
+  "kw": [
+   "meet",
+   "set intersection",
+   "intersection of sets",
+   "overlap",
+   "common part"
+  ]
+ },
+ "Cap": {
+  "name": "double intersection",
+  "kw": [
+   "double cap",
+   "double cap symbol",
+   "capital intersection"
+  ]
+ },
+ "capitalDifferentialD": {
+  "name": "capital differential d",
+  "kw": [
+   "double-struck d",
+   "uppercase differential",
+   "double struck capital d",
+   "blackboard bold d"
+  ]
+ },
+ "cdot": {
+  "name": "centered dot",
+  "kw": [
+   "multiplication dot",
+   "middle dot",
+   "dot",
+   "dot operator",
+   "times",
+   "product dot"
+  ]
+ },
+ "cdots": {
+  "name": "centered ellipsis",
+  "kw": [
+   "ellipsis",
+   "three dots",
+   "midline ellipsis",
+   "center dots",
+   "middle dots",
+   "horizontal ellipsis",
+   "centered dots",
+   "midline dots",
+   "continuation dots"
+  ]
+ },
+ "ce": {
+  "name": "ce chemical formula",
+  "kw": [
+   "chemical formula",
+   "mhchem",
+   "reaction",
+   "chemical equation",
+   "chem equation",
+   "molecule formula",
+   "compound formula"
+  ]
+ },
+ "cfrac": {
+  "name": "continued fraction",
+  "kw": [
+   "nested fraction",
+   "layered fraction",
+   "stacked fraction",
+   "big fraction"
+  ]
+ },
+ "ch": {
+  "name": "ch chemical formula",
+  "kw": [
+   "chemical formula",
+   "reaction",
+   "chemical equation",
+   "chem equation",
+   "molecule formula",
+   "compound formula"
+  ]
+ },
+ "check": {
+  "name": "check accent",
+  "kw": [
+   "caron",
+   "hacek",
+   "inverted hat",
+   "wedge accent",
+   "check mark accent",
+   "v shaped accent",
+   "vee accent"
+  ]
+ },
+ "checkmark": {
+  "name": "check mark",
+  "kw": [
+   "tick",
+   "tick mark",
+   "correct",
+   "right sign",
+   "correct sign"
+  ]
+ },
+ "chi": {
+  "name": "chi",
+  "kw": [
+   "chi-square",
+   "chi distribution",
+   "chi squared"
+  ]
+ },
+ "circ": {
+  "name": "composition",
+  "kw": [
+   "function composition",
+   "compose",
+   "composed with",
+   "small circle",
+   "open circle",
+   "ring operator",
+   "circle operator",
+   "function circle"
+  ]
+ },
+ "circeq": {
+  "name": "circle equals",
+  "kw": [
+   "circled equals",
+   "ring equal",
+   "ring equals",
+   "ring equal sign",
+   "equals in circle",
+   "equal in circle"
+  ]
+ },
+ "circlearrowleft": {
+  "name": "counterclockwise circled arrow",
+  "kw": [
+   "anticlockwise",
+   "rotation",
+   "anticlockwise arrow",
+   "anticlockwise circle arrow",
+   "left circled arrow"
+  ]
+ },
+ "circlearrowright": {
+  "name": "clockwise circled arrow",
+  "kw": [
+   "rotation",
+   "right circled arrow",
+   "cw arrow",
+   "cyclic arrow",
+   "cycle arrow"
+  ]
+ },
+ "circledast": {
+  "name": "circled asterisk",
+  "kw": [
+   "circle star",
+   "asterisk circle",
+   "asterisk in circle",
+   "star in circle",
+   "circled star",
+   "star circle",
+   "circled star operator"
+  ]
+ },
+ "circledcirc": {
+  "name": "circled circle",
+  "kw": [
+   "circled ring",
+   "double circle",
+   "circle in circle",
+   "ring in circle",
+   "circled small circle",
+   "ring circle",
+   "circ in circle"
+  ]
+ },
+ "circleddash": {
+  "name": "circled dash",
+  "kw": [
+   "circled minus",
+   "dash in circle",
+   "minus in circle",
+   "circle minus",
+   "circled hyphen",
+   "circle minus sign",
+   "dash circle"
+  ]
+ },
+ "circledR": {
+  "name": "registered sign",
+  "kw": [
+   "registered trademark",
+   "r in circle"
+  ]
+ },
+ "circledS": {
+  "name": "circled S",
+  "kw": [
+   "circled capital s",
+   "circled s",
+   "s in circle",
+   "capital s in circle",
+   "circled letter s",
+   "circle capital s",
+   "circled capital letter s",
+   "s circled"
+  ]
+ },
+ "clubsuit": {
+  "name": "club suit",
+  "kw": [
+   "clubs",
+   "black club",
+   "suit of clubs"
+  ]
+ },
+ "colon": {
+  "name": "colon",
+  "kw": []
+ },
+ "Colon": {
+  "name": "relation colon",
+  "kw": [
+   "proportion",
+   "double colon",
+   "colon colon"
+  ]
+ },
+ "Colonapprox": {
+  "name": "double colon approx",
+  "kw": [
+   "colon approximate",
+   "colon colon approximately",
+   "double colon approximate",
+   "colon colon approximate",
+   "double colon approximately",
+   "colon approximately",
+   "approx double colon",
+   "approximately double colon"
+  ]
+ },
+ "colondash": {
+  "name": "single colon minus",
+  "kw": [
+   "colon hyphen",
+   "colon relation",
+   "single colon dash",
+   "colon with dash",
+   "colon hyphen relation"
+  ]
+ },
+ "Colondash": {
+  "name": "double colon minus",
+  "kw": [
+   "double colon dash",
+   "colon colon dash",
+   "double colon hyphen",
+   "colon colon hyphen"
+  ]
+ },
+ "Coloneq": {
+  "name": "double colon equals",
+  "kw": [
+   "defined as",
+   "double colon definition",
+   "bnf",
+   "equals double colon",
+   "double colon equality",
+   "definition colon"
+  ]
+ },
+ "coloneqq": {
+  "name": "colon equals",
+  "kw": [
+   "defined as",
+   "defined to be",
+   "assignment",
+   "assignment operator",
+   "equal by definition",
+   "defined by",
+   "definition symbol"
+  ]
+ },
+ "Colonsim": {
+  "name": "double colon sim",
+  "kw": [
+   "colon similar",
+   "colon colon similar",
+   "double colon tilde",
+   "colon colon tilde",
+   "colon tilde",
+   "double colon similar"
+  ]
+ },
+ "complement": {
+  "name": "complement symbol",
+  "kw": [
+   "set complement",
+   "complement of a set"
+  ]
+ },
+ "cong": {
+  "name": "congruent",
+  "kw": [
+   "isomorphic",
+   "congruence relation",
+   "congruent to",
+   "is congruent to",
+   "congruence"
+  ]
+ },
+ "coppa": {
+  "name": "coppa",
+  "kw": [
+   "qoppa",
+   "koppa",
+   "archaic greek koppa",
+   "archaic coppa",
+   "archaic greek coppa"
+  ]
+ },
+ "Coppa": {
+  "name": "capital coppa",
+  "kw": [
+   "capital qoppa",
+   "capital koppa",
+   "greek koppa",
+   "uppercase coppa",
+   "uppercase qoppa",
+   "uppercase koppa",
+   "archaic capital coppa"
+  ]
+ },
+ "coprod": {
+  "name": "coproduct",
+  "kw": [
+   "coproduct operator",
+   "coproduct symbol",
+   "disjoint union",
+   "coproduct sign",
+   "disjoint union symbol",
+   "disjoint union operator"
+  ]
+ },
+ "cos": {
+  "name": "cosine",
+  "kw": [
+   "cosine function"
+  ]
+ },
+ "cosec": {
+  "name": "cosecant",
+  "kw": [
+   "cosecant function",
+   "reciprocal sine"
+  ]
+ },
+ "cosh": {
+  "name": "hyperbolic cosine",
+  "kw": [
+   "hyperbolic cosine function"
+  ]
+ },
+ "cot": {
+  "name": "cotangent",
+  "kw": [
+   "cotangent function"
+  ]
+ },
+ "cotg": {
+  "name": "cotangent",
+  "kw": [
+   "cotangent function"
+  ]
+ },
+ "coth": {
+  "name": "hyperbolic cotangent",
+  "kw": [
+   "hyperbolic cotangent function"
+  ]
+ },
+ "csc": {
+  "name": "cosecant",
+  "kw": [
+   "cosecant function",
+   "reciprocal sine"
+  ]
+ },
+ "ctg": {
+  "name": "cotangent",
+  "kw": [
+   "cotangent function"
+  ]
+ },
+ "cth": {
+  "name": "hyperbolic cotangent",
+  "kw": [
+   "hyperbolic cotangent function"
+  ]
+ },
+ "cup": {
+  "name": "union",
+  "kw": [
+   "set union",
+   "union symbol",
+   "union of sets",
+   "union operator",
+   "set union operator"
+  ]
+ },
+ "Cup": {
+  "name": "double union",
+  "kw": [
+   "double cup",
+   "double cup union",
+   "double union symbol",
+   "double union operator",
+   "double cup symbol",
+   "double union sign"
+  ]
+ },
+ "curlyeqprec": {
+  "name": "equal or precedes",
+  "kw": [
+   "curly equal precedes",
+   "curly precedes equal",
+   "curly preceq",
+   "precedes equal curly"
+  ]
+ },
+ "curlyeqsucc": {
+  "name": "equal or succeeds",
+  "kw": [
+   "succeeds or equal",
+   "curly equal succeeds",
+   "succeeds or equals",
+   "curly succeeds equal",
+   "curly succeq",
+   "succeeds equal curly"
+  ]
+ },
+ "curlyvee": {
+  "name": "curly vee",
+  "kw": [
+   "curly or",
+   "curved vee",
+   "curly logical or",
+   "curly or operator",
+   "curved or",
+   "vee with curve"
+  ]
+ },
+ "curlywedge": {
+  "name": "curly wedge",
+  "kw": [
+   "curly and",
+   "curved wedge",
+   "curly logical and",
+   "curly and operator",
+   "curved and",
+   "wedge with curve"
+  ]
+ },
+ "curvearrowleft": {
+  "name": "curve arrow left",
+  "kw": [
+   "curved left arrow",
+   "left curve arrow",
+   "anticlockwise arrow",
+   "left curved arrow",
+   "counterclockwise arrow",
+   "leftward curved arrow",
+   "anticlockwise curved arrow"
+  ]
+ },
+ "curvearrowright": {
+  "name": "curve arrow right",
+  "kw": [
+   "curved right arrow",
+   "right curve arrow",
+   "clockwise arrow",
+   "right curved arrow",
+   "clockwise curved arrow",
+   "rightward curved arrow"
+  ]
+ },
+ "dagger": {
+  "name": "dagger",
+  "kw": [
+   "single dagger",
+   "conjugate transpose",
+   "adjoint",
+   "obelisk",
+   "hermitian conjugate",
+   "hermitian adjoint",
+   "footnote mark"
+  ]
+ },
+ "daleth": {
+  "name": "daleth",
+  "kw": [
+   "fourth hebrew letter"
+  ]
+ },
+ "dashcolon": {
+  "name": "short dash colon",
+  "kw": [
+   "colon dash",
+   "excess",
+   "dashed colon",
+   "colon minus",
+   "short dashed colon",
+   "colon short dash"
+  ]
+ },
+ "Dashcolon": {
+  "name": "long dash colon",
+  "kw": [
+   "colon dash",
+   "geometric proportion",
+   "long dashed colon",
+   "colon long dash",
+   "long minus colon"
+  ]
+ },
+ "dashleftarrow": {
+  "name": "dash left arrow",
+  "kw": [
+   "dashed left arrow",
+   "dash arrow left",
+   "leftward dashed arrow",
+   "dashed arrow left"
+  ]
+ },
+ "dashrightarrow": {
+  "name": "dash right arrow",
+  "kw": [
+   "dashed right arrow",
+   "dash arrow right",
+   "rightward dashed arrow",
+   "dashed arrow right"
+  ]
+ },
+ "dashv": {
+  "name": "left tack",
+  "kw": [
+   "reverse turnstile",
+   "left turnstile",
+   "reverse tack",
+   "turnstile reversed"
+  ]
+ },
+ "dbinom": {
+  "name": "display binomial",
+  "kw": [
+   "large binomial",
+   "display choose",
+   "combination"
+  ]
+ },
+ "dblcolon": {
+  "name": "double colon",
+  "kw": [
+   "proportion",
+   "ratio double colon",
+   "proportion double colon",
+   "ratio colon colon"
+  ]
+ },
+ "ddagger": {
+  "name": "double dagger",
+  "kw": [
+   "diesis",
+   "double cross",
+   "double obelisk",
+   "footnote mark"
+  ]
+ },
+ "ddot": {
+  "name": "double dot",
+  "kw": [
+   "two dots",
+   "double dot accent",
+   "second derivative",
+   "second time derivative",
+   "acceleration notation",
+   "diaeresis",
+   "double dot derivative",
+   "newton double dot",
+   "second derivative notation",
+   "two dot derivative",
+   "double overdot"
+  ]
+ },
+ "ddots": {
+  "name": "diagonal dots",
+  "kw": [
+   "diagonal ellipsis",
+   "matrix dots",
+   "descending dots",
+   "descending diagonal"
+  ]
+ },
+ "deg": {
+  "name": "degree",
+  "kw": [
+   "polynomial degree",
+   "degree operator",
+   "degree function",
+   "degree of a polynomial"
+  ]
+ },
+ "degree": {
+  "name": "degree sign",
+  "kw": [
+   "degrees",
+   "angle degree",
+   "degree symbol",
+   "degree measure"
+  ]
+ },
+ "delta": {
+  "name": "delta",
+  "kw": [
+   "lowercase delta",
+   "small delta",
+   "increment",
+   "variation"
+  ]
+ },
+ "Delta": {
+  "name": "capital delta",
+  "kw": [
+   "change",
+   "increment",
+   "symmetric difference",
+   "delta laplacian",
+   "harmonic operator",
+   "uppercase delta",
+   "big delta",
+   "difference"
+  ]
+ },
+ "det": {
+  "name": "determinant",
+  "kw": [
+   "matrix determinant",
+   "determinant function",
+   "determinant of a matrix"
+  ]
+ },
+ "dfrac": {
+  "name": "display fraction",
+  "kw": [
+   "large fraction",
+   "display style fraction",
+   "big fraction",
+   "stacked fraction",
+   "two-storey fraction",
+   "two-story fraction"
+  ]
+ },
+ "diagup": {
+  "name": "diagonal up",
+  "kw": [
+   "up diagonal",
+   "diagonal slash",
+   "rising diagonal",
+   "upward diagonal",
+   "diagonal stroke",
+   "diagonal line"
+  ]
+ },
+ "diamond": {
+  "name": "diamond",
+  "kw": [
+   "diamond operator",
+   "rhombus",
+   "modal diamond",
+   "possibility"
+  ]
+ },
+ "Diamond": {
+  "name": "white diamond",
+  "kw": [
+   "capital diamond",
+   "large diamond",
+   "diamond operator",
+   "modal diamond",
+   "big diamond",
+   "uppercase diamond"
+  ]
+ },
+ "diamondsuit": {
+  "name": "diamond suit",
+  "kw": [
+   "diamonds",
+   "white diamond",
+   "diamond",
+   "suit of diamonds"
+  ]
+ },
+ "differencedelta": {
+  "name": "difference delta",
+  "kw": [
+   "increment",
+   "difference operator",
+   "delta",
+   "finite difference",
+   "small change",
+   "delta difference"
+  ]
+ },
+ "digamma": {
+  "name": "digamma",
+  "kw": [
+   "double gamma"
+  ]
+ },
+ "dim": {
+  "name": "dimension",
+  "kw": [
+   "dimension operator",
+   "dimension function"
+  ]
+ },
+ "div": {
+  "name": "division sign",
+  "kw": [
+   "divide",
+   "division",
+   "division operator",
+   "divided by",
+   "obelus",
+   "divide sign"
+  ]
+ },
+ "divideontimes": {
+  "name": "division times",
+  "kw": [
+   "divide times sign",
+   "divide with times",
+   "times divide",
+   "divide times operator"
+  ]
+ },
+ "divides": {
+  "name": "divides",
+  "kw": [
+   "divides relation",
+   "divisor",
+   "vertical bar",
+   "divides sign",
+   "divisibility",
+   "is a factor of"
+  ]
+ },
+ "dot": {
+  "name": "dot",
+  "kw": [
+   "dot accent",
+   "overdot",
+   "time derivative",
+   "newton dot",
+   "derivative dot",
+   "dot derivative",
+   "dot notation",
+   "recurring",
+   "derivative",
+   "first derivative"
+  ]
+ },
+ "doteq": {
+  "name": "dot equals",
+  "kw": [
+   "dot equal",
+   "equals with dot",
+   "equals dot",
+   "equal with dot",
+   "dotted equals",
+   "equals dotted",
+   "dot equality"
+  ]
+ },
+ "Doteq": {
+  "name": "geometrically equal",
+  "kw": [
+   "geometric equality",
+   "double dot equal",
+   "equals with dots",
+   "double dot equals",
+   "double dotted equals"
+  ]
+ },
+ "dotplus": {
+  "name": "dot plus",
+  "kw": [
+   "plus with dot",
+   "plus dot",
+   "dotted plus",
+   "plus dot operator",
+   "plus with a dot"
+  ]
+ },
+ "doublebarwedge": {
+  "name": "double bar wedge",
+  "kw": [
+   "wedge with double bar",
+   "double barred wedge",
+   "wedge with two bars"
+  ]
+ },
+ "doubleprime": {
+  "name": "double prime",
+  "kw": [
+   "seconds",
+   "second derivative",
+   "inch"
+  ]
+ },
+ "downarrow": {
+  "name": "down arrow",
+  "kw": [
+   "decreases",
+   "descending",
+   "arrow down",
+   "downwards arrow",
+   "descending arrow",
+   "downward arrow",
+   "decreasing"
+  ]
+ },
+ "Downarrow": {
+  "name": "downwards double arrow",
+  "kw": [
+   "double down arrow",
+   "double arrow down",
+   "downward double arrow",
+   "double downward arrow"
+  ]
+ },
+ "downdownarrows": {
+  "name": "downwards paired arrows",
+  "kw": [
+   "two down arrows",
+   "double down arrows",
+   "paired down arrows",
+   "two downward arrows",
+   "double downward arrows",
+   "paired downwards arrows",
+   "two down pointing arrows"
+  ]
+ },
+ "downharpoonleft": {
+  "name": "down harpoon left",
+  "kw": [
+   "harpoon down left",
+   "left down harpoon",
+   "down left harpoon",
+   "downward harpoon left",
+   "left harpoon down",
+   "harpoon left down"
+  ]
+ },
+ "downharpoonright": {
+  "name": "down harpoon right",
+  "kw": [
+   "harpoon down right",
+   "right down harpoon",
+   "down right harpoon",
+   "downward harpoon right",
+   "harpoon right down"
+  ]
+ },
+ "ell": {
+  "name": "ell",
+  "kw": [
+   "script l",
+   "cursive l",
+   "length symbol",
+   "script ell",
+   "handwritten l",
+   "calligraphic l"
+  ]
+ },
+ "emph": {
+  "name": "emphasis",
+  "kw": [
+   "emphasize",
+   "italic text",
+   "emphasized text",
+   "italicize",
+   "emphasized"
+  ]
+ },
+ "emptyset": {
+  "name": "empty set",
+  "kw": [
+   "null set",
+   "void set",
+   "the empty set"
+  ]
+ },
+ "enclose": {
+  "name": "enclose",
+  "kw": [
+   "box around",
+   "frame",
+   "surround",
+   "box",
+   "circle around",
+   "outline",
+   "border",
+   "draw box",
+   "put a box around",
+   "highlight",
+   "annotate"
+  ]
+ },
+ "enskip": {
+  "name": "half em space",
+  "kw": [
+   "half quad space",
+   "half quad",
+   "0.5em space"
+  ]
+ },
+ "enspace": {
+  "name": "enspace",
+  "kw": [
+   "half em space",
+   "half quad",
+   "en space"
+  ]
+ },
+ "epsilon": {
+  "name": "epsilon",
+  "kw": [
+   "greek e",
+   "small epsilon"
+  ]
+ },
+ "eqcirc": {
+  "name": "equals with circle",
+  "kw": [
+   "circle equals",
+   "ring equals",
+   "circle over equals",
+   "circled equals",
+   "circle on equals"
+  ]
+ },
+ "eqcolon": {
+  "name": "equals colon",
+  "kw": [
+   "defined as",
+   "definition equals",
+   "colon after equals",
+   "equals then colon",
+   "definition colon",
+   "colon after equal",
+   "equal followed by colon"
+  ]
+ },
+ "Eqcolon": {
+  "name": "equals double colon",
+  "kw": [
+   "double colon after equals",
+   "definition double colon",
+   "colon colon after equals",
+   "double colon definition",
+   "two colons after equals"
+  ]
+ },
+ "eqdef": {
+  "name": "equal by definition",
+  "kw": [
+   "defined as",
+   "definition equals",
+   "equals by definition",
+   "definition equal",
+   "defined equal",
+   "is defined as",
+   "definition symbol"
+  ]
+ },
+ "eqsim": {
+  "name": "equals similar",
+  "kw": [
+   "equal with tilde",
+   "tilde over equals",
+   "similar equals",
+   "similar equal",
+   "equal tilde",
+   "tilde equals",
+   "equals with tilde",
+   "tilde over equal"
+  ]
+ },
+ "eqslantgtr": {
+  "name": "equal or slanted greater than",
+  "kw": [
+   "slanted geq",
+   "slanted greater equal",
+   "slanted greater than or equal",
+   "greater than slanted equal",
+   "greater or slanted equal"
+  ]
+ },
+ "eqslantless": {
+  "name": "equal or slanted less than",
+  "kw": [
+   "slanted leq",
+   "slanted less equal",
+   "slanted less than or equal",
+   "less than slanted equal",
+   "less or slanted equal"
+  ]
+ },
+ "equiv": {
+  "name": "equivalent",
+  "kw": [
+   "identical to",
+   "congruent",
+   "triple bar",
+   "equivalence",
+   "triple equals",
+   "congruence"
+  ]
+ },
+ "eta": {
+  "name": "eta",
+  "kw": [
+   "viscosity",
+   "efficiency",
+   "small eta"
+  ]
+ },
+ "eth": {
+  "name": "eth",
+  "kw": [
+   "voiced th",
+   "crossed d",
+   "voiced dental fricative"
+  ]
+ },
+ "euro": {
+  "name": "euro sign",
+  "kw": [
+   "european currency"
+  ]
+ },
+ "exists": {
+  "name": "exists",
+  "kw": [
+   "existential quantifier",
+   "at least one",
+   "some",
+   "there exists",
+   "existence"
+  ]
+ },
+ "exp": {
+  "name": "exponential",
+  "kw": [
+   "e to the x",
+   "exponential function",
+   "e to the power x"
+  ]
+ },
+ "fallingdotseq": {
+  "name": "falling dots equal",
+  "kw": [
+   "approx equal",
+   "double dot equals",
+   "approximately equal",
+   "roughly equal",
+   "about equal",
+   "two dot equals",
+   "double dot approx",
+   "two dot approx",
+   "approx with dots"
+  ]
+ },
+ "fatsemi": {
+  "name": "fat semicolon",
+  "kw": [
+   "composition",
+   "semicolon operator",
+   "thick semicolon",
+   "bold semicolon",
+   "composition symbol",
+   "composition operator",
+   "vertical composition",
+   "semicolon composition"
+  ]
+ },
+ "Finv": {
+  "name": "turned F",
+  "kw": [
+   "inverted f",
+   "reversed f",
+   "turned f",
+   "turned capital f",
+   "rotated f",
+   "rotated capital f",
+   "upside down f",
+   "flipped f",
+   "backward f",
+   "mirror f"
+  ]
+ },
+ "flat": {
+  "name": "flat sign",
+  "kw": [
+   "bemol",
+   "lower by semitone",
+   "flat note",
+   "half step down"
+  ]
+ },
+ "forall": {
+  "name": "for all",
+  "kw": [
+   "universal quantifier",
+   "for every",
+   "for each",
+   "all values"
+  ]
+ },
+ "frac": {
+  "name": "fraction",
+  "kw": [
+   "over",
+   "divide",
+   "ratio",
+   "divided by",
+   "division",
+   "quotient",
+   "numerator denominator"
+  ]
+ },
+ "frown": {
+  "name": "frown",
+  "kw": [
+   "downward arc",
+   "inverted smile",
+   "arc down",
+   "upside down smile",
+   "concave down arc",
+   "inverted arc",
+   "downward smile"
+  ]
+ },
+ "Game": {
+  "name": "double-struck capital gamma",
+  "kw": [
+   "blackboard gamma",
+   "double-struck gamma",
+   "double-struck greek gamma",
+   "blackboard bold gamma",
+   "bb gamma",
+   "blackboard capital gamma",
+   "double line gamma",
+   "double struck capital gamma",
+   "capital blackboard gamma"
+  ]
+ },
+ "gamma": {
+  "name": "gamma",
+  "kw": [
+   "lower-case gamma",
+   "small gamma",
+   "lowercase gamma"
+  ]
+ },
+ "Gamma": {
+  "name": "capital gamma",
+  "kw": [
+   "greek gamma",
+   "uppercase gamma",
+   "upper case gamma",
+   "big gamma"
+  ]
+ },
+ "gcd": {
+  "name": "greatest common divisor",
+  "kw": [
+   "highest common factor",
+   "hcf",
+   "greatest common factor",
+   "gcf"
+  ]
+ },
+ "geq": {
+  "name": "greater than or equal",
+  "kw": [
+   "not less than",
+   "greater than or equal to",
+   "no less than",
+   "greater equal sign"
+  ]
+ },
+ "geqq": {
+  "name": "greater than over equal",
+  "kw": [
+   "double-line greater or equal",
+   "double greater equal",
+   "two line greater equal",
+   "double bar greater equal",
+   "greater equal double bar",
+   "greater over double equal",
+   "double underline greater equal"
+  ]
+ },
+ "geqslant": {
+  "name": "greater than or slanted equal",
+  "kw": [
+   "slanted greater or equal",
+   "inclined greater equal",
+   "slanted greater than or equal",
+   "greater than or equal slanted",
+   "inclined greater or equal",
+   "greater equal slanted",
+   "slant greater equal",
+   "slanted equal greater",
+   "greater with slanted equal"
+  ]
+ },
+ "gg": {
+  "name": "much greater than",
+  "kw": [
+   "far greater than",
+   "much larger than",
+   "double greater",
+   "much bigger than",
+   "significantly greater than",
+   "double greater than"
+  ]
+ },
+ "ggg": {
+  "name": "triple greater than",
+  "kw": [
+   "very much greater than",
+   "three greater signs",
+   "much much greater than",
+   "three greater than signs",
+   "triple much greater",
+   "very very greater than",
+   "greater greater greater",
+   "threefold greater"
+  ]
+ },
+ "gimel": {
+  "name": "gimel",
+  "kw": []
+ },
+ "gnapprox": {
+  "name": "greater than but not approximately equal",
+  "kw": [
+   "not approximately greater",
+   "not approximately equal greater",
+   "not approx greater than",
+   "not approximately greater than"
+  ]
+ },
+ "gneq": {
+  "name": "greater than but not equal",
+  "kw": [
+   "greater not equal",
+   "strictly greater not equal",
+   "not equal greater",
+   "greater than not equal",
+   "not equal to greater than",
+   "greater not equal to",
+   "strictly greater than not equal",
+   "not equal greater than"
+  ]
+ },
+ "gneqq": {
+  "name": "greater than but not equal double",
+  "kw": [
+   "double greater not equal",
+   "greater not equal variant",
+   "double not equal greater",
+   "double line greater not equal",
+   "greater than not equal double",
+   "double bar greater not equal",
+   "greater not equal double line",
+   "double underline greater not equal",
+   "double greater than not equal",
+   "greater not equal double bar"
+  ]
+ },
+ "gnsim": {
+  "name": "greater than but not similar",
+  "kw": [
+   "not similar greater",
+   "greater not similar relation",
+   "greater than not similar",
+   "not similar greater than",
+   "not similar to greater",
+   "greater not similar to",
+   "not similar relation greater"
+  ]
+ },
+ "gothicCapitalC": {
+  "name": "gothic capital C",
+  "kw": [
+   "fraktur capital c",
+   "blackletter capital c",
+   "old german capital c",
+   "gothic capital c",
+   "old german c",
+   "german gothic c",
+   "gothic letter c",
+   "fraktur letter c"
+  ]
+ },
+ "gothicCapitalH": {
+  "name": "gothic capital H",
+  "kw": [
+   "fraktur capital h",
+   "blackletter capital h",
+   "old german capital h",
+   "gothic capital h",
+   "old german h",
+   "german gothic h",
+   "gothic letter h",
+   "fraktur letter h"
+  ]
+ },
+ "gothicCapitalI": {
+  "name": "gothic capital I",
+  "kw": [
+   "fraktur capital i",
+   "blackletter capital i",
+   "old german capital i",
+   "gothic capital i",
+   "fraktur i",
+   "blackletter i",
+   "old german i",
+   "german gothic i",
+   "gothic letter i",
+   "fraktur letter i"
+  ]
+ },
+ "gothicCapitalR": {
+  "name": "gothic capital R",
+  "kw": [
+   "fraktur capital r",
+   "blackletter capital r",
+   "old german capital r",
+   "gothic capital r",
+   "fraktur r"
+  ]
+ },
+ "grave": {
+  "name": "grave accent",
+  "kw": [
+   "backtick accent",
+   "accent grave"
+  ]
+ },
+ "gt": {
+  "name": "greater than",
+  "kw": [
+   "greater-than sign",
+   "more than",
+   "larger than",
+   "bigger than"
+  ]
+ },
+ "gtrapprox": {
+  "name": "greater than or approximately equal",
+  "kw": [
+   "approximately greater than"
+  ]
+ },
+ "gtrdot": {
+  "name": "greater than with dot",
+  "kw": [
+   "dotted greater than",
+   "greater dot sign"
+  ]
+ },
+ "gtreqless": {
+  "name": "greater than, equal, or less than",
+  "kw": [
+   "greater less equal",
+   "less equal greater",
+   "greater equal or less"
+  ]
+ },
+ "gtreqqless": {
+  "name": "greater than, equal, or less than double",
+  "kw": [
+   "double greater equal less than",
+   "double greater less equal"
+  ]
+ },
+ "gtrless": {
+  "name": "greater than or less than",
+  "kw": [
+   "greater or less",
+   "less or greater"
+  ]
+ },
+ "gtrsim": {
+  "name": "greater than or similar to",
+  "kw": [
+   "greater or similar",
+   "similar greater",
+   "greater than similar",
+   "similar to greater",
+   "approximately greater"
+  ]
+ },
+ "gvertneqq": {
+  "name": "greater than but not equal to",
+  "kw": [
+   "not equal greater",
+   "vertical stroke greater",
+   "greater than not equal",
+   "not equal to greater",
+   "greater not equal to",
+   "vertical line greater",
+   "greater with vertical stroke"
+  ]
+ },
+ "H": {
+  "name": "double acute accent",
+  "kw": [
+   "double acute",
+   "hungarumlaut",
+   "hungarian accent"
+  ]
+ },
+ "hat": {
+  "name": "hat",
+  "kw": [
+   "circumflex",
+   "hat accent",
+   "unit vector",
+   "estimator",
+   "estimate",
+   "unit vector hat",
+   "estimator hat",
+   "parameter estimate",
+   "circumflex accent",
+   "vector hat",
+   "hat operator"
+  ]
+ },
+ "hbar": {
+  "name": "h bar",
+  "kw": [
+   "reduced planck constant",
+   "dirac constant",
+   "planck constant over 2 pi",
+   "dirac h"
+  ]
+ },
+ "heartsuit": {
+  "name": "heart suit",
+  "kw": [
+   "hearts",
+   "red heart",
+   "suit of hearts"
+  ]
+ },
+ "hom": {
+  "name": "hom",
+  "kw": [
+   "hom functor",
+   "hom set",
+   "hom space",
+   "set of morphisms",
+   "morphism set",
+   "homomorphism set"
+  ]
+ },
+ "hookleftarrow": {
+  "name": "hook left arrow",
+  "kw": [
+   "left hook arrow",
+   "inclusion arrow",
+   "left arrow hook",
+   "inclusion left arrow",
+   "hook arrow left"
+  ]
+ },
+ "hookrightarrow": {
+  "name": "hook right arrow",
+  "kw": [
+   "embedding",
+   "inclusion",
+   "right hook arrow",
+   "injection",
+   "injective map"
+  ]
+ },
+ "hphantom": {
+  "name": "horizontal phantom",
+  "kw": [
+   "invisible space",
+   "invisible horizontal space",
+   "horizontal placeholder",
+   "phantom width",
+   "horizontal phantom space"
+  ]
+ },
+ "hslash": {
+  "name": "h slash",
+  "kw": [
+   "slashed h",
+   "reduced planck constant",
+   "h with slash",
+   "slashed planck",
+   "planck constant slash",
+   "angular momentum h"
+  ]
+ },
+ "hspace": {
+  "name": "horizontal space",
+  "kw": [
+   "blank",
+   "gap",
+   "horizontal blank",
+   "horizontal gap",
+   "add space"
+  ]
+ },
+ "iff": {
+  "name": "if and only if",
+  "kw": [
+   "equivalent",
+   "equivalence",
+   "logical equivalence",
+   "double implication"
+  ]
+ },
+ "iiint": {
+  "name": "triple integral",
+  "kw": [
+   "volume integral",
+   "three integrals",
+   "3 integral",
+   "triple integration",
+   "integral over volume",
+   "3d integral"
+  ]
+ },
+ "iint": {
+  "name": "double integral",
+  "kw": [
+   "area integral",
+   "two integrals",
+   "2 integral",
+   "double integration",
+   "integral over area",
+   "2d integral"
+  ]
+ },
+ "Im": {
+  "name": "imaginary part symbol",
+  "kw": [
+   "imaginary part",
+   "imaginary component",
+   "imag",
+   "imaginary"
+  ]
+ },
+ "imageof": {
+  "name": "image-of symbol",
+  "kw": [
+   "image of",
+   "map image",
+   "function image",
+   "set image",
+   "image set"
+  ]
+ },
+ "imaginaryJ": {
+  "name": "imaginary unit j",
+  "kw": [
+   "upright j",
+   "imaginary unit",
+   "square root of minus one",
+   "sqrt minus one",
+   "j"
+  ]
+ },
+ "imath": {
+  "name": "dotless i",
+  "kw": [
+   "i without dot",
+   "dotless letter i",
+   "i no dot",
+   "i with no dot"
+  ]
+ },
+ "impliedby": {
+  "name": "implied by",
+  "kw": [
+   "reverse implication",
+   "follows from",
+   "leftwards implication",
+   "is implied by"
+  ]
+ },
+ "implies": {
+  "name": "implies",
+  "kw": [
+   "implication",
+   "yields",
+   "logical implication",
+   "rightwards implication",
+   "right double arrow",
+   "if then"
+  ]
+ },
+ "in": {
+  "name": "element of",
+  "kw": [
+   "belongs to",
+   "membership",
+   "is an element of",
+   "member of"
+  ]
+ },
+ "inf": {
+  "name": "infimum",
+  "kw": [
+   "greatest lower bound",
+   "glb"
+  ]
+ },
+ "infty": {
+  "name": "infinity",
+  "kw": []
+ },
+ "injlim": {
+  "name": "injective limit",
+  "kw": [
+   "direct limit",
+   "colimit",
+   "inductive limit",
+   "inj lim",
+   "directed limit",
+   "limit of directed system"
+  ]
+ },
+ "int": {
+  "name": "integral",
+  "kw": [
+   "integral sign",
+   "integration",
+   "area under curve"
+  ]
+ },
+ "intclockwise": {
+  "name": "clockwise integral",
+  "kw": [
+   "clockwise loop integral",
+   "clockwise line integral",
+   "clockwise circulation",
+   "clockwise closed integral"
+  ]
+ },
+ "intctrclockwise": {
+  "name": "counterclockwise integral",
+  "kw": [
+   "anticlockwise integral",
+   "counterclockwise contour integral",
+   "counterclockwise loop integral",
+   "anticlockwise contour integral",
+   "counterclockwise line integral",
+   "anticlockwise line integral"
+  ]
+ },
+ "intercal": {
+  "name": "intercal",
+  "kw": [
+   "transpose",
+   "intercalate",
+   "transpose symbol",
+   "transpose operator",
+   "matrix transpose"
+  ]
+ },
+ "interleave": {
+  "name": "interleave",
+  "kw": [
+   "interleaving",
+   "interleaving operator",
+   "interleaving relation",
+   "interleave symbol",
+   "shuffle operator",
+   "interleaving symbol"
+  ]
+ },
+ "intop": {
+  "name": "integral sign with limits",
+  "kw": [
+   "large integral sign",
+   "display integral sign",
+   "integral operator",
+   "big integral",
+   "display style integral"
+  ]
+ },
+ "iota": {
+  "name": "iota",
+  "kw": [
+   "lowercase iota",
+   "small iota"
+  ]
+ },
+ "jmath": {
+  "name": "dotless j",
+  "kw": [
+   "j without dot",
+   "j no dot",
+   "j with no dot"
+  ]
+ },
+ "kappa": {
+  "name": "kappa",
+  "kw": [
+   "lowercase kappa",
+   "small kappa"
+  ]
+ },
+ "Kappa": {
+  "name": "capital kappa",
+  "kw": [
+   "uppercase kappa",
+   "big kappa"
+  ]
+ },
+ "ker": {
+  "name": "kernel",
+  "kw": [
+   "null space",
+   "nullspace",
+   "zero space",
+   "preimage of zero"
+  ]
+ },
+ "lambda": {
+  "name": "lambda",
+  "kw": [
+   "lowercase lambda",
+   "small lambda"
+  ]
+ },
+ "Lambda": {
+  "name": "capital lambda",
+  "kw": [
+   "uppercase lambda",
+   "big lambda"
+  ]
+ },
+ "langle": {
+  "name": "left angle delimiter",
+  "kw": [
+   "left angle bracket",
+   "bra",
+   "open angle bracket",
+   "left bra",
+   "left vector bracket"
+  ]
+ },
+ "laplace": {
+  "name": "lowercase Laplace transform",
+  "kw": [
+   "laplace transform",
+   "script l",
+   "lowercase laplace transform",
+   "lowercase laplace",
+   "script laplace",
+   "small laplace"
+  ]
+ },
+ "Laplace": {
+  "name": "Laplace transform",
+  "kw": [
+   "laplace transform symbol",
+   "script l",
+   "laplace transform",
+   "script laplace",
+   "laplace transform operator"
+  ]
+ },
+ "Lbag": {
+  "name": "left bag delimiter",
+  "kw": [
+   "left bag",
+   "left s-shaped bag",
+   "left bag bracket"
+  ]
+ },
+ "lbrace": {
+  "name": "left brace",
+  "kw": [
+   "left curly brace",
+   "open brace",
+   "left curly bracket",
+   "open curly brace",
+   "opening curly brace",
+   "curly brace left"
+  ]
+ },
+ "lbrack": {
+  "name": "left square bracket",
+  "kw": [
+   "left bracket",
+   "open square bracket",
+   "square bracket",
+   "opening square bracket",
+   "square bracket left"
+  ]
+ },
+ "lceil": {
+  "name": "left ceiling",
+  "kw": [
+   "upper integer bracket",
+   "left ceiling bracket"
+  ]
+ },
+ "ldotp": {
+  "name": "low dot",
+  "kw": [
+   "period",
+   "punctuation dot",
+   "baseline dot",
+   "baseline period",
+   "low period",
+   "dot punctuation",
+   "full stop",
+   "math dot"
+  ]
+ },
+ "ldots": {
+  "name": "ellipsis",
+  "kw": [
+   "low dots",
+   "horizontal ellipsis",
+   "three dots",
+   "horizontal dots",
+   "omission dots",
+   "continuation dots"
+  ]
+ },
+ "leadsto": {
+  "name": "leads to",
+  "kw": [
+   "squiggly arrow",
+   "rightwards wave arrow",
+   "right squiggle arrow",
+   "right squiggly arrow",
+   "wavy right arrow",
+   "rightwards squiggly arrow",
+   "squiggle right arrow",
+   "arrow with wave",
+   "reduction arrow",
+   "rewriting arrow"
+  ]
+ },
+ "leftarrow": {
+  "name": "left arrow",
+  "kw": [
+   "leftwards arrow",
+   "arrow pointing left",
+   "reverse arrow",
+   "assignment arrow",
+   "left pointing arrow",
+   "return arrow",
+   "backwards arrow",
+   "left direction arrow"
+  ]
+ },
+ "Leftarrow": {
+  "name": "leftwards double arrow",
+  "kw": [
+   "double left arrow",
+   "left double arrow",
+   "reverse implication",
+   "double leftwards arrow",
+   "left implication",
+   "arrow double left"
+  ]
+ },
+ "leftarrowtail": {
+  "name": "left arrow with tail",
+  "kw": [
+   "leftwards tail arrow",
+   "arrow with tail left",
+   "tail arrow",
+   "left tailed arrow",
+   "leftwards arrow with tail",
+   "tail arrow left",
+   "arrow tail left"
+  ]
+ },
+ "leftarrowtriangle": {
+  "name": "left triangle arrow",
+  "kw": [
+   "triangle-headed left arrow",
+   "triangle arrow left",
+   "triangle left arrow",
+   "left arrow with triangle head",
+   "triangle head left arrow",
+   "leftwards triangle headed arrow",
+   "arrow with triangle head left"
+  ]
+ },
+ "leftharpoondown": {
+  "name": "left harpoon down",
+  "kw": [
+   "leftwards harpoon down",
+   "harpoon down left",
+   "down barb left harpoon",
+   "left harpoon downwards",
+   "down harpoon left",
+   "leftwards harpoon downwards",
+   "downward left harpoon",
+   "harpoon left down"
+  ]
+ },
+ "leftharpoonup": {
+  "name": "left harpoon up",
+  "kw": [
+   "leftwards harpoon up",
+   "harpoon up left",
+   "up barb left harpoon",
+   "left harpoon upwards",
+   "leftwards harpoon upwards",
+   "upward left harpoon",
+   "harpoon left up"
+  ]
+ },
+ "leftleftarrows": {
+  "name": "paired left arrows",
+  "kw": [
+   "two left arrows",
+   "leftwards paired arrows",
+   "paired leftward arrows",
+   "left paired arrows",
+   "double left arrows",
+   "two leftward arrows",
+   "leftwards double arrows",
+   "parallel left arrows"
+  ]
+ },
+ "leftrightarrow": {
+  "name": "left right arrow",
+  "kw": [
+   "bidirectional arrow",
+   "double arrow",
+   "left-right arrow",
+   "two way arrow",
+   "two-way arrow",
+   "double headed arrow"
+  ]
+ },
+ "Leftrightarrow": {
+  "name": "left right double arrow",
+  "kw": [
+   "iff",
+   "if and only if",
+   "equivalent",
+   "equivalence arrow",
+   "double arrow",
+   "double left right arrow",
+   "left-right double arrow",
+   "biconditional",
+   "double implies",
+   "equivalent to"
+  ]
+ },
+ "leftrightarrows": {
+  "name": "paired left right arrows",
+  "kw": [
+   "left right paired arrows",
+   "two opposite arrows",
+   "opposite arrow pair",
+   "left right arrow pair",
+   "opposite direction arrows",
+   "paired opposite arrows",
+   "two way paired arrows",
+   "left and right arrows",
+   "opposing arrows",
+   "two opposite direction arrows"
+  ]
+ },
+ "leftrightarrowtriangle": {
+  "name": "left right triangle arrow",
+  "kw": [
+   "bidirectional triangle arrow",
+   "triangle-headed double arrow",
+   "left right triangle headed arrow",
+   "triangle headed left right arrow",
+   "bidirectional triangle headed arrow",
+   "two way triangle arrow",
+   "triangle double arrow",
+   "left right triangle arrowhead"
+  ]
+ },
+ "leftrightharpoons": {
+  "name": "left right harpoons",
+  "kw": [
+   "left right harpoon pair"
+  ]
+ },
+ "leftrightsquigarrow": {
+  "name": "left right squiggle arrow",
+  "kw": [
+   "bidirectional squiggle arrow",
+   "left right wave arrow",
+   "squiggly double arrow",
+   "bidirectional wave arrow",
+   "two way squiggle arrow",
+   "squiggle arrow both ways",
+   "double squiggle arrow"
+  ]
+ },
+ "leftslice": {
+  "name": "left slice",
+  "kw": [
+   "slice left",
+   "left slicing",
+   "slice notation left"
+  ]
+ },
+ "leftthreetimes": {
+  "name": "left threetimes",
+  "kw": [
+   "left semidirect product",
+   "semidirect product left",
+   "left triple times",
+   "left times three",
+   "three times left symbol",
+   "semidirect product left symbol"
+  ]
+ },
+ "leq": {
+  "name": "less than or equal",
+  "kw": [
+   "less than or equal to",
+   "at most",
+   "no greater than",
+   "smaller than or equal to"
+  ]
+ },
+ "leqq": {
+  "name": "double-line less than or equal",
+  "kw": [
+   "double le",
+   "double lined le"
+  ]
+ },
+ "leqslant": {
+  "name": "slanted less than or equal",
+  "kw": [
+   "oblique less equal",
+   "oblique less than or equal"
+  ]
+ },
+ "lessapprox": {
+  "name": "less than or approximately equal to",
+  "kw": [
+   "approximately less than",
+   "less than or approximately equal",
+   "approximately less than or equal",
+   "approx less equal"
+  ]
+ },
+ "lessdot": {
+  "name": "less than with dot",
+  "kw": [
+   "dotted less than",
+   "dot less",
+   "dot less than",
+   "dotted less"
+  ]
+ },
+ "lesseqgtr": {
+  "name": "less equal greater",
+  "kw": [
+   "less than equal greater",
+   "comparison less greater",
+   "less than equal greater than",
+   "less than equal or greater",
+   "less greater equal"
+  ]
+ },
+ "lesseqqgtr": {
+  "name": "less equal double greater",
+  "kw": [
+   "double-line less equal greater",
+   "less equal greater double",
+   "double line less equal greater",
+   "less equal greater double line",
+   "less eqq greater",
+   "double less equal greater"
+  ]
+ },
+ "lessgtr": {
+  "name": "less greater",
+  "kw": [
+   "less than or greater",
+   "less or greater",
+   "less than greater",
+   "less than or greater than"
+  ]
+ },
+ "lesssim": {
+  "name": "less than or similar to",
+  "kw": [
+   "approx less than",
+   "similar less than",
+   "less than approx",
+   "similar or less"
+  ]
+ },
+ "lfloor": {
+  "name": "left floor",
+  "kw": [
+   "floor left bracket",
+   "lower integer bracket",
+   "greatest integer left",
+   "floor left",
+   "greatest integer bracket"
+  ]
+ },
+ "lg": {
+  "name": "common logarithm",
+  "kw": [
+   "log base ten",
+   "decimal logarithm",
+   "log10",
+   "log ten",
+   "log base 10"
+  ]
+ },
+ "lgroup": {
+  "name": "left group",
+  "kw": [
+   "left grouping bracket",
+   "group left bracket",
+   "grouping left bracket",
+   "left grouping delimiter"
+  ]
+ },
+ "lhd": {
+  "name": "left-hand triangle",
+  "kw": [
+   "left triangle",
+   "normal subgroup",
+   "left-pointing triangle",
+   "triangleleft",
+   "left pointing triangle",
+   "left triangle relation",
+   "triangle left"
+  ]
+ },
+ "lightning": {
+  "name": "lightning bolt",
+  "kw": [
+   "thunderbolt",
+   "electric bolt",
+   "bolt symbol",
+   "high voltage symbol",
+   "high voltage sign"
+  ]
+ },
+ "lim": {
+  "name": "limit",
+  "kw": [
+   "limit operator",
+   "limiting value"
+  ]
+ },
+ "liminf": {
+  "name": "lim inf",
+  "kw": [
+   "lower limit",
+   "limit inferior",
+   "inferior limit",
+   "limit infimum"
+  ]
+ },
+ "limsup": {
+  "name": "lim sup",
+  "kw": [
+   "upper limit",
+   "limit superior",
+   "superior limit",
+   "limit supremum"
+  ]
+ },
+ "ll": {
+  "name": "much less than",
+  "kw": [
+   "far less than",
+   "double less than",
+   "much smaller than",
+   "far less"
+  ]
+ },
+ "llbracket": {
+  "name": "left double bracket",
+  "kw": [
+   "double open bracket",
+   "semantic bracket",
+   "double left bracket",
+   "left double square bracket",
+   "double open square bracket",
+   "semantic bracket left"
+  ]
+ },
+ "llcorner": {
+  "name": "left bottom corner",
+  "kw": [
+   "lower left corner",
+   "bottom left corner",
+   "left lower corner",
+   "bottom left bracket",
+   "lower left bracket"
+  ]
+ },
+ "Lleftarrow": {
+  "name": "leftwards triple arrow",
+  "kw": [
+   "triple left arrow",
+   "leftward triple arrow",
+   "triple arrow left",
+   "three left arrows"
+  ]
+ },
+ "lll": {
+  "name": "triple less than",
+  "kw": [
+   "much much less than",
+   "very much less than",
+   "three less than",
+   "less less less"
+  ]
+ },
+ "lmoustache": {
+  "name": "left moustache",
+  "kw": [
+   "left brace top",
+   "moustache bracket",
+   "left mustache",
+   "moustache left",
+   "mustache bracket",
+   "left curly bracket top",
+   "left brace upper"
+  ]
+ },
+ "ln": {
+  "name": "natural logarithm",
+  "kw": [
+   "log base e",
+   "natural log",
+   "log e",
+   "base e log",
+   "base e logarithm"
+  ]
+ },
+ "lnapprox": {
+  "name": "less than not approx",
+  "kw": [
+   "less than and not approximately",
+   "not approximately less than",
+   "less than not approximately equal",
+   "not approx less than"
+  ]
+ },
+ "lneq": {
+  "name": "less than not equal",
+  "kw": [
+   "less than and not equal",
+   "less than but not equal",
+   "not equal less than"
+  ]
+ },
+ "lneqq": {
+  "name": "less than not equal (double)",
+  "kw": [
+   "less than and not equal",
+   "less than not equal double",
+   "less than but not equal",
+   "less neq"
+  ]
+ },
+ "lnsim": {
+  "name": "less than not similar",
+  "kw": [
+   "less than and not similar",
+   "not similar less than",
+   "not similar less"
+  ]
+ },
+ "log": {
+  "name": "logarithm",
+  "kw": [
+   "log function",
+   "logarithmic function",
+   "log operator"
+  ]
+ },
+ "longleftarrow": {
+  "name": "long left arrow",
+  "kw": [
+   "leftwards long arrow",
+   "left long arrow",
+   "long arrow left",
+   "leftward long arrow",
+   "long leftwards arrow"
+  ]
+ },
+ "Longleftarrow": {
+  "name": "long leftwards double arrow",
+  "kw": [
+   "long double left arrow",
+   "long double leftwards arrow",
+   "long double arrow left"
+  ]
+ },
+ "longleftrightarrow": {
+  "name": "long left right arrow",
+  "kw": [
+   "long iff arrow",
+   "long double arrow",
+   "long bidirectional arrow",
+   "long double headed arrow",
+   "long equivalence arrow",
+   "if and only if arrow"
+  ]
+ },
+ "Longleftrightarrow": {
+  "name": "long left right double arrow",
+  "kw": [
+   "long iff",
+   "long equivalent",
+   "long double arrow",
+   "long double headed arrow",
+   "long equivalence double arrow",
+   "if and only if arrow",
+   "long if and only if"
+  ]
+ },
+ "longleftrightarrows": {
+  "name": "long left right paired arrows",
+  "kw": [
+   "long two-way arrows",
+   "reversible long arrow",
+   "long paired left right arrows",
+   "long inverse arrows",
+   "long adjunction arrows",
+   "long reversible arrows",
+   "paired long arrows"
+  ]
+ },
+ "longLeftrightharpoons": {
+  "name": "long left right harpoons",
+  "kw": [
+   "equilibrium arrow",
+   "reversible reaction arrow",
+   "long equilibrium arrow",
+   "long harpoon arrows",
+   "long equilibrium harpoons",
+   "long reversible reaction arrow"
+  ]
+ },
+ "longmapsfrom": {
+  "name": "long maps from",
+  "kw": [
+   "long left mapsto",
+   "maps from long arrow",
+   "long left maps to",
+   "long reverse map arrow"
+  ]
+ },
+ "Longmapsfrom": {
+  "name": "long leftwards double arrow from bar",
+  "kw": [
+   "long mapsfrom double",
+   "double maps from",
+   "long double map from",
+   "long maps from double arrow",
+   "long double maps from",
+   "long double map from arrow",
+   "long double left map from",
+   "double bar map from"
+  ]
+ },
+ "longmapsto": {
+  "name": "long maps to",
+  "kw": [
+   "maps to arrow",
+   "long map arrow",
+   "maps to",
+   "long mapping arrow",
+   "element maps to",
+   "long mapsto arrow"
+  ]
+ },
+ "Longmapsto": {
+  "name": "long rightwards double arrow from bar",
+  "kw": [
+   "long mapsto double",
+   "double maps to",
+   "long double map arrow",
+   "long maps to double arrow",
+   "long double maps to",
+   "long double mapsto",
+   "long double mapping arrow",
+   "long double map to"
+  ]
+ },
+ "longrightarrow": {
+  "name": "long right arrow",
+  "kw": [
+   "rightwards long arrow",
+   "long arrow right",
+   "right long arrow",
+   "rightward long arrow",
+   "long rightwards arrow"
+  ]
+ },
+ "Longrightarrow": {
+  "name": "long rightwards double arrow",
+  "kw": [
+   "long double right arrow",
+   "long implies",
+   "long double rightwards arrow",
+   "long double arrow right",
+   "long double implies"
+  ]
+ },
+ "longrightleftharpoons": {
+  "name": "long right left harpoons variant",
+  "kw": [
+   "long right left harpoons",
+   "equilibrium arrow",
+   "reversible reaction arrow",
+   "long equilibrium arrow",
+   "long right left harpoon arrows",
+   "long harpoon arrows",
+   "long equilibrium harpoons",
+   "long reversible reaction arrow",
+   "long right left equilibrium arrow"
+  ]
+ },
+ "longRightleftharpoons": {
+  "name": "long right left harpoons",
+  "kw": [
+   "equilibrium arrow",
+   "reversible reaction arrow",
+   "long equilibrium arrow",
+   "long right left harpoon arrows",
+   "long reversible reaction arrow",
+   "long equilibrium harpoons",
+   "long right left equilibrium arrow",
+   "long harpoon arrows"
+  ]
+ },
+ "looparrowleft": {
+  "name": "left loop arrow",
+  "kw": [
+   "arrow with loop left",
+   "left looped arrow",
+   "loop on left arrow",
+   "arrow loop left",
+   "looped left arrow",
+   "left arrow with loop"
+  ]
+ },
+ "looparrowright": {
+  "name": "right loop arrow",
+  "kw": [
+   "immersion arrow",
+   "right looped arrow",
+   "loop on right arrow",
+   "arrow loop right",
+   "looped right arrow",
+   "right arrow with loop"
+  ]
+ },
+ "lozenge": {
+  "name": "lozenge",
+  "kw": [
+   "diamond",
+   "diamond operator",
+   "possibility",
+   "modal diamond",
+   "possibility operator",
+   "modal possibility",
+   "diamond modality"
+  ]
+ },
+ "lparen": {
+  "name": "left parenthesis",
+  "kw": [
+   "opening parenthesis",
+   "open parenthesis",
+   "left round bracket",
+   "opening round bracket"
+  ]
+ },
+ "lrcorner": {
+  "name": "bottom right corner",
+  "kw": [
+   "corner bracket",
+   "corner symbol",
+   "lower right corner",
+   "right bottom corner",
+   "bottom right bracket",
+   "corner lower right",
+   "right lower corner"
+  ]
+ },
+ "Lsh": {
+  "name": "left shift",
+  "kw": [
+   "left shift arrow",
+   "shift left",
+   "left shift operator",
+   "leftward shift",
+   "shift left symbol"
+  ]
+ },
+ "lt": {
+  "name": "less than",
+  "kw": [
+   "smaller than",
+   "less-than sign",
+   "strictly less than"
+  ]
+ },
+ "ltimes": {
+  "name": "left semidirect product",
+  "kw": [
+   "left times",
+   "left semidirect times",
+   "semidirect product left"
+  ]
+ },
+ "lvert": {
+  "name": "left vertical bar",
+  "kw": [
+   "vertical bar",
+   "pipe",
+   "absolute value bar",
+   "left absolute value",
+   "open vertical bar",
+   "left pipe",
+   "left vertical line"
+  ]
+ },
+ "lVert": {
+  "name": "left double vertical bar",
+  "kw": [
+   "left norm",
+   "double vertical line",
+   "left double vertical line",
+   "left norm bar",
+   "open double bar",
+   "double bar left",
+   "left double pipe"
+  ]
+ },
+ "lvertneqq": {
+  "name": "less-than but not equal",
+  "kw": [
+   "less than not equal",
+   "less than not equal to",
+   "less than but not equal",
+   "less than not equals",
+   "less than with vertical bar",
+   "less than with stroke"
+  ]
+ },
+ "maltese": {
+  "name": "maltese cross",
+  "kw": [
+   "malta cross",
+   "cross of malta"
+  ]
+ },
+ "mapsfrom": {
+  "name": "maps from",
+  "kw": [
+   "left map",
+   "reverse map",
+   "arrow from",
+   "left arrow from bar",
+   "mapping from",
+   "reverse arrow",
+   "leftwards map",
+   "from arrow",
+   "function from"
+  ]
+ },
+ "mapsto": {
+  "name": "maps to",
+  "kw": [
+   "map arrow",
+   "mapping arrow",
+   "right map",
+   "assignment arrow"
+  ]
+ },
+ "mathbb": {
+  "name": "blackboard bold",
+  "kw": [
+   "double struck",
+   "double-struck",
+   "bb font",
+   "double stroke",
+   "number set font"
+  ]
+ },
+ "mathbf": {
+  "name": "bold",
+  "kw": [
+   "boldface",
+   "bold roman",
+   "bold vector",
+   "vector",
+   "math bold"
+  ]
+ },
+ "mathbfit": {
+  "name": "bold italic",
+  "kw": [
+   "bfit",
+   "bold slanted",
+   "bold italics",
+   "bold oblique",
+   "italic bold",
+   "slanted bold",
+   "bold italic vector"
+  ]
+ },
+ "mathcal": {
+  "name": "calligraphic",
+  "kw": [
+   "script",
+   "cal font",
+   "math calligraphic"
+  ]
+ },
+ "mathfrak": {
+  "name": "fraktur",
+  "kw": [
+   "gothic",
+   "blackletter",
+   "old german font",
+   "black letter"
+  ]
+ },
+ "mathit": {
+  "name": "italic",
+  "kw": [
+   "math italic",
+   "slanted",
+   "slanted font"
+  ]
+ },
+ "mathllap": {
+  "name": "left overlap",
+  "kw": [
+   "overlap left",
+   "left print",
+   "leftward overlap",
+   "overlap to left",
+   "left lap text"
+  ]
+ },
+ "mathnormal": {
+  "name": "normal math font",
+  "kw": [
+   "default math",
+   "unstyled math",
+   "default font",
+   "regular math",
+   "math default"
+  ]
+ },
+ "mathring": {
+  "name": "ring accent",
+  "kw": [
+   "ring",
+   "circle over",
+   "ring above",
+   "circle accent",
+   "accent ring"
+  ]
+ },
+ "mathrm": {
+  "name": "roman",
+  "kw": [
+   "upright",
+   "roman font",
+   "roman type",
+   "math roman",
+   "units font",
+   "regular font"
+  ]
+ },
+ "mathscr": {
+  "name": "script",
+  "kw": [
+   "handwriting",
+   "handwritten font"
+  ]
+ },
+ "mathsf": {
+  "name": "sans serif",
+  "kw": [
+   "sans-serif",
+   "sans font",
+   "without serif"
+  ]
+ },
+ "mathtt": {
+  "name": "typewriter",
+  "kw": [
+   "monospace",
+   "tt",
+   "code font",
+   "monospaced",
+   "teletype"
+  ]
+ },
+ "max": {
+  "name": "maximum",
+  "kw": [
+   "largest",
+   "greatest",
+   "max value",
+   "greatest value",
+   "largest value"
+  ]
+ },
+ "measeq": {
+  "name": "measured by",
+  "kw": [
+   "measured equal",
+   "measure relation",
+   "measuring relation",
+   "measure equals",
+   "measurement equals",
+   "measured as",
+   "equals by measure"
+  ]
+ },
+ "measuredangle": {
+  "name": "measured angle",
+  "kw": [
+   "angle measure"
+  ]
+ },
+ "mho": {
+  "name": "mho",
+  "kw": [
+   "siemens",
+   "conductance",
+   "inverted ohm",
+   "ohm inverted",
+   "reciprocal ohm",
+   "conductance unit",
+   "inverse ohm"
+  ]
+ },
+ "mid": {
+  "name": "mid vertical bar",
+  "kw": [
+   "divides",
+   "such that",
+   "vertical bar",
+   "conditional bar",
+   "set builder",
+   "divisibility",
+   "divides relation",
+   "vertical line",
+   "such that symbol",
+   "set builder bar"
+  ]
+ },
+ "min": {
+  "name": "minimum",
+  "kw": [
+   "smallest",
+   "least",
+   "min value",
+   "least value",
+   "smallest value"
+  ]
+ },
+ "mod": {
+  "name": "spaced mod",
+  "kw": [
+   "modulo",
+   "modular",
+   "modulo congruence",
+   "congruence mod"
+  ]
+ },
+ "models": {
+  "name": "models",
+  "kw": [
+   "satisfies",
+   "entails",
+   "semantic consequence",
+   "double turnstile",
+   "satisfaction",
+   "entailment",
+   "semantic entailment"
+  ]
+ },
+ "mp": {
+  "name": "minus plus",
+  "kw": [
+   "minus plus sign",
+   "inverted plus-minus",
+   "opposite signs",
+   "minus-or-plus"
+  ]
+ },
+ "mu": {
+  "name": "mu",
+  "kw": [
+   "micro",
+   "permeability",
+   "friction coefficient",
+   "muon",
+   "mew",
+   "micro sign"
+  ]
+ },
+ "multimap": {
+  "name": "linear implication",
+  "kw": [
+   "lollipop",
+   "linear implies",
+   "lollipop arrow",
+   "resource implication"
+  ]
+ },
+ "mVert": {
+  "name": "middle double vertical bar",
+  "kw": [
+   "double vertical bar",
+   "double bar",
+   "norm delimiter",
+   "double vertical line",
+   "norm bars"
+  ]
+ },
+ "nabla": {
+  "name": "nabla",
+  "kw": [
+   "del",
+   "gradient",
+   "gradient operator",
+   "del operator",
+   "vector differential operator"
+  ]
+ },
+ "natural": {
+  "name": "natural sign",
+  "kw": [
+   "cancel accidental",
+   "natural accidental",
+   "natural note",
+   "cancel sharp",
+   "cancel flat"
+  ]
+ },
+ "ncong": {
+  "name": "not congruent",
+  "kw": [
+   "non-congruent",
+   "not isomorphic",
+   "non-isomorphic",
+   "not congruent to",
+   "noncongruent"
+  ]
+ },
+ "nearrow": {
+  "name": "northeast arrow",
+  "kw": [
+   "up-right arrow",
+   "diagonal up arrow",
+   "north east arrow",
+   "rising arrow",
+   "increasing arrow"
+  ]
+ },
+ "neg": {
+  "name": "logical not",
+  "kw": [
+   "negation",
+   "not",
+   "logical negation",
+   "not sign"
+  ]
+ },
+ "neq": {
+  "name": "not equal",
+  "kw": [
+   "different from",
+   "non-equality",
+   "not equal to",
+   "unequal"
+  ]
+ },
+ "nexists": {
+  "name": "does not exist",
+  "kw": [
+   "not exists",
+   "non-existence quantifier",
+   "negated existential"
+  ]
+ },
+ "ngeq": {
+  "name": "not greater than or equal",
+  "kw": [
+   "negated greater equal",
+   "not greater or equal to"
+  ]
+ },
+ "ngeqq": {
+  "name": "not greater than or equal double",
+  "kw": [
+   "double negated greater equal",
+   "double-line ngeq",
+   "not geqq"
+  ]
+ },
+ "ngeqslant": {
+  "name": "not greater than or equal slanted",
+  "kw": [
+   "slanted negated greater equal",
+   "slanted not greater equal",
+   "slanted line not greater equal"
+  ]
+ },
+ "ngtr": {
+  "name": "not greater than",
+  "kw": [
+   "negated greater than",
+   "non-greater than",
+   "not above"
+  ]
+ },
+ "ni": {
+  "name": "contains as member",
+  "kw": [
+   "reverse membership",
+   "contains as element",
+   "reverse membership symbol",
+   "reverse element relation"
+  ]
+ },
+ "nicefrac": {
+  "name": "inline fraction",
+  "kw": [
+   "slanted fraction",
+   "slash fraction",
+   "nice fraction",
+   "compact fraction",
+   "small fraction",
+   "text fraction",
+   "diagonal fraction"
+  ]
+ },
+ "nleftarrow": {
+  "name": "not left arrow",
+  "kw": [
+   "negated left arrow",
+   "non-left arrow",
+   "left arrow with slash",
+   "cancel left arrow",
+   "not leftwards arrow",
+   "left arrow negation"
+  ]
+ },
+ "nLeftarrow": {
+  "name": "not implied by",
+  "kw": [
+   "negated double left arrow",
+   "non-implication",
+   "not follows",
+   "negated implied by",
+   "not reverse implication",
+   "double left arrow with slash"
+  ]
+ },
+ "nleftrightarrow": {
+  "name": "not left-right arrow",
+  "kw": [
+   "negated left-right arrow",
+   "non-bidirectional arrow",
+   "negated bidirectional arrow",
+   "left right arrow with slash"
+  ]
+ },
+ "nLeftrightarrow": {
+  "name": "not equivalent",
+  "kw": [
+   "negated double arrow",
+   "not iff",
+   "non-equivalence",
+   "negated equivalence",
+   "not if and only if"
+  ]
+ },
+ "nleq": {
+  "name": "not less than or equal",
+  "kw": [
+   "negated less equal",
+   "not less or equal to"
+  ]
+ },
+ "nleqq": {
+  "name": "not less than or equal double",
+  "kw": [
+   "double negated less equal",
+   "double-line nleq",
+   "not leqq"
+  ]
+ },
+ "nleqslant": {
+  "name": "not less than or equal slanted",
+  "kw": [
+   "slanted negated less equal",
+   "slanted not less equal",
+   "slanted line not less equal"
+  ]
+ },
+ "nless": {
+  "name": "not less than",
+  "kw": [
+   "negated less than",
+   "non-less",
+   "non-less than",
+   "not below",
+   "less than with slash"
+  ]
+ },
+ "nmid": {
+  "name": "does not divide",
+  "kw": [
+   "not divides",
+   "non-divisibility",
+   "not a divisor",
+   "not divisible by"
+  ]
+ },
+ "not": {
+  "name": "negation slash",
+  "kw": [
+   "slash negation",
+   "negate",
+   "not slash",
+   "slash through",
+   "negated relation",
+   "slash overlay"
+  ]
+ },
+ "notin": {
+  "name": "not in",
+  "kw": [
+   "not member",
+   "not a member",
+   "does not belong",
+   "not belongs to",
+   "not an element of"
+  ]
+ },
+ "notni": {
+  "name": "does not contain as member",
+  "kw": [
+   "not contains",
+   "nonmembership",
+   "does not contain",
+   "not contains element",
+   "does not contain element"
+  ]
+ },
+ "nparallel": {
+  "name": "not parallel",
+  "kw": [
+   "non-parallel"
+  ]
+ },
+ "nprec": {
+  "name": "does not precede",
+  "kw": [
+   "not precedes",
+   "not before",
+   "not precede relation"
+  ]
+ },
+ "npreceq": {
+  "name": "does not precede or equal",
+  "kw": [
+   "not preceq",
+   "not precedes or equal",
+   "not precedes or equals",
+   "not preceq relation"
+  ]
+ },
+ "nrightarrow": {
+  "name": "not right arrow",
+  "kw": [
+   "non-right arrow",
+   "negated right arrow",
+   "right arrow with slash",
+   "not arrow right"
+  ]
+ },
+ "nRightarrow": {
+  "name": "not implies",
+  "kw": [
+   "negated double right arrow",
+   "non-implication",
+   "does not imply",
+   "negated implication"
+  ]
+ },
+ "nshortmid": {
+  "name": "not short mid",
+  "kw": [
+   "negated short mid",
+   "short mid with slash",
+   "short mid negated",
+   "short vertical slash"
+  ]
+ },
+ "nshortparallel": {
+  "name": "not short parallel",
+  "kw": [
+   "negated short parallel",
+   "short parallel with slash",
+   "short parallel negated",
+   "negated short parallel lines",
+   "short parallel slash"
+  ]
+ },
+ "nsim": {
+  "name": "not similar",
+  "kw": [
+   "not tilde",
+   "non-similar"
+  ]
+ },
+ "nsubset": {
+  "name": "not subset",
+  "kw": [
+   "non-subset",
+   "not a subset of"
+  ]
+ },
+ "nsubseteq": {
+  "name": "not subset or equal",
+  "kw": [
+   "not subset equals",
+   "not subseteq relation"
+  ]
+ },
+ "nsubseteqq": {
+  "name": "not subset or equal double line",
+  "kw": [
+   "double-line negated subset equal",
+   "not subseteqq",
+   "negated subseteqq",
+   "double-line not subset equal",
+   "not double subset equal",
+   "negated double subset equal",
+   "not subseteqq double"
+  ]
+ },
+ "nsucc": {
+  "name": "does not succeed",
+  "kw": [
+   "not succeeds",
+   "not after",
+   "not successor"
+  ]
+ },
+ "nsucceq": {
+  "name": "does not succeed or equal",
+  "kw": [
+   "not succeq",
+   "not succeeds or equals",
+   "not succeq relation"
+  ]
+ },
+ "nsupset": {
+  "name": "not superset",
+  "kw": [
+   "non-superset",
+   "not a superset of"
+  ]
+ },
+ "nsupseteq": {
+  "name": "not superset or equal",
+  "kw": [
+   "not superset equals",
+   "not superseteq sign"
+  ]
+ },
+ "nsupseteqq": {
+  "name": "not superset or equal (double)",
+  "kw": [
+   "not superseteqq",
+   "negated superseteqq",
+   "not double superset",
+   "double-line negated superset equal",
+   "not double superset equal",
+   "double line not superset",
+   "negated double superset equal"
+  ]
+ },
+ "ntriangleleft": {
+  "name": "not normal subgroup",
+  "kw": [
+   "not triangleleft",
+   "negated triangleleft",
+   "not triangle left"
+  ]
+ },
+ "ntrianglelefteq": {
+  "name": "not normal subgroup or equal",
+  "kw": [
+   "not trianglelefteq",
+   "negated trianglelefteq",
+   "not triangle left equal",
+   "negated normal subgroup equal"
+  ]
+ },
+ "ntriangleright": {
+  "name": "does not contain as normal subgroup",
+  "kw": [
+   "not triangleright",
+   "negated triangleright",
+   "not contains as normal subgroup",
+   "not triangle right"
+  ]
+ },
+ "ntrianglerighteq": {
+  "name": "does not contain as normal subgroup or equal",
+  "kw": [
+   "not trianglerighteq",
+   "negated trianglerighteq",
+   "not triangle right equal",
+   "negated normal subgroup contain equal"
+  ]
+ },
+ "nu": {
+  "name": "lowercase nu",
+  "kw": [
+   "thirteenth greek letter",
+   "small nu"
+  ]
+ },
+ "nvdash": {
+  "name": "does not prove",
+  "kw": [
+   "not derivable",
+   "not provable",
+   "not vdash",
+   "not turnstile",
+   "does not turnstile",
+   "cannot prove"
+  ]
+ },
+ "nvDash": {
+  "name": "not models",
+  "kw": [
+   "does not model",
+   "does not entail",
+   "not satisfied",
+   "not vdash",
+   "does not satisfy",
+   "not double turnstile"
+  ]
+ },
+ "nVdash": {
+  "name": "negated forcing relation",
+  "kw": [
+   "does not force",
+   "not vdash",
+   "non-forcing",
+   "non forcing",
+   "not forces"
+  ]
+ },
+ "nVDash": {
+  "name": "negated double turnstile",
+  "kw": [
+   "not double vdash",
+   "not double turnstile",
+   "negated double vertical turnstile",
+   "not semantic consequence"
+  ]
+ },
+ "nvrightarrow": {
+  "name": "not variant right arrow",
+  "kw": [
+   "negated variant right arrow",
+   "slashed right arrow",
+   "negated v right arrow"
+  ]
+ },
+ "nvrightarrowtail": {
+  "name": "not variant right arrow with tail",
+  "kw": [
+   "negated variant right arrow tail",
+   "negated right arrow with tail",
+   "slashed arrow with tail",
+   "negated variant arrow tail"
+  ]
+ },
+ "nvtwoheadrightarrow": {
+  "name": "not variant two-head right arrow",
+  "kw": [
+   "negated variant two-head right arrow",
+   "negated two head right arrow",
+   "non variant two headed arrow",
+   "two head arrow negated",
+   "slashed two headed arrow"
+  ]
+ },
+ "nvtwoheadrightarrowtail": {
+  "name": "not variant two-head right arrow with tail",
+  "kw": []
+ },
+ "nwarrow": {
+  "name": "northwest arrow",
+  "kw": [
+   "upper left arrow",
+   "north west arrow",
+   "north-west arrow",
+   "upper-left arrow",
+   "diagonal upper left arrow"
+  ]
+ },
+ "odif": {
+  "name": "upright differential operator",
+  "kw": [
+   "differential d",
+   "ordinary differential",
+   "roman d",
+   "straight d",
+   "up d"
+  ]
+ },
+ "odot": {
+  "name": "circled dot",
+  "kw": [
+   "circle dot",
+   "hadamard product",
+   "elementwise product",
+   "dot in circle",
+   "componentwise product"
+  ]
+ },
+ "oiiint": {
+  "name": "closed triple integral",
+  "kw": [
+   "closed volume integral",
+   "closed triple volume integral",
+   "closed threefold integral",
+   "triple closed integral"
+  ]
+ },
+ "oiint": {
+  "name": "closed surface integral",
+  "kw": [
+   "flux integral",
+   "closed surface double integral",
+   "surface closed integral",
+   "flux surface integral"
+  ]
+ },
+ "oint": {
+  "name": "contour integral",
+  "kw": [
+   "closed line integral",
+   "loop integral",
+   "closed contour",
+   "closed path integral",
+   "closed curve integral"
+  ]
+ },
+ "ointctrclockwise": {
+  "name": "counterclockwise contour integral",
+  "kw": [
+   "anticlockwise contour integral",
+   "counterclockwise loop integral",
+   "ccw contour integral",
+   "anticlockwise loop integral",
+   "counterclockwise oriented integral",
+   "counterclockwise closed contour integral",
+   "anticlockwise closed contour integral"
+  ]
+ },
+ "omega": {
+  "name": "lower-case omega",
+  "kw": [
+   "angular frequency",
+   "angular velocity",
+   "lowercase omega",
+   "small omega",
+   "angular speed"
+  ]
+ },
+ "Omega": {
+  "name": "capital omega",
+  "kw": [
+   "greek omega",
+   "ohm",
+   "uppercase omega",
+   "big omega"
+  ]
+ },
+ "omicron": {
+  "name": "lower-case omicron",
+  "kw": [
+   "small omicron",
+   "lowercase omicron",
+   "lower case omicron"
+  ]
+ },
+ "ominus": {
+  "name": "circled minus",
+  "kw": [
+   "symmetric difference",
+   "set minus circle",
+   "minus in circle",
+   "circle with minus",
+   "minus circle",
+   "circled minus sign"
+  ]
+ },
+ "operatorname": {
+  "name": "operator name",
+  "kw": [
+   "custom operator",
+   "function name",
+   "named operator",
+   "custom function name",
+   "declared operator"
+  ]
+ },
+ "oplus": {
+  "name": "circled plus",
+  "kw": [
+   "direct sum",
+   "xor",
+   "plus in circle",
+   "circle with plus",
+   "exclusive or"
+  ]
+ },
+ "oslash": {
+  "name": "circled slash",
+  "kw": [
+   "slash in circle",
+   "slashed circle",
+   "circle with slash",
+   "circled division slash",
+   "slashed circle operator"
+  ]
+ },
+ "otimes": {
+  "name": "circled times",
+  "kw": [
+   "tensor product",
+   "circled cross",
+   "times in circle",
+   "circle with times",
+   "kronecker product"
+  ]
+ },
+ "overarc": {
+  "name": "overarc",
+  "kw": [
+   "arc accent",
+   "arc over",
+   "arc notation",
+   "arc above",
+   "arc over line",
+   "arc segment",
+   "curved overline",
+   "arc mark",
+   "arc label",
+   "curve over"
+  ]
+ },
+ "overbrace": {
+  "name": "overbrace",
+  "kw": [
+   "upper brace",
+   "top brace",
+   "brace over",
+   "brace above",
+   "curly brace over",
+   "upper curly brace",
+   "top curly brace"
+  ]
+ },
+ "overgroup": {
+  "name": "overgroup",
+  "kw": [
+   "group over",
+   "upper group",
+   "group above",
+   "group over symbol",
+   "group over expression"
+  ]
+ },
+ "overleftarrow": {
+  "name": "over left arrow",
+  "kw": [
+   "left arrow accent",
+   "vector left",
+   "arrow over",
+   "left arrow over",
+   "left vector arrow"
+  ]
+ },
+ "overleftharpoon": {
+  "name": "over left harpoon",
+  "kw": [
+   "left harpoon accent",
+   "upper left harpoon",
+   "harpoon over",
+   "left harpoon over",
+   "harpoon left",
+   "leftward harpoon",
+   "left harpoon above"
+  ]
+ },
+ "overleftrightarrow": {
+  "name": "over left right arrow",
+  "kw": [
+   "double arrow accent",
+   "left right arrow over",
+   "double arrow over",
+   "bidirectional arrow accent",
+   "left right arrow accent",
+   "line with double arrow"
+  ]
+ },
+ "overline": {
+  "name": "overline",
+  "kw": [
+   "bar over",
+   "overbar",
+   "line over",
+   "bar",
+   "line above",
+   "bar above",
+   "mean bar",
+   "average bar"
+  ]
+ },
+ "overlinesegment": {
+  "name": "over line segment",
+  "kw": [
+   "line segment over",
+   "segment accent",
+   "segment overline",
+   "line over segment",
+   "segment bar",
+   "bar over segment",
+   "line segment symbol",
+   "line segment bar",
+   "segment with overline"
+  ]
+ },
+ "overparen": {
+  "name": "overparen",
+  "kw": [
+   "arc over",
+   "curved overline",
+   "arc accent",
+   "overarc",
+   "arc above",
+   "curved line over",
+   "paren over",
+   "arc symbol",
+   "curved over arc",
+   "arc over symbol",
+   "curved bracket over"
+  ]
+ },
+ "overrightarrow": {
+  "name": "over right arrow",
+  "kw": [
+   "vector arrow",
+   "vector notation",
+   "right arrow accent",
+   "arrow over",
+   "arrow accent",
+   "long vector arrow",
+   "right arrow over",
+   "vector with arrow"
+  ]
+ },
+ "overrightharpoon": {
+  "name": "over right harpoon",
+  "kw": [
+   "right harpoon accent",
+   "upper right harpoon",
+   "harpoon over",
+   "right harpoon over",
+   "right harpoon above"
+  ]
+ },
+ "overset": {
+  "name": "overset",
+  "kw": [
+   "stack over",
+   "put above",
+   "stack above",
+   "place above",
+   "label above",
+   "put over"
+  ]
+ },
+ "overunderset": {
+  "name": "overunderset",
+  "kw": [
+   "stack above and below",
+   "set over and under",
+   "above and below",
+   "over and under",
+   "labels above and below",
+   "stack over and under",
+   "both above and below",
+   "set above and below",
+   "symbol above below"
+  ]
+ },
+ "parallel": {
+  "name": "parallel",
+  "kw": [
+   "parallel to",
+   "is parallel to"
+  ]
+ },
+ "parallelogram": {
+  "name": "parallelogram",
+  "kw": []
+ },
+ "partial": {
+  "name": "partial derivative symbol",
+  "kw": [
+   "partial derivative",
+   "curly d",
+   "curly d symbol",
+   "round d"
+  ]
+ },
+ "perp": {
+  "name": "perpendicular",
+  "kw": [
+   "orthogonal",
+   "normal",
+   "independence",
+   "independent",
+   "statistical independence",
+   "independent events",
+   "perpendicular to",
+   "is perpendicular to"
+  ]
+ },
+ "phantom": {
+  "name": "phantom",
+  "kw": [
+   "invisible space",
+   "placeholder",
+   "invisible spacing",
+   "hidden space",
+   "transparent space",
+   "invisible placeholder"
+  ]
+ },
+ "phase": {
+  "name": "phase",
+  "kw": [
+   "phase angle"
+  ]
+ },
+ "phi": {
+  "name": "phi",
+  "kw": [
+   "fai",
+   "golden ratio",
+   "lowercase phi",
+   "small phi"
+  ]
+ },
+ "Phi": {
+  "name": "capital phi",
+  "kw": [
+   "uppercase phi",
+   "capital greek phi",
+   "big phi"
+  ]
+ },
+ "pi": {
+  "name": "pi",
+  "kw": [
+   "circle constant",
+   "archimedes constant",
+   "circumference ratio"
+  ]
+ },
+ "Pi": {
+  "name": "capital pi",
+  "kw": [
+   "uppercase pi",
+   "big pi"
+  ]
+ },
+ "pitchfork": {
+  "name": "pitchfork",
+  "kw": [
+   "transverse",
+   "transversal",
+   "fork",
+   "independence symbol",
+   "independent symbol",
+   "fork symbol"
+  ]
+ },
+ "plim": {
+  "name": "probability limit",
+  "kw": [
+   "limit in probability"
+  ]
+ },
+ "pm": {
+  "name": "plus minus",
+  "kw": [
+   "plus or minus",
+   "plus-minus sign",
+   "give or take",
+   "error margin"
+  ]
+ },
+ "pounds": {
+  "name": "pound",
+  "kw": [
+   "sterling",
+   "british pound",
+   "pound sterling",
+   "gbp"
+  ]
+ },
+ "Pr": {
+  "name": "probability operator",
+  "kw": [
+   "probability",
+   "chance"
+  ]
+ },
+ "prec": {
+  "name": "precedes",
+  "kw": [
+   "precedence",
+   "strictly precedes",
+   "strictly before"
+  ]
+ },
+ "precapprox": {
+  "name": "precedes or approximately equals",
+  "kw": [
+   "approx precedes",
+   "approximately precedes",
+   "approx precedes or equals",
+   "precedes or approximately equal"
+  ]
+ },
+ "preccurlyeq": {
+  "name": "precedes or equals curly",
+  "kw": [
+   "precedes or equals",
+   "curly eq precedes",
+   "curly precedes or equals",
+   "curly precedes"
+  ]
+ },
+ "preceq": {
+  "name": "precedes or equals",
+  "kw": [
+   "precedes or equal",
+   "eq precedes",
+   "non-strict precedes"
+  ]
+ },
+ "precnapprox": {
+  "name": "precedes not approximately equal",
+  "kw": [
+   "not approx precedes",
+   "not approximately precedes",
+   "not approx equal precedes"
+  ]
+ },
+ "precneqq": {
+  "name": "precedes not equal",
+  "kw": [
+   "not equal precedes",
+   "neq precedes",
+   "precedes but not equal"
+  ]
+ },
+ "precnsim": {
+  "name": "precedes not similar",
+  "kw": [
+   "not similar precedes",
+   "nsim precedes",
+   "precedes but not similar",
+   "not similar relation precedes"
+  ]
+ },
+ "precsim": {
+  "name": "precedes or similar",
+  "kw": [
+   "sim precedes",
+   "similar precedes"
+  ]
+ },
+ "prime": {
+  "name": "prime",
+  "kw": [
+   "derivative",
+   "prime mark",
+   "apostrophe",
+   "derivative notation"
+  ]
+ },
+ "prod": {
+  "name": "product",
+  "kw": [
+   "product symbol",
+   "product operator",
+   "pi product",
+   "product notation",
+   "big pi"
+  ]
+ },
+ "projlim": {
+  "name": "projective limit",
+  "kw": [
+   "inverse limit",
+   "projective limit operator",
+   "inverse limit operator",
+   "projective limit symbol"
+  ]
+ },
+ "propto": {
+  "name": "proportional to",
+  "kw": [
+   "proportionality",
+   "varies as",
+   "proportional sign",
+   "directly proportional",
+   "varies directly"
+  ]
+ },
+ "psi": {
+  "name": "psi",
+  "kw": [
+   "wave function",
+   "quantum state",
+   "lowercase psi",
+   "small psi",
+   "wavefunction"
+  ]
+ },
+ "Psi": {
+  "name": "capital psi",
+  "kw": [
+   "wave function",
+   "uppercase psi",
+   "big psi"
+  ]
+ },
+ "pu": {
+  "name": "physical units",
+  "kw": [
+   "unit",
+   "mhchem units",
+   "physical unit",
+   "units",
+   "unit symbol",
+   "quantity with units",
+   "quantity with unit",
+   "si units",
+   "unit notation"
+  ]
+ },
+ "qquad": {
+  "name": "double quad space",
+  "kw": [
+   "wide space",
+   "2em space",
+   "double quad",
+   "wide blank"
+  ]
+ },
+ "quad": {
+  "name": "quad space",
+  "kw": [
+   "1em space",
+   "em space",
+   "blank space"
+  ]
+ },
+ "questeq": {
+  "name": "questioned equal",
+  "kw": [
+   "equal with question mark",
+   "uncertain equality",
+   "question mark equals",
+   "equals with question mark",
+   "questioned equality",
+   "query equality"
+  ]
+ },
+ "rangle": {
+  "name": "right angle bracket",
+  "kw": [
+   "closing angle bracket",
+   "right angle delimiter",
+   "ket bracket"
+  ]
+ },
+ "ratio": {
+  "name": "ratio colon",
+  "kw": [
+   "proportion",
+   "colon",
+   "ratio sign",
+   "proportion sign",
+   "is to"
+  ]
+ },
+ "Rbag": {
+  "name": "right bag",
+  "kw": [
+   "right bag bracket",
+   "closing bag bracket",
+   "multiset closing bracket",
+   "bag closing bracket"
+  ]
+ },
+ "rbrace": {
+  "name": "right brace",
+  "kw": [
+   "closing brace",
+   "right curly bracket",
+   "right curly brace",
+   "closing curly brace"
+  ]
+ },
+ "rbrack": {
+  "name": "right bracket",
+  "kw": [
+   "closing bracket",
+   "right square bracket",
+   "closing square bracket",
+   "square bracket close"
+  ]
+ },
+ "rceil": {
+  "name": "right ceiling",
+  "kw": [
+   "right ceiling bracket",
+   "closing ceiling bracket"
+  ]
+ },
+ "rD": {
+  "name": "south east double arrow",
+  "kw": [
+   "down right double arrow",
+   "diagonal double arrow",
+   "double diagonal arrow",
+   "southeast double arrow",
+   "right down double arrow",
+   "double headed diagonal arrow"
+  ]
+ },
+ "Re": {
+  "name": "real part fraktur R",
+  "kw": [
+   "real part",
+   "fraktur capital r",
+   "blackletter r",
+   "real component"
+  ]
+ },
+ "restriction": {
+  "name": "restriction",
+  "kw": [
+   "upharpoonright",
+   "upper harpoon right",
+   "restricted to"
+  ]
+ },
+ "rfloor": {
+  "name": "right floor",
+  "kw": [
+   "right floor bracket",
+   "closing floor bracket",
+   "right floor delimiter",
+   "floor closing bracket"
+  ]
+ },
+ "rgroup": {
+  "name": "right group",
+  "kw": [
+   "delimiter group",
+   "closing group delimiter",
+   "right group delimiter",
+   "right group bracket"
+  ]
+ },
+ "rhd": {
+  "name": "right normal factor",
+  "kw": [
+   "normal subgroup",
+   "right triangle operator",
+   "right pointing triangle",
+   "white right pointing triangle"
+  ]
+ },
+ "rho": {
+  "name": "rho",
+  "kw": [
+   "density",
+   "resistivity",
+   "lowercase rho"
+  ]
+ },
+ "rightarrow": {
+  "name": "right arrow",
+  "kw": [
+   "arrow",
+   "rightwards arrow",
+   "maps to",
+   "tends to",
+   "arrow right",
+   "produces",
+   "produce",
+   "goes to",
+   "leads to",
+   "yields"
+  ]
+ },
+ "Rightarrow": {
+  "name": "rightwards double arrow",
+  "kw": [
+   "implies",
+   "implication",
+   "right double arrow",
+   "if then",
+   "entails",
+   "logical implication",
+   "double right arrow"
+  ]
+ },
+ "rightarrowtail": {
+  "name": "right arrow with tail",
+  "kw": [
+   "injection",
+   "monomorphism",
+   "tail arrow",
+   "injective arrow",
+   "monic arrow",
+   "embedding arrow",
+   "inclusion arrow",
+   "tail right arrow"
+  ]
+ },
+ "rightarrowtriangle": {
+  "name": "right arrow triangle",
+  "kw": [
+   "triangle arrow",
+   "right arrow with triangle",
+   "triangle-headed arrow",
+   "triangle right arrow",
+   "right triangle arrow",
+   "triangle head right arrow",
+   "arrow with triangle head"
+  ]
+ },
+ "rightharpoondown": {
+  "name": "right harpoon down",
+  "kw": [
+   "harpoon down",
+   "right harpoon with barb down",
+   "rightwards harpoon down",
+   "harpoon right down",
+   "right harpoon barb down",
+   "down barb right arrow"
+  ]
+ },
+ "rightharpoonup": {
+  "name": "right harpoon up",
+  "kw": [
+   "weak convergence",
+   "rightwards harpoon up",
+   "harpoon right up",
+   "right harpoon barb up",
+   "weakly converges"
+  ]
+ },
+ "rightleftarrows": {
+  "name": "right left arrows",
+  "kw": [
+   "reversible arrow",
+   "both directions",
+   "lr arrows",
+   "left right arrows",
+   "reversible arrows"
+  ]
+ },
+ "rightleftharpoons": {
+  "name": "equilibrium harpoons",
+  "kw": [
+   "reversible reaction",
+   "equilibrium arrow",
+   "right left harpoons",
+   "reaction equilibrium"
+  ]
+ },
+ "rightrightarrows": {
+  "name": "right right arrows",
+  "kw": [
+   "two right arrows",
+   "double right arrows",
+   "rightwards double arrows",
+   "parallel right arrows",
+   "pair of right arrows"
+  ]
+ },
+ "rightslice": {
+  "name": "right slice",
+  "kw": [
+   "slice symbol",
+   "slice operator",
+   "right slice relation"
+  ]
+ },
+ "rightthreetimes": {
+  "name": "right threetimes",
+  "kw": [
+   "right three times",
+   "right triple times"
+  ]
+ },
+ "risingdotseq": {
+  "name": "rising dots equals",
+  "kw": [
+   "equals with rising dots",
+   "rising dot equal"
+  ]
+ },
+ "rmoustache": {
+  "name": "right mustache",
+  "kw": [
+   "right brace piece",
+   "right moustache",
+   "closing mustache",
+   "right brace delimiter"
+  ]
+ },
+ "roundimplies": {
+  "name": "round implies",
+  "kw": [
+   "round implication",
+   "rounded implies",
+   "rounded double arrow",
+   "round right double arrow",
+   "curved implies"
+  ]
+ },
+ "rparen": {
+  "name": "right parenthesis",
+  "kw": [
+   "closing parenthesis",
+   "close paren"
+  ]
+ },
+ "rrbracket": {
+  "name": "right double bracket",
+  "kw": [
+   "closing double bracket",
+   "right double square bracket",
+   "closing double square bracket",
+   "close double bracket"
+  ]
+ },
+ "Rrightarrow": {
+  "name": "rightwards triple arrow",
+  "kw": [
+   "right triple arrow",
+   "triple right arrow",
+   "three line right arrow",
+   "right three line arrow",
+   "triple line right arrow",
+   "multi step reduction arrow"
+  ]
+ },
+ "Rsh": {
+  "name": "right shift",
+  "kw": [
+   "right shift arrow",
+   "shift right",
+   "up then right arrow",
+   "rightwards shift",
+   "up right arrow",
+   "up and right arrow",
+   "upwards arrow with tip rightwards",
+   "arrow up then right"
+  ]
+ },
+ "rtimes": {
+  "name": "right semidirect product",
+  "kw": [
+   "right times",
+   "semicross",
+   "right semi direct product"
+  ]
+ },
+ "rule": {
+  "name": "rule",
+  "kw": [
+   "filled rectangle",
+   "black box",
+   "rectangle",
+   "filled box",
+   "horizontal rule",
+   "vertical rule",
+   "black rectangle",
+   "draw line",
+   "draw rectangle"
+  ]
+ },
+ "rvert": {
+  "name": "right vertical bar",
+  "kw": [
+   "pipe",
+   "vertical bar",
+   "vertical line",
+   "absolute value bar",
+   "right pipe"
+  ]
+ },
+ "rVert": {
+  "name": "right double vertical bar",
+  "kw": [
+   "norm delimiter",
+   "double bar",
+   "double vertical bar",
+   "double vertical line",
+   "norm bars",
+   "norm sign",
+   "double pipe"
+  ]
+ },
+ "S": {
+  "name": "section sign",
+  "kw": [
+   "section symbol",
+   "section mark",
+   "silcrow",
+   "section",
+   "legal section",
+   "statute sign"
+  ]
+ },
+ "sampi": {
+  "name": "sampi",
+  "kw": [
+   "archaic sampi"
+  ]
+ },
+ "Sampi": {
+  "name": "capital sampi",
+  "kw": [
+   "uppercase sampi",
+   "archaic capital sampi"
+  ]
+ },
+ "scriptCapitalE": {
+  "name": "script capital e",
+  "kw": [
+   "calligraphic e",
+   "curly e",
+   "script e",
+   "capital script e",
+   "calligraphic capital e",
+   "fancy e",
+   "curly capital e",
+   "capital curly e"
+  ]
+ },
+ "scriptCapitalH": {
+  "name": "script capital h",
+  "kw": [
+   "calligraphic h",
+   "hilbert space",
+   "curly h",
+   "capital script h",
+   "calligraphic capital h",
+   "script h",
+   "fancy h",
+   "curly capital h"
+  ]
+ },
+ "scriptCapitalL": {
+  "name": "script capital l",
+  "kw": [
+   "calligraphic l",
+   "curly l",
+   "capital script l",
+   "calligraphic capital l",
+   "fancy l",
+   "curly capital l",
+   "laplace l",
+   "lagrangian"
+  ]
+ },
+ "searrow": {
+  "name": "southeast arrow",
+  "kw": [
+   "down right arrow",
+   "descending arrow",
+   "south east arrow",
+   "diagonal down arrow"
+  ]
+ },
+ "sec": {
+  "name": "secant",
+  "kw": [
+   "reciprocal cosine",
+   "secant function",
+   "reciprocal of cosine"
+  ]
+ },
+ "set": {
+  "name": "set",
+  "kw": [
+   "set notation",
+   "set braces",
+   "collection",
+   "braced set"
+  ]
+ },
+ "setminus": {
+  "name": "set minus",
+  "kw": [
+   "set difference",
+   "difference",
+   "backslash",
+   "relative complement",
+   "set subtraction",
+   "minus set"
+  ]
+ },
+ "sh": {
+  "name": "shuffle",
+  "kw": [
+   "shuffle product",
+   "shuffle operation",
+   "interleaving product",
+   "interleaving symbol"
+  ]
+ },
+ "sharp": {
+  "name": "sharp",
+  "kw": [
+   "music sharp",
+   "sharp sign",
+   "musical sharp",
+   "sharp note",
+   "raised note",
+   "key signature sharp"
+  ]
+ },
+ "shortmid": {
+  "name": "short mid",
+  "kw": [
+   "short vertical bar",
+   "relation bar",
+   "short vertical line",
+   "such that bar",
+   "compact vertical bar",
+   "short divides",
+   "short condition bar"
+  ]
+ },
+ "shortparallel": {
+  "name": "short parallel",
+  "kw": [
+   "parallel lines",
+   "non intersecting lines"
+  ]
+ },
+ "sigma": {
+  "name": "small sigma",
+  "kw": [
+   "standard deviation",
+   "lowercase sigma"
+  ]
+ },
+ "Sigma": {
+  "name": "capital sigma",
+  "kw": [
+   "uppercase sigma"
+  ]
+ },
+ "sim": {
+  "name": "similar",
+  "kw": [
+   "tilde",
+   "distributed as",
+   "similar to",
+   "tilde relation",
+   "approximately",
+   "asymptotically distributed",
+   "distribution symbol",
+   "equivalence relation"
+  ]
+ },
+ "simcolon": {
+  "name": "small similar colon",
+  "kw": [
+   "colon sim",
+   "similar colon symbol",
+   "colon relation sign"
+  ]
+ },
+ "Simcolon": {
+  "name": "similar colon",
+  "kw": [
+   "capital similar colon",
+   "capital colon relation",
+   "upper similar colon",
+   "colon relation sign"
+  ]
+ },
+ "simcoloncolon": {
+  "name": "sim double colon",
+  "kw": [
+   "similar double colon",
+   "similar colon colon"
+  ]
+ },
+ "simeq": {
+  "name": "similar or equal",
+  "kw": [
+   "asymptotically equal",
+   "approx equal",
+   "similar equals",
+   "approximately equal",
+   "asymptotically equivalent",
+   "approx equals",
+   "equal asymptotically",
+   "tilde equals",
+   "similar equal sign"
+  ]
+ },
+ "sin": {
+  "name": "sine",
+  "kw": [
+   "sine function"
+  ]
+ },
+ "sinh": {
+  "name": "hyperbolic sine",
+  "kw": [
+   "sh"
+  ]
+ },
+ "smallfrown": {
+  "name": "small frown",
+  "kw": [
+   "concave arc",
+   "frown symbol"
+  ]
+ },
+ "smallint": {
+  "name": "small integral",
+  "kw": [
+   "inline integral"
+  ]
+ },
+ "smallsetminus": {
+  "name": "small set minus",
+  "kw": [
+   "small backslash",
+   "set subtraction"
+  ]
+ },
+ "smallsmile": {
+  "name": "small smile",
+  "kw": [
+   "convex arc",
+   "smile symbol",
+   "smile arc"
+  ]
+ },
+ "smile": {
+  "name": "smile",
+  "kw": [
+   "cup"
+  ]
+ },
+ "space": {
+  "name": "space",
+  "kw": [
+   "blank",
+   "gap"
+  ]
+ },
+ "spadesuit": {
+  "name": "spade suit",
+  "kw": [
+   "spades",
+   "black spade",
+   "spade"
+  ]
+ },
+ "sphericalangle": {
+  "name": "spherical angle",
+  "kw": [
+   "angle on sphere",
+   "sphere angle"
+  ]
+ },
+ "sqcap": {
+  "name": "square cap",
+  "kw": [
+   "meet",
+   "square intersection",
+   "square meet",
+   "intersection cap"
+  ]
+ },
+ "sqcup": {
+  "name": "square cup",
+  "kw": [
+   "join",
+   "square union",
+   "coproduct",
+   "square join"
+  ]
+ },
+ "sqrt": {
+  "name": "square root",
+  "kw": [
+   "root",
+   "radical",
+   "second root",
+   "root sign"
+  ]
+ },
+ "sqsubset": {
+  "name": "square subset",
+  "kw": [
+   "square included in"
+  ]
+ },
+ "sqsubseteq": {
+  "name": "square subset or equal",
+  "kw": [
+   "square subset equal"
+  ]
+ },
+ "sqsupset": {
+  "name": "square superset",
+  "kw": [
+   "square contains",
+   "square includes"
+  ]
+ },
+ "sqsupseteq": {
+  "name": "square superset or equal",
+  "kw": [
+   "square superset equal"
+  ]
+ },
+ "sslash": {
+  "name": "double slash",
+  "kw": [
+   "slash slash",
+   "parallel sum",
+   "parallel sum symbol"
+  ]
+ },
+ "stackbin": {
+  "name": "stacked binary operator",
+  "kw": [
+   "stack above binary",
+   "binary stack",
+   "binary operator stack"
+  ]
+ },
+ "stackrel": {
+  "name": "stacked relation",
+  "kw": [
+   "stack above",
+   "relation stack",
+   "relation above"
+  ]
+ },
+ "star": {
+  "name": "star",
+  "kw": [
+   "convolution star",
+   "convolution"
+  ]
+ },
+ "subset": {
+  "name": "subset",
+  "kw": [
+   "contained in",
+   "included in"
+  ]
+ },
+ "Subset": {
+  "name": "double subset",
+  "kw": [
+   "compactly contained in",
+   "subset double",
+   "compactly contained"
+  ]
+ },
+ "subseteq": {
+  "name": "subset or equal",
+  "kw": [
+   "contained in or equal",
+   "subset equals",
+   "included or equal",
+   "subset",
+   "included in",
+   "contained in",
+   "included in or equal"
+  ]
+ },
+ "subseteqq": {
+  "name": "subset or equal double",
+  "kw": [
+   "double subset eq",
+   "subset double equal",
+   "double subset or equal",
+   "double subset equals",
+   "subset double eq",
+   "double subseteq"
+  ]
+ },
+ "subsetneq": {
+  "name": "proper subset",
+  "kw": [
+   "subset not equal",
+   "strict subset",
+   "subset not equal sign"
+  ]
+ },
+ "subsetneqq": {
+  "name": "proper subset double",
+  "kw": [
+   "subset not equal double",
+   "strict subset double",
+   "double proper subset",
+   "double subset not equal",
+   "subset double not equal",
+   "double strict subset"
+  ]
+ },
+ "succ": {
+  "name": "succeeds",
+  "kw": [
+   "greater than in order",
+   "order greater",
+   "follows",
+   "preferred to",
+   "better than",
+   "strict preference"
+  ]
+ },
+ "succapprox": {
+  "name": "succeeds approximately",
+  "kw": [
+   "approx greater",
+   "greater approx",
+   "approximately greater",
+   "approximately succeeds",
+   "greater than approximately",
+   "approx succeeds"
+  ]
+ },
+ "succcurlyeq": {
+  "name": "succeeds or curly equal",
+  "kw": [
+   "curly greater equal",
+   "greater curly equal",
+   "curly order greater",
+   "greater than or curly equal",
+   "curly eq succ",
+   "curly greater than or equal"
+  ]
+ },
+ "succeq": {
+  "name": "succeeds or equal",
+  "kw": [
+   "greater or equal in order",
+   "order greater equal",
+   "follows or equal",
+   "at least as good as",
+   "weak preference",
+   "preferred or indifferent",
+   "greater than or equal"
+  ]
+ },
+ "succnapprox": {
+  "name": "succeeds not approximately",
+  "kw": [
+   "not approx greater",
+   "greater not approx",
+   "not approximately greater",
+   "not approximately succeeds",
+   "greater not approximately",
+   "not approx succeeds"
+  ]
+ },
+ "succneqq": {
+  "name": "succeeds not equal double",
+  "kw": [
+   "greater not equal double",
+   "double not equal order",
+   "succeeds double neq",
+   "double not equal greater",
+   "greater double not equal",
+   "succeeds double not equal"
+  ]
+ },
+ "succnsim": {
+  "name": "succeeds not similar",
+  "kw": [
+   "greater not similar",
+   "not similar order",
+   "not similar greater"
+  ]
+ },
+ "succsim": {
+  "name": "succeeds or similar",
+  "kw": [
+   "greater or similar",
+   "similar order",
+   "similar or greater",
+   "greater than or similar",
+   "similar or succeeds"
+  ]
+ },
+ "sum": {
+  "name": "sum",
+  "kw": [
+   "summation",
+   "total",
+   "sum symbol",
+   "summation symbol",
+   "sigma notation"
+  ]
+ },
+ "sup": {
+  "name": "supremum",
+  "kw": [
+   "least upper bound",
+   "lub"
+  ]
+ },
+ "supset": {
+  "name": "superset",
+  "kw": [
+   "contains",
+   "includes",
+   "is a superset of",
+   "superset of"
+  ]
+ },
+ "Supset": {
+  "name": "double superset",
+  "kw": [
+   "superset double",
+   "double contains",
+   "superset double sign"
+  ]
+ },
+ "supseteq": {
+  "name": "superset or equal",
+  "kw": [
+   "contains or equal",
+   "superset equals",
+   "includes or equal",
+   "superset or equal to",
+   "contains or equal to"
+  ]
+ },
+ "supseteqq": {
+  "name": "superset or equal double",
+  "kw": [
+   "double superset eq",
+   "superset double equal",
+   "double superset or equal",
+   "double superset equals",
+   "superset double equals",
+   "double superset or equal sign",
+   "double contains or equal"
+  ]
+ },
+ "supsetneq": {
+  "name": "proper superset",
+  "kw": [
+   "superset not equal",
+   "strict superset",
+   "superset not equal sign"
+  ]
+ },
+ "supsetneqq": {
+  "name": "proper superset double",
+  "kw": [
+   "superset not equal double",
+   "strict superset double",
+   "double proper superset",
+   "double superset not equal",
+   "superset double not equal",
+   "double strict superset"
+  ]
+ },
+ "surd": {
+  "name": "radical sign",
+  "kw": [
+   "radical",
+   "sqrt",
+   "root",
+   "square root symbol",
+   "radical symbol"
+  ]
+ },
+ "swarrow": {
+  "name": "southwest arrow",
+  "kw": [
+   "down-left arrow",
+   "south west arrow",
+   "lower left arrow",
+   "arrow pointing southwest"
+  ]
+ },
+ "talloblong": {
+  "name": "tall oblong",
+  "kw": [
+   "tall rectangle",
+   "tall oblong delimiter",
+   "vertical rectangle",
+   "long rectangle",
+   "tall box",
+   "oblong symbol"
+  ]
+ },
+ "tan": {
+  "name": "tangent",
+  "kw": [
+   "tangent function",
+   "tangent ratio"
+  ]
+ },
+ "tanh": {
+  "name": "hyperbolic tangent",
+  "kw": [
+   "th",
+   "hyperbolic tangent function",
+   "th function"
+  ]
+ },
+ "tau": {
+  "name": "tau",
+  "kw": [
+   "time constant",
+   "torque"
+  ]
+ },
+ "tbinom": {
+  "name": "text-style binomial coefficient",
+  "kw": [
+   "binomial coefficient",
+   "choose",
+   "combinations",
+   "n choose k",
+   "combination",
+   "inline binomial coefficient"
+  ]
+ },
+ "tfrac": {
+  "name": "text-style fraction",
+  "kw": [
+   "small fraction",
+   "inline fraction",
+   "textstyle fraction",
+   "compact fraction",
+   "fraction in text"
+  ]
+ },
+ "therefore": {
+  "name": "therefore",
+  "kw": [
+   "thus",
+   "hence",
+   "therefore symbol",
+   "therefore sign",
+   "consequently",
+   "ergo"
+  ]
+ },
+ "theta": {
+  "name": "theta",
+  "kw": [
+   "angle",
+   "phase",
+   "polar angle",
+   "angle theta"
+  ]
+ },
+ "Theta": {
+  "name": "capital theta",
+  "kw": [
+   "uppercase theta",
+   "big theta",
+   "upper case theta"
+  ]
+ },
+ "thickapprox": {
+  "name": "thick approximately equal",
+  "kw": [
+   "approx",
+   "approximately",
+   "thick approx equal",
+   "approximately equal",
+   "almost equal",
+   "approx equal",
+   "double approx",
+   "near equal",
+   "estimated equal"
+  ]
+ },
+ "thicksim": {
+  "name": "thick similar",
+  "kw": [
+   "sim",
+   "thick tilde",
+   "similar",
+   "thick sim",
+   "similar to",
+   "approximately similar",
+   "bold tilde",
+   "similar symbol",
+   "thick wave"
+  ]
+ },
+ "tilde": {
+  "name": "tilde",
+  "kw": [
+   "tilde accent",
+   "over tilde",
+   "tilde over",
+   "wave accent"
+  ]
+ },
+ "times": {
+  "name": "times",
+  "kw": [
+   "cross",
+   "times sign",
+   "multiplication sign",
+   "x"
+  ]
+ },
+ "top": {
+  "name": "top",
+  "kw": [
+   "truth",
+   "top element",
+   "greatest element",
+   "maximum element",
+   "top constant",
+   "largest element"
+  ]
+ },
+ "triangle": {
+  "name": "triangle",
+  "kw": [
+   "symmetric difference"
+  ]
+ },
+ "triangledown": {
+  "name": "down triangle",
+  "kw": [
+   "inverted triangle",
+   "downward triangle",
+   "downward pointing triangle"
+  ]
+ },
+ "triangleleft": {
+  "name": "left triangle",
+  "kw": [
+   "normal subgroup",
+   "lhd",
+   "left normal subgroup",
+   "normal relation",
+   "lhd symbol"
+  ]
+ },
+ "trianglelefteq": {
+  "name": "left triangle equal",
+  "kw": [
+   "normal subgroup or equal",
+   "left normal subgroup",
+   "left triangle equals",
+   "left normal subgroup or equal",
+   "left normal",
+   "normal subgroup with equality",
+   "left normal or equal"
+  ]
+ },
+ "triangleq": {
+  "name": "triangle equals",
+  "kw": [
+   "defined as",
+   "equal by definition",
+   "definition symbol",
+   "triangle equal",
+   "defined equal",
+   "definition equal",
+   "is defined as",
+   "definition sign",
+   "defined to be"
+  ]
+ },
+ "triangleright": {
+  "name": "right triangle operator",
+  "kw": [
+   "right triangle",
+   "normal subgroup",
+   "rhd",
+   "right normal subgroup",
+   "rhd symbol",
+   "action symbol",
+   "right action"
+  ]
+ },
+ "trianglerighteq": {
+  "name": "right triangle equal",
+  "kw": [
+   "right normal subgroup",
+   "right triangle equals",
+   "right normal subgroup or equal",
+   "right normal",
+   "right normal or equal"
+  ]
+ },
+ "tripledash": {
+  "name": "triple dash",
+  "kw": [
+   "three dash",
+   "triple line",
+   "triple dash symbol",
+   "triple horizontal line",
+   "three line",
+   "triple minus",
+   "triple stroke",
+   "three horizontal lines"
+  ]
+ },
+ "twoheadleftarrow": {
+  "name": "two headed left arrow",
+  "kw": [
+   "left twohead arrow",
+   "twohead left arrow",
+   "double headed left arrow",
+   "left double arrow",
+   "left arrow with two heads",
+   "left arrow double head"
+  ]
+ },
+ "twoheadrightarrow": {
+  "name": "two headed right arrow",
+  "kw": [
+   "surjection arrow",
+   "onto arrow",
+   "twohead right arrow",
+   "right arrow with two heads",
+   "surjective arrow"
+  ]
+ },
+ "twoheadrightarrowtail": {
+  "name": "two headed right arrow with tail",
+  "kw": [
+   "right arrow tail double",
+   "surjection with tail",
+   "twohead right arrow tail",
+   "right arrow double head tail",
+   "surjection arrow tail",
+   "onto arrow with tail",
+   "right twohead tail arrow"
+  ]
+ },
+ "ulcorner": {
+  "name": "upper left corner",
+  "kw": [
+   "left upper corner",
+   "upper left bracket",
+   "left upper bracket",
+   "top left corner",
+   "top left bracket",
+   "left corner bracket"
+  ]
+ },
+ "underarc": {
+  "name": "under arc",
+  "kw": [
+   "arc below",
+   "bottom arc",
+   "arc underneath",
+   "arc under",
+   "lower arc",
+   "arc under expression",
+   "bottom arc accent",
+   "curved under",
+   "arc underneath expression"
+  ]
+ },
+ "underbrace": {
+  "name": "underbrace",
+  "kw": [
+   "brace below",
+   "bottom brace",
+   "brace underneath",
+   "brace under",
+   "bottom curly brace"
+  ]
+ },
+ "undergroup": {
+  "name": "under group",
+  "kw": [
+   "group below",
+   "bottom group",
+   "group under",
+   "group underneath",
+   "bottom group accent",
+   "group below accent",
+   "lower group"
+  ]
+ },
+ "underleftarrow": {
+  "name": "under left arrow",
+  "kw": [
+   "left arrow below",
+   "bottom left arrow",
+   "left arrow underneath",
+   "left arrow under",
+   "left arrow accent below",
+   "arrow below left",
+   "left arrow under expression",
+   "lower left arrow",
+   "leftward arrow below"
+  ]
+ },
+ "underleftrightarrow": {
+  "name": "under left right arrow",
+  "kw": [
+   "left right arrow below",
+   "bidirectional under arrow",
+   "left right arrow underneath",
+   "left right arrow under",
+   "bidirectional arrow below",
+   "left right arrow under expression"
+  ]
+ },
+ "underline": {
+  "name": "underline",
+  "kw": [
+   "line below",
+   "underscore",
+   "underlining",
+   "line underneath",
+   "underlined text"
+  ]
+ },
+ "underlinesegment": {
+  "name": "underline segment",
+  "kw": [
+   "line segment below",
+   "bottom line segment",
+   "line segment underneath",
+   "segment below line",
+   "underlying line segment",
+   "line under expression",
+   "segment line underneath"
+  ]
+ },
+ "underparen": {
+  "name": "under paren",
+  "kw": [
+   "parenthesis below",
+   "under parenthesis",
+   "bottom paren",
+   "parentheses below",
+   "paren underneath",
+   "lower parenthesis",
+   "parenthesis underneath",
+   "below parentheses"
+  ]
+ },
+ "underrightarrow": {
+  "name": "under right arrow",
+  "kw": [
+   "right arrow below",
+   "right arrow underneath",
+   "right arrow under",
+   "arrow below expression",
+   "rightwards arrow below",
+   "right arrow under expression"
+  ]
+ },
+ "underset": {
+  "name": "underset",
+  "kw": [
+   "place below",
+   "label below",
+   "put below",
+   "place under",
+   "label underneath",
+   "annotation under",
+   "below label",
+   "subscript label",
+   "put under"
+  ]
+ },
+ "uparrow": {
+  "name": "up arrow",
+  "kw": [
+   "upward arrow",
+   "arrow up",
+   "increasing",
+   "gas",
+   "upwards arrow",
+   "rises",
+   "goes upward"
+  ]
+ },
+ "Uparrow": {
+  "name": "double upwards arrow",
+  "kw": [
+   "up double arrow",
+   "double up arrow",
+   "uparrow double",
+   "double line up arrow",
+   "double stroke up arrow",
+   "double arrow upward"
+  ]
+ },
+ "updownarrow": {
+  "name": "up down arrow",
+  "kw": [
+   "up and down arrow",
+   "two way arrow",
+   "vertical bidirectional arrow"
+  ]
+ },
+ "Updownarrow": {
+  "name": "up down double arrow",
+  "kw": [
+   "double vertical arrow",
+   "vertical double arrow",
+   "double up down arrow",
+   "double line vertical arrow",
+   "up and down double arrow"
+  ]
+ },
+ "upharpoonleft": {
+  "name": "up harpoon left",
+  "kw": [
+   "left barb up arrow",
+   "upper harpoon left",
+   "harpoon up left",
+   "left harpoon up",
+   "upward harpoon left",
+   "harpoon left up"
+  ]
+ },
+ "uplus": {
+  "name": "multiset union",
+  "kw": [
+   "disjoint union",
+   "union plus",
+   "disjoint set union",
+   "plus sign union",
+   "union plus sign"
+  ]
+ },
+ "upshape": {
+  "name": "upright shape",
+  "kw": [
+   "text upright",
+   "roman shape",
+   "upright font",
+   "roman font",
+   "upright text",
+   "normal shape",
+   "straight font",
+   "non italic",
+   "text roman",
+   "font upright"
+  ]
+ },
+ "upsilon": {
+  "name": "lowercase upsilon",
+  "kw": [
+   "ypsilon",
+   "small upsilon"
+  ]
+ },
+ "Upsilon": {
+  "name": "capital upsilon",
+  "kw": [
+   "uppercase upsilon",
+   "big upsilon",
+   "upper case upsilon"
+  ]
+ },
+ "upuparrows": {
+  "name": "double up arrow",
+  "kw": [
+   "two up arrows",
+   "double upward arrow",
+   "two upward arrows",
+   "upwards double arrow",
+   "two arrows up",
+   "pair of up arrows"
+  ]
+ },
+ "urcorner": {
+  "name": "upper right corner",
+  "kw": [
+   "top right corner",
+   "right upper corner",
+   "top right corner quote",
+   "top right angle"
+  ]
+ },
+ "utilde": {
+  "name": "under tilde",
+  "kw": [
+   "tilde below",
+   "bottom tilde",
+   "wide under tilde",
+   "tilde underneath",
+   "tilde under",
+   "wide tilde below",
+   "under wave"
+  ]
+ },
+ "varDelta": {
+  "name": "italic capital delta",
+  "kw": [
+   "capital delta variant",
+   "slanted capital delta",
+   "slanted delta",
+   "capital delta italic",
+   "delta capital variant"
+  ]
+ },
+ "varepsilon": {
+  "name": "epsilon variant",
+  "kw": [
+   "lunate epsilon",
+   "curly epsilon",
+   "greek epsilon",
+   "variant epsilon",
+   "open epsilon"
+  ]
+ },
+ "varinjlim": {
+  "name": "direct limit",
+  "kw": [
+   "injective limit",
+   "colimit",
+   "inj lim",
+   "limit direct"
+  ]
+ },
+ "varkappa": {
+  "name": "kappa variant",
+  "kw": [
+   "curly kappa",
+   "variant kappa",
+   "script kappa",
+   "cursive kappa"
+  ]
+ },
+ "varLambda": {
+  "name": "italic capital lambda",
+  "kw": [
+   "capital lambda variant",
+   "slanted capital lambda",
+   "slanted lambda",
+   "capital lambda italic",
+   "lambda capital variant"
+  ]
+ },
+ "varliminf": {
+  "name": "varliminf",
+  "kw": [
+   "limit inferior",
+   "liminf",
+   "lower limit",
+   "limit infimum",
+   "lim inf",
+   "inferior limit",
+   "infimum limit"
+  ]
+ },
+ "varlimsup": {
+  "name": "varlimsup",
+  "kw": [
+   "limit superior",
+   "limsup",
+   "upper limit",
+   "limit supremum",
+   "lim sup",
+   "superior limit",
+   "supremum limit"
+  ]
+ },
+ "varnothing": {
+  "name": "variant empty set",
+  "kw": [
+   "empty set",
+   "null set",
+   "empty set variant"
+  ]
+ },
+ "varointclockwise": {
+  "name": "clockwise contour integral",
+  "kw": [
+   "clockwise loop integral",
+   "clockwise line integral",
+   "variant contour integral",
+   "clockwise closed integral"
+  ]
+ },
+ "varOmega": {
+  "name": "italic capital omega",
+  "kw": [
+   "capital omega variant",
+   "slanted capital omega",
+   "omega italic"
+  ]
+ },
+ "varphi": {
+  "name": "phi variant",
+  "kw": [
+   "curly phi",
+   "greek phi",
+   "variant phi",
+   "alternate phi",
+   "phi symbol"
+  ]
+ },
+ "varPhi": {
+  "name": "italic capital phi",
+  "kw": [
+   "capital phi variant",
+   "slanted capital phi"
+  ]
+ },
+ "varpi": {
+  "name": "pi variant",
+  "kw": [
+   "curly pi",
+   "variant pi",
+   "alternate pi",
+   "pi symbol"
+  ]
+ },
+ "varPi": {
+  "name": "italic capital pi",
+  "kw": [
+   "capital pi variant",
+   "slanted capital pi"
+  ]
+ },
+ "varprojlim": {
+  "name": "inverse limit",
+  "kw": [
+   "projective limit",
+   "inverse system limit",
+   "limit of inverse system"
+  ]
+ },
+ "varPsi": {
+  "name": "italic capital psi",
+  "kw": [
+   "capital psi variant",
+   "slanted capital psi"
+  ]
+ },
+ "varrho": {
+  "name": "variant rho",
+  "kw": [
+   "curly rho",
+   "rho variant",
+   "script rho",
+   "alternate rho"
+  ]
+ },
+ "varsigma": {
+  "name": "final sigma",
+  "kw": [
+   "sigma variant",
+   "terminal sigma",
+   "word-final sigma",
+   "final sigma variant",
+   "sigma final"
+  ]
+ },
+ "varSigma": {
+  "name": "italic capital sigma",
+  "kw": [
+   "capital sigma variant",
+   "slanted capital sigma"
+  ]
+ },
+ "varsubsetneq": {
+  "name": "variant proper subset",
+  "kw": [
+   "subsetneq variant",
+   "subset not equal",
+   "proper subset not equal"
+  ]
+ },
+ "varsubsetneqq": {
+  "name": "variant strict subset",
+  "kw": [
+   "subsetneqq variant",
+   "double subset not equal",
+   "strict subset not equal"
+  ]
+ },
+ "varsupsetneq": {
+  "name": "variant proper superset",
+  "kw": [
+   "supersetneq variant",
+   "superset not equal",
+   "proper superset not equal"
+  ]
+ },
+ "varsupsetneqq": {
+  "name": "variant strict superset",
+  "kw": [
+   "supsetneqq variant",
+   "double superset not equal",
+   "strict superset not equal"
+  ]
+ },
+ "vartheta": {
+  "name": "variant theta",
+  "kw": [
+   "curly theta",
+   "theta variant",
+   "script theta",
+   "alternate theta",
+   "theta symbol"
+  ]
+ },
+ "varTheta": {
+  "name": "italic capital theta",
+  "kw": [
+   "capital theta variant",
+   "slanted capital theta"
+  ]
+ },
+ "vartriangle": {
+  "name": "variant triangle",
+  "kw": [
+   "white triangle",
+   "triangle symbol",
+   "up triangle",
+   "triangle variant",
+   "upward triangle",
+   "open triangle"
+  ]
+ },
+ "vartriangleleft": {
+  "name": "left triangle relation",
+  "kw": [
+   "left triangle",
+   "normal subgroup",
+   "triangle left relation",
+   "left triangle symbol",
+   "normal subgroup of",
+   "normal in",
+   "is normal in",
+   "normal subgroup relation",
+   "left triangle operator",
+   "normal subgroup symbol"
+  ]
+ },
+ "vartriangleright": {
+  "name": "right triangle relation",
+  "kw": [
+   "normal subgroup",
+   "triangle right relation",
+   "normal subgroup relation",
+   "contains as normal subgroup"
+  ]
+ },
+ "varUpsilon": {
+  "name": "italic capital upsilon",
+  "kw": [
+   "capital upsilon variant",
+   "slanted capital upsilon"
+  ]
+ },
+ "varXi": {
+  "name": "italic capital xi",
+  "kw": [
+   "capital xi variant",
+   "slanted capital xi"
+  ]
+ },
+ "vcentcolon": {
+  "name": "centered colon",
+  "kw": [
+   "ratio colon",
+   "vertical centered colon",
+   "map colon",
+   "middle colon",
+   "centered ratio colon",
+   "function colon"
+  ]
+ },
+ "vdash": {
+  "name": "turnstile",
+  "kw": [
+   "proves",
+   "yields",
+   "right tack",
+   "derives",
+   "provable"
+  ]
+ },
+ "vDash": {
+  "name": "vDash",
+  "kw": [
+   "models",
+   "double turnstile",
+   "satisfies",
+   "entails",
+   "satisfaction",
+   "semantic consequence",
+   "true in"
+  ]
+ },
+ "Vdash": {
+  "name": "forces",
+  "kw": [
+   "forcing relation",
+   "forcing turnstile"
+  ]
+ },
+ "vdots": {
+  "name": "vertical ellipsis",
+  "kw": [
+   "vertical dots",
+   "dots vertical",
+   "ellipsis vertical",
+   "three vertical dots",
+   "three dots",
+   "continuation dots",
+   "column dots"
+  ]
+ },
+ "vec": {
+  "name": "vector",
+  "kw": [
+   "arrow accent",
+   "vector arrow",
+   "vector accent",
+   "arrow over letter",
+   "accent arrow"
+  ]
+ },
+ "vee": {
+  "name": "logical or",
+  "kw": [
+   "disjunction",
+   "or",
+   "join",
+   "logical sum",
+   "logical disjunction",
+   "inclusive or"
+  ]
+ },
+ "veebar": {
+  "name": "exclusive or",
+  "kw": [
+   "xor",
+   "logical xor",
+   "antivalence",
+   "inequivalence",
+   "exclusive disjunction",
+   "either or"
+  ]
+ },
+ "vert": {
+  "name": "vertical bar",
+  "kw": [
+   "pipe",
+   "bar",
+   "vertical line",
+   "single bar",
+   "such that",
+   "given",
+   "restriction"
+  ]
+ },
+ "Vert": {
+  "name": "double vertical bar",
+  "kw": [
+   "norm",
+   "double bar",
+   "double vertical line",
+   "double pipe"
+  ]
+ },
+ "vphantom": {
+  "name": "vertical phantom",
+  "kw": [
+   "invisible vertical box",
+   "vertical strut",
+   "phantom box",
+   "invisible vertical space",
+   "reserve vertical space",
+   "vertical spacer"
+  ]
+ },
+ "Vvdash": {
+  "name": "triple vertical bar right turnstile",
+  "kw": [
+   "triple turnstile",
+   "triple vdash",
+   "triple bar turnstile",
+   "derivability",
+   "triple vertical line"
+  ]
+ },
+ "wedge": {
+  "name": "logical and",
+  "kw": [
+   "conjunction",
+   "and",
+   "meet",
+   "exterior product",
+   "wedge product",
+   "logical conjunction"
+  ]
+ },
+ "widecheck": {
+  "name": "wide check",
+  "kw": [
+   "wide inverted hat",
+   "check accent",
+   "inverse hat",
+   "hacek",
+   "check mark accent",
+   "wide caron",
+   "inverted caret",
+   "reverse hat"
+  ]
+ },
+ "widehat": {
+  "name": "wide hat",
+  "kw": [
+   "hat accent",
+   "estimate",
+   "hat symbol",
+   "estimator",
+   "unit vector"
+  ]
+ },
+ "wideparen": {
+  "name": "wide paren",
+  "kw": [
+   "arc accent",
+   "wide parenthesis",
+   "arc symbol",
+   "wide arc",
+   "arc over",
+   "arc notation",
+   "overarc",
+   "curved accent"
+  ]
+ },
+ "widetilde": {
+  "name": "wide tilde",
+  "kw": [
+   "tilde accent",
+   "wide wave",
+   "tilde over",
+   "wave accent"
+  ]
+ },
+ "wp": {
+  "name": "Weierstrass p",
+  "kw": [
+   "script p",
+   "power set",
+   "elliptic function",
+   "weierstrass p",
+   "p function",
+   "elliptic p function"
+  ]
+ },
+ "wr": {
+  "name": "wreath product",
+  "kw": [
+   "wreath multiplication"
+  ]
+ },
+ "xcancel": {
+  "name": "cancel with cross",
+  "kw": [
+   "strike out",
+   "cross out",
+   "cross out symbol",
+   "cross cancel",
+   "strikethrough",
+   "cancellation",
+   "cross out term"
+  ]
+ },
+ "xhookleftarrow": {
+  "name": "extensible left hooked arrow",
+  "kw": [
+   "long hook left arrow",
+   "hooked leftarrow",
+   "inclusion arrow",
+   "labeled injection"
+  ]
+ },
+ "xhookrightarrow": {
+  "name": "extensible right hooked arrow",
+  "kw": [
+   "long hook right arrow",
+   "hooked rightarrow",
+   "inclusion map",
+   "embedding arrow",
+   "injection",
+   "monomorphism",
+   "inclusion",
+   "monic arrow",
+   "labeled injection"
+  ]
+ },
+ "xi": {
+  "name": "lowercase xi",
+  "kw": []
+ },
+ "Xi": {
+  "name": "capital xi",
+  "kw": [
+   "uppercase xi",
+   "big xi"
+  ]
+ },
+ "xleftarrow": {
+  "name": "extensible left arrow",
+  "kw": [
+   "leftarrow with label",
+   "labeled left arrow",
+   "left arrow with label",
+   "long arrow left"
+  ]
+ },
+ "xLeftarrow": {
+  "name": "extensible double left arrow",
+  "kw": [
+   "long double leftarrow",
+   "labeled leftarrow",
+   "implied by arrow",
+   "long double arrow",
+   "double arrow with label"
+  ]
+ },
+ "xleftharpoondown": {
+  "name": "extensible left harpoon down",
+  "kw": [
+   "long left harpoon down",
+   "harpoon down left",
+   "harpoon left down",
+   "one-sided arrow left down"
+  ]
+ },
+ "xleftharpoonup": {
+  "name": "extensible left harpoon up",
+  "kw": [
+   "long left harpoon up",
+   "harpoon up left",
+   "left harpoon",
+   "left harpoon arrow",
+   "upward left harpoon",
+   "left upward harpoon"
+  ]
+ },
+ "xleftrightarrow": {
+  "name": "extensible left right arrow",
+  "kw": [
+   "bidirectional arrow",
+   "leftrightarrow with label",
+   "left right arrow",
+   "correspondence arrow",
+   "reversible arrow"
+  ]
+ },
+ "xLeftrightarrow": {
+  "name": "extensible double left right arrow",
+  "kw": [
+   "long double arrow",
+   "iff arrow",
+   "labeled iff arrow",
+   "long double left right arrow",
+   "long iff arrow"
+  ]
+ },
+ "xleftrightarrows": {
+  "name": "extensible paired left-right arrows",
+  "kw": [
+   "long paired arrows",
+   "two opposite arrows",
+   "left right paired arrows",
+   "opposing arrows",
+   "two way arrows",
+   "long two way arrows"
+  ]
+ },
+ "xleftrightharpoons": {
+  "name": "extensible left right harpoons",
+  "kw": [
+   "equilibrium arrows left",
+   "left right harpoons",
+   "paired harpoons",
+   "equilibrium arrows",
+   "reversible arrows"
+  ]
+ },
+ "xLeftrightharpoons": {
+  "name": "extensible double left right harpoons",
+  "kw": [
+   "equilibrium arrow",
+   "reversible reaction arrow",
+   "long harpoons",
+   "long equilibrium arrow",
+   "long reversible reaction arrow",
+   "equilibrium harpoons"
+  ]
+ },
+ "xlongequal": {
+  "name": "extensible equals",
+  "kw": [
+   "long equals",
+   "equals with label",
+   "long equal sign",
+   "stretched equals",
+   "equal with label above",
+   "labeled equals"
+  ]
+ },
+ "xmapsto": {
+  "name": "extensible maps to",
+  "kw": [
+   "long mapsto",
+   "maps to with label",
+   "long maps to arrow",
+   "mapping arrow",
+   "labeled maps to"
+  ]
+ },
+ "xrightarrow": {
+  "name": "extensible right arrow",
+  "kw": [
+   "long arrow",
+   "rightarrow with label",
+   "labeled arrow",
+   "labeled right arrow",
+   "arrow above text",
+   "produces",
+   "right arrow with label",
+   "arrow with text above",
+   "long right arrow with label",
+   "yields"
+  ]
+ },
+ "xRightarrow": {
+  "name": "extensible double right arrow",
+  "kw": [
+   "long double arrow",
+   "implies arrow",
+   "yields",
+   "long rightarrow double",
+   "long double right arrow",
+   "double right arrow",
+   "long implies arrow"
+  ]
+ },
+ "xrightharpoondown": {
+  "name": "extensible right harpoon down",
+  "kw": [
+   "long right harpoon down",
+   "harpoon down right",
+   "harpoon right down",
+   "downward right harpoon",
+   "right harpoon down arrow"
+  ]
+ },
+ "xrightharpoonup": {
+  "name": "extensible right harpoon up",
+  "kw": [
+   "long right harpoon up",
+   "harpoon up right",
+   "harpoon right up",
+   "upward right harpoon",
+   "right harpoon up arrow"
+  ]
+ },
+ "xrightleftharpoons": {
+  "name": "extensible right left harpoons",
+  "kw": [
+   "equilibrium arrows",
+   "right left harpoons",
+   "reversible reaction arrow",
+   "equilibrium arrow",
+   "harpoons right left",
+   "long reversible arrow"
+  ]
+ },
+ "xRightleftharpoons": {
+  "name": "extensible equilibrium harpoons",
+  "kw": [
+   "long harpoons",
+   "long reversible reaction arrow",
+   "long equilibrium arrow",
+   "reversible arrows"
+  ]
+ },
+ "xtofrom": {
+  "name": "extensible to from arrows",
+  "kw": [
+   "long to from arrows",
+   "bidirectional labeled arrow",
+   "from to arrows",
+   "two way labeled arrow",
+   "arrows both directions"
+  ]
+ },
+ "xtwoheadleftarrow": {
+  "name": "extensible two head left arrow",
+  "kw": [
+   "long two headed left arrow",
+   "double headed left arrow",
+   "long double head left arrow"
+  ]
+ },
+ "xtwoheadrightarrow": {
+  "name": "extensible two head right arrow",
+  "kw": [
+   "long two headed right arrow",
+   "two head right arrow",
+   "two headed right arrow",
+   "double headed right arrow",
+   "long double head right arrow"
+  ]
+ },
+ "yen": {
+  "name": "yen sign",
+  "kw": [
+   "japanese currency",
+   "japanese yen"
+  ]
+ },
+ "Yup": {
+  "name": "Y-shaped up arrow",
+  "kw": [
+   "up y arrow",
+   "y shaped up arrow",
+   "upward y arrow"
+  ]
+ },
+ "zeta": {
+  "name": "lowercase zeta",
+  "kw": []
+ },
+ "s:superscript-square": {
+  "name": "squared",
+  "kw": [
+   "square",
+   "power two",
+   "sup two",
+   "second power",
+   "to the power of two",
+   "exponent two",
+   "superscript two"
+  ]
+ },
+ "s:superscript-cube": {
+  "name": "cube",
+  "kw": [
+   "cubed",
+   "third power",
+   "power three",
+   "sup three",
+   "to the power of three",
+   "exponent three",
+   "superscript three"
+  ]
+ },
+ "s:superscript": {
+  "name": "superscript",
+  "kw": [
+   "power",
+   "exponent",
+   "raise",
+   "to the power",
+   "upper index",
+   "to the power of",
+   "raised"
+  ]
+ },
+ "s:subscript": {
+  "name": "subscript",
+  "kw": [
+   "index",
+   "lower index",
+   "below script",
+   "sub index",
+   "under script"
+  ]
+ },
+ "s:sub-superscript": {
+  "name": "sub and superscript",
+  "kw": [
+   "both scripts",
+   "index and power",
+   "subscript and superscript",
+   "upper and lower index",
+   "index and exponent"
+  ]
+ },
+ "s:inverse": {
+  "name": "inverse",
+  "kw": [
+   "inverse matrix",
+   "reciprocal",
+   "inverse function",
+   "inverse map",
+   "minus one power",
+   "invert",
+   "superscript minus one",
+   "minus one",
+   "to the minus one",
+   "raised to minus one",
+   "power minus one"
+  ]
+ },
+ "s:transpose-top": {
+  "name": "transpose top symbol",
+  "kw": [
+   "transpose",
+   "top",
+   "matrix transpose",
+   "top superscript"
+  ]
+ },
+ "s:transpose-t": {
+  "name": "transpose T",
+  "kw": [
+   "matrix transpose",
+   "transpose",
+   "superscript t",
+   "t sup",
+   "capital t transpose"
+  ]
+ },
+ "s:conjugate-transpose-dagger": {
+  "name": "conjugate transpose dagger",
+  "kw": [
+   "hermitian conjugate",
+   "adjoint",
+   "conjugate transpose",
+   "hermitian adjoint",
+   "hermitian transpose",
+   "dagger superscript",
+   "adjoint operator",
+   "complex conjugate transpose",
+   "sup dagger"
+  ]
+ },
+ "s:conjugate-transpose-h": {
+  "name": "conjugate transpose superscript H",
+  "kw": [
+   "conjugate transpose h",
+   "hermitian transpose",
+   "adjoint",
+   "conjugate h",
+   "hermitian conjugate",
+   "hermitian adjoint"
+  ]
+ },
+ "s:star-superscript": {
+  "name": "star superscript",
+  "kw": [
+   "asterisk",
+   "conjugate star",
+   "superscript star",
+   "complex conjugate",
+   "conjugate",
+   "dual"
+  ]
+ },
+ "s:complement": {
+  "name": "complement superscript",
+  "kw": [
+   "complement",
+   "set complement",
+   "complement of a set",
+   "superscript c"
+  ]
+ },
+ "s:derivative-prime": {
+  "name": "first derivative prime",
+  "kw": [
+   "prime",
+   "derivative",
+   "one prime",
+   "apostrophe",
+   "first derivative",
+   "single prime"
+  ]
+ },
+ "s:derivative-double-prime": {
+  "name": "second derivative double prime",
+  "kw": [
+   "second derivative",
+   "two primes",
+   "second order derivative",
+   "double apostrophe"
+  ]
+ },
+ "s:derivative-nth": {
+  "name": "nth derivative superscript",
+  "kw": [
+   "nth derivative",
+   "n-th derivative",
+   "higher order derivative",
+   "derivative order n",
+   "nth order derivative"
+  ]
+ },
+ "s:cube-root": {
+  "name": "cube root",
+  "kw": [
+   "third root",
+   "cube radical",
+   "cubic root"
+  ]
+ },
+ "s:nth-root": {
+  "name": "nth root",
+  "kw": [
+   "root n",
+   "radical n",
+   "general root",
+   "nth radical",
+   "n-th root",
+   "general radical"
+  ]
+ },
+ "s:parentheses": {
+  "name": "parentheses",
+  "kw": [
+   "bracket",
+   "round brackets",
+   "round parens",
+   "parenthesis",
+   "round bracket",
+   "left right parens"
+  ]
+ },
+ "s:square-brackets": {
+  "name": "square brackets",
+  "kw": [
+   "square bracket",
+   "box bracket",
+   "box brackets",
+   "left right square brackets",
+   "square bracket pair"
+  ]
+ },
+ "s:braces": {
+  "name": "braces",
+  "kw": [
+   "curly braces",
+   "curly brackets",
+   "set braces",
+   "set roster",
+   "roster",
+   "curly brace",
+   "brace",
+   "curly bracket"
+  ]
+ },
+ "s:angle-brackets": {
+  "name": "angle brackets",
+  "kw": [
+   "angle bracket",
+   "langle rangle",
+   "pointy brackets",
+   "angle bracket pair",
+   "expectation angle",
+   "average",
+   "mean value",
+   "quantum expectation",
+   "angle bracket mean",
+   "pointy bracket",
+   "expectation value"
+  ]
+ },
+ "s:absolute-value": {
+  "name": "absolute value",
+  "kw": [
+   "modulus",
+   "bars",
+   "absolute value bars",
+   "determinant bars",
+   "cardinality",
+   "size",
+   "number of elements",
+   "card",
+   "vertical bars"
+  ]
+ },
+ "s:norm": {
+  "name": "norm",
+  "kw": [
+   "double bars",
+   "length",
+   "double vert",
+   "magnitude",
+   "vector length",
+   "double vertical bars"
+  ]
+ },
+ "s:floor": {
+  "name": "floor",
+  "kw": [
+   "floor function",
+   "round down",
+   "floor brackets",
+   "greatest integer function",
+   "integer part"
+  ]
+ },
+ "s:ceiling": {
+  "name": "ceiling",
+  "kw": [
+   "round up",
+   "ceiling function",
+   "ceiling brackets",
+   "least integer function"
+  ]
+ },
+ "s:inner-product": {
+  "name": "inner product",
+  "kw": [
+   "dot product",
+   "scalar product",
+   "angle inner",
+   "inner product brackets",
+   "angle brackets comma",
+   "dot product brackets"
+  ]
+ },
+ "s:closed-interval": {
+  "name": "closed interval",
+  "kw": [
+   "closed range",
+   "square interval",
+   "inclusive interval",
+   "closed bracket interval"
+  ]
+ },
+ "s:open-interval": {
+  "name": "open interval",
+  "kw": [
+   "open range",
+   "round interval",
+   "exclusive interval",
+   "round bracket interval"
+  ]
+ },
+ "s:bra": {
+  "name": "bra",
+  "kw": [
+   "quantum bra",
+   "dirac bra",
+   "bra vector",
+   "left vector",
+   "bra state"
+  ]
+ },
+ "s:ket": {
+  "name": "ket",
+  "kw": [
+   "quantum ket",
+   "dirac ket",
+   "ket vector",
+   "right vector",
+   "ket state"
+  ]
+ },
+ "s:underbrace": {
+  "name": "underbrace with label",
+  "kw": [
+   "brace below",
+   "under group",
+   "brace underneath",
+   "bottom brace",
+   "label underneath",
+   "under bracket",
+   "labeled brace"
+  ]
+ },
+ "s:overbrace": {
+  "name": "overbrace with label",
+  "kw": [
+   "brace above",
+   "over group",
+   "brace on top",
+   "top brace",
+   "label above",
+   "over bracket",
+   "labeled brace"
+  ]
+ },
+ "s:overset-equals": {
+  "name": "overset equals",
+  "kw": [
+   "above equals",
+   "equals label",
+   "stacked equals",
+   "equals over",
+   "condition over equals",
+   "labeled equals",
+   "above equal sign"
+  ]
+ },
+ "s:underset-equals": {
+  "name": "underset equals",
+  "kw": [
+   "below equals",
+   "equals under",
+   "equals below",
+   "condition under equals",
+   "labeled equals",
+   "below equal sign"
+  ]
+ },
+ "s:arrow-overset": {
+  "name": "arrow label",
+  "kw": [
+   "above arrow",
+   "labeled arrow",
+   "over arrow",
+   "label over arrow",
+   "arrow above",
+   "text over arrow",
+   "arrow with text",
+   "labeled implication"
+  ]
+ },
+ "s:defined-as": {
+  "name": "defined as",
+  "kw": [
+   "definition",
+   "colon equals",
+   "assignment",
+   "is defined as",
+   "colon equal"
+  ]
+ },
+ "s:definition-overset": {
+  "name": "definition overset",
+  "kw": [
+   "defined as",
+   "def equals",
+   "definition equals",
+   "definition over equals",
+   "def over equals",
+   "equals with def",
+   "defined by",
+   "over equals def"
+  ]
+ },
+ "s:deriv-leibniz-d": {
+  "name": "Leibniz derivative",
+  "kw": [
+   "derivative",
+   "d dx",
+   "dy dx",
+   "first derivative",
+   "d over d",
+   "roman d",
+   "leibniz derivative",
+   "dy over dx",
+   "derivative fraction",
+   "rate of change"
+  ]
+ },
+ "s:deriv-leibniz-plain": {
+  "name": "derivative (italic d)",
+  "kw": [
+   "derivative",
+   "d dx",
+   "leibniz notation",
+   "italic d",
+   "first derivative",
+   "dy dx",
+   "dy over dx",
+   "derivative fraction",
+   "rate of change"
+  ]
+ },
+ "s:deriv-operator-d": {
+  "name": "differential operator",
+  "kw": [
+   "derivative operator",
+   "d dx",
+   "differentiation",
+   "roman d",
+   "d over dx",
+   "operator d",
+   "differentiate"
+  ]
+ },
+ "s:deriv-operator-plain": {
+  "name": "differential operator (italic d)",
+  "kw": [
+   "derivative operator",
+   "d dx",
+   "italic d",
+   "differentiation",
+   "differential operator",
+   "d over dx",
+   "operator d"
+  ]
+ },
+ "s:deriv-second-d": {
+  "name": "second derivative fraction",
+  "kw": [
+   "second derivative",
+   "second order derivative",
+   "d squared"
+  ]
+ },
+ "s:deriv-second-plain": {
+  "name": "second derivative (italic d)",
+  "kw": [
+   "second derivative",
+   "d squared",
+   "italic d",
+   "second order derivative",
+   "second derivative fraction",
+   "double d"
+  ]
+ },
+ "s:deriv-nth-d": {
+  "name": "nth derivative fraction",
+  "kw": [
+   "nth derivative",
+   "higher derivative",
+   "general derivative",
+   "nth order derivative",
+   "higher order derivative"
+  ]
+ },
+ "s:deriv-partial": {
+  "name": "partial derivative fraction",
+  "kw": [
+   "partial derivative",
+   "partial diff",
+   "curly d",
+   "partial differentiation",
+   "partial over partial"
+  ]
+ },
+ "s:deriv-partial-operator": {
+  "name": "partial differential operator",
+  "kw": [
+   "partial operator",
+   "partial over",
+   "partial differentiation",
+   "partial over partial",
+   "partial derivative operator"
+  ]
+ },
+ "s:deriv-partial-second": {
+  "name": "second partial derivative",
+  "kw": [
+   "partial squared",
+   "double partial",
+   "second order partial derivative",
+   "double partial derivative",
+   "partial squared notation"
+  ]
+ },
+ "s:deriv-partial-mixed": {
+  "name": "mixed partial derivative",
+  "kw": [
+   "second mixed",
+   "partial mix",
+   "cross partial derivative",
+   "mixed second derivative",
+   "second mixed partial"
+  ]
+ },
+ "s:deriv-partial-nth": {
+  "name": "nth partial derivative",
+  "kw": [
+   "general partial",
+   "partial order n",
+   "higher order partial",
+   "higher partial derivative",
+   "general partial derivative"
+  ]
+ },
+ "s:deriv-partial-subscript": {
+  "name": "partial derivative shorthand",
+  "kw": [
+   "subscript derivative",
+   "partial subscript",
+   "partial notation",
+   "index derivative",
+   "partial derivative subscript",
+   "subscript partial",
+   "derivative subscript",
+   "shorthand derivative",
+   "subscripted derivative"
+  ]
+ },
+ "s:differential-d": {
+  "name": "differential",
+  "kw": [
+   "d",
+   "roman d",
+   "differential d",
+   "exterior derivative",
+   "upright d",
+   "dx",
+   "d x"
+  ]
+ },
+ "s:differential-plain": {
+  "name": "differential (italic d)",
+  "kw": [
+   "differential",
+   "italic d",
+   "d x",
+   "infinitesimal",
+   "dx",
+   "small change",
+   "tiny change"
+  ]
+ },
+ "s:integral-indefinite": {
+  "name": "indefinite integral",
+  "kw": [
+   "antiderivative",
+   "integral",
+   "integrate",
+   "primitive",
+   "integral without limits",
+   "indefinite integration"
+  ]
+ },
+ "s:integral-definite": {
+  "name": "definite integral",
+  "kw": [
+   "integral with limits",
+   "definite integration",
+   "integrate",
+   "integral limits",
+   "integral from a to b"
+  ]
+ },
+ "s:integral-definite-plain": {
+  "name": "definite integral (italic d)",
+  "kw": [
+   "definite integral",
+   "italic d",
+   "integral limits",
+   "integral with limits",
+   "definite integration",
+   "integrate",
+   "integral from a to b"
+  ]
+ },
+ "s:integral-double": {
+  "name": "double integral with differentials",
+  "kw": [
+   "double integral",
+   "iint",
+   "two dimensional integral",
+   "double integration",
+   "area integral",
+   "integral over region"
+  ]
+ },
+ "s:integral-triple": {
+  "name": "triple integral",
+  "kw": [
+   "iiint",
+   "three dimensional integral",
+   "volume integral",
+   "triple integration",
+   "3d integral",
+   "integral over volume"
+  ]
+ },
+ "s:integral-contour": {
+  "name": "contour integral with differential",
+  "kw": [
+   "contour integral",
+   "closed integral",
+   "loop integral",
+   "oint",
+   "circulation integral",
+   "closed curve integral",
+   "closed loop integral",
+   "integral around closed curve",
+   "contour integration"
+  ]
+ },
+ "s:integral-line": {
+  "name": "line integral",
+  "kw": [
+   "path integral",
+   "curve integral",
+   "integral over curve",
+   "line integration",
+   "integral along curve",
+   "integral along path"
+  ]
+ },
+ "s:integral-surface": {
+  "name": "surface integral",
+  "kw": [
+   "surface integration",
+   "integral over surface",
+   "integral across surface",
+   "flux integral"
+  ]
+ },
+ "s:limit": {
+  "name": "limit expression",
+  "kw": [
+   "limit",
+   "lim"
+  ]
+ },
+ "s:limit-infinity": {
+  "name": "limit at infinity",
+  "kw": [
+   "limit to infinity",
+   "tends to infinity",
+   "lim to inf",
+   "approaches infinity",
+   "goes to infinity",
+   "infinity limit"
+  ]
+ },
+ "s:limit-left": {
+  "name": "left limit",
+  "kw": [
+   "left-hand limit",
+   "minus limit",
+   "from left",
+   "left sided",
+   "limit from left",
+   "left approach",
+   "left side limit"
+  ]
+ },
+ "s:limit-right": {
+  "name": "right limit",
+  "kw": [
+   "right-hand limit",
+   "plus limit",
+   "from right",
+   "right sided",
+   "limit from right",
+   "right approach",
+   "right side limit"
+  ]
+ },
+ "s:limsup": {
+  "name": "limit superior expression",
+  "kw": [
+   "limit superior",
+   "limsup",
+   "lim sup",
+   "upper limit",
+   "limit sup",
+   "superior limit",
+   "limit supremum",
+   "upper limit of sequence"
+  ]
+ },
+ "s:liminf": {
+  "name": "limit inferior expression",
+  "kw": [
+   "limit inferior",
+   "liminf",
+   "lim inf",
+   "lower limit",
+   "limit inf",
+   "inferior limit",
+   "limit infimum",
+   "lower limit of sequence"
+  ]
+ },
+ "s:sum-bounds": {
+  "name": "summation with bounds",
+  "kw": [
+   "summation",
+   "sigma",
+   "sum with limits",
+   "total",
+   "sigma notation",
+   "summation notation",
+   "summation sign",
+   "indexed sum"
+  ]
+ },
+ "s:sum-from": {
+  "name": "summation from index",
+  "kw": [
+   "single index sum",
+   "sigma",
+   "sum with lower limit",
+   "sigma notation",
+   "lower limit sum"
+  ]
+ },
+ "s:sum-over": {
+  "name": "sum over set",
+  "kw": [
+   "index sum",
+   "sigma sum",
+   "set sum",
+   "sum over elements",
+   "summation over",
+   "sigma over"
+  ]
+ },
+ "s:product-bounds": {
+  "name": "product with bounds",
+  "kw": [
+   "product",
+   "prod",
+   "product notation",
+   "product with limits",
+   "capital pi",
+   "product from to",
+   "indexed product"
+  ]
+ },
+ "s:product-from": {
+  "name": "product from index",
+  "kw": [
+   "single index product",
+   "capital pi",
+   "lower limit product"
+  ]
+ },
+ "s:bigcup-bounds": {
+  "name": "big union",
+  "kw": [
+   "union",
+   "bigcup",
+   "union over",
+   "arbitrary union",
+   "union sign",
+   "large union",
+   "union of sets"
+  ]
+ },
+ "s:bigcap-bounds": {
+  "name": "big intersection",
+  "kw": [
+   "intersection",
+   "bigcap",
+   "intersection over",
+   "arbitrary intersection",
+   "intersection sign",
+   "large intersection",
+   "intersection of sets"
+  ]
+ },
+ "s:eval-bar": {
+  "name": "evaluation bar",
+  "kw": [
+   "substitution bar",
+   "evaluate at",
+   "eval line",
+   "substitution line",
+   "plug in bar",
+   "evaluation vertical bar"
+  ]
+ },
+ "s:eval-bar-at": {
+  "name": "evaluation at point",
+  "kw": [
+   "substitute at",
+   "bar at value",
+   "evaluate point",
+   "evaluate at value",
+   "bar at point",
+   "substitution at point",
+   "plug in value",
+   "evaluation line at"
+  ]
+ },
+ "s:derivative-at-point": {
+  "name": "derivative at point",
+  "kw": [
+   "derivative value",
+   "evaluate derivative",
+   "derivative bar",
+   "slope at point",
+   "derivative evaluated",
+   "dy dx at",
+   "instantaneous rate"
+  ]
+ },
+ "s:divergence": {
+  "name": "divergence expression",
+  "kw": [
+   "divergence",
+   "nabla dot",
+   "dot del",
+   "divergence operator",
+   "del dot"
+  ]
+ },
+ "s:curl": {
+  "name": "curl expression",
+  "kw": [
+   "curl",
+   "nabla cross",
+   "cross del",
+   "rotation",
+   "del cross"
+  ]
+ },
+ "s:laplacian-nabla": {
+  "name": "Laplacian",
+  "kw": [
+   "laplace operator",
+   "nabla squared",
+   "del squared",
+   "laplacian operator",
+   "laplacian",
+   "nabla dot nabla",
+   "harmonic operator"
+  ]
+ },
+ "s:big-o": {
+  "name": "big O notation",
+  "kw": [
+   "big o",
+   "big-oh",
+   "asymptotic upper bound",
+   "time complexity",
+   "order notation",
+   "big o notation",
+   "big oh notation",
+   "asymptotic order"
+  ]
+ },
+ "s:little-o": {
+  "name": "little o notation",
+  "kw": [
+   "little o",
+   "small o",
+   "asymptotically smaller",
+   "lower order",
+   "grows slower"
+  ]
+ },
+ "s:big-theta": {
+  "name": "big Theta notation",
+  "kw": [
+   "big theta",
+   "tight bound",
+   "asymptotic tight bound",
+   "theta notation",
+   "big theta notation",
+   "order theta",
+   "theta bound",
+   "same order"
+  ]
+ },
+ "s:big-omega": {
+  "name": "big Omega notation",
+  "kw": [
+   "big omega",
+   "asymptotic lower bound",
+   "omega notation",
+   "big omega notation",
+   "omega bound",
+   "lower bound notation",
+   "grows at least"
+  ]
+ },
+ "s:pmatrix-2x2": {
+  "name": "matrix in parentheses",
+  "kw": [
+   "matrix",
+   "pmatrix",
+   "parenthesized matrix",
+   "round bracket matrix",
+   "matrix with parentheses",
+   "parenthesis matrix"
+  ]
+ },
+ "s:bmatrix-2x2": {
+  "name": "matrix in brackets",
+  "kw": [
+   "bmatrix",
+   "bracket matrix",
+   "bracketed matrix",
+   "square bracket matrix",
+   "matrix with brackets"
+  ]
+ },
+ "s:vmatrix-2x2": {
+  "name": "determinant matrix",
+  "kw": [
+   "determinant",
+   "vmatrix",
+   "vertical bar matrix"
+  ]
+ },
+ "s:curly-bmatrix-2x2": {
+  "name": "matrix in braces",
+  "kw": [
+   "brace matrix",
+   "braced matrix",
+   "curly brace matrix",
+   "matrix with braces"
+  ]
+ },
+ "s:double-bar-vmatrix-2x2": {
+  "name": "matrix in double bars",
+  "kw": [
+   "norm matrix",
+   "double bar matrix",
+   "double vertical bar matrix",
+   "matrix with double bars",
+   "norm",
+   "matrix norm"
+  ]
+ },
+ "s:smallmatrix-2x2": {
+  "name": "small matrix",
+  "kw": [
+   "smallmatrix",
+   "compact matrix",
+   "inline small matrix",
+   "small inline matrix",
+   "tiny matrix"
+  ]
+ },
+ "s:pmatrix-ellipsis-3x3": {
+  "name": "matrix with dots",
+  "kw": [
+   "general matrix",
+   "matrix with ellipsis",
+   "ellipsis matrix",
+   "patterned matrix",
+   "dots matrix",
+   "general 3 by 3 matrix"
+  ]
+ },
+ "s:plain-matrix-2x2": {
+  "name": "plain matrix",
+  "kw": [
+   "no delimiters",
+   "bare matrix",
+   "matrix without delimiters",
+   "matrix no brackets",
+   "matrix without brackets",
+   "no brackets",
+   "unbracketed matrix",
+   "matrix no parentheses"
+  ]
+ },
+ "s:column-vector-pmatrix": {
+  "name": "column vector",
+  "kw": [
+   "col",
+   "column matrix",
+   "vertical vector",
+   "3 by 1 vector",
+   "single column"
+  ]
+ },
+ "s:column-vector-bmatrix": {
+  "name": "bracket column vector",
+  "kw": [
+   "col",
+   "column vector",
+   "column matrix",
+   "bracketed column vector",
+   "square bracket column",
+   "3 by 1 vector"
+  ]
+ },
+ "s:row-vector-pmatrix": {
+  "name": "row vector",
+  "kw": [
+   "row matrix",
+   "1 by 3",
+   "horizontal vector",
+   "1 by 3 vector",
+   "single row"
+  ]
+ },
+ "s:identity-matrix-2x2": {
+  "name": "identity matrix",
+  "kw": [
+   "identity",
+   "unit matrix",
+   "2x2 identity"
+  ]
+ },
+ "s:diagonal-matrix-3x3": {
+  "name": "diagonal matrix",
+  "kw": [
+   "diag",
+   "diagonal 3x3",
+   "3x3 diagonal"
+  ]
+ },
+ "s:augmented-matrix": {
+  "name": "augmented matrix",
+  "kw": [
+   "augmented",
+   "linear equations matrix"
+  ]
+ },
+ "s:cases-two-branches": {
+  "name": "piecewise",
+  "kw": [
+   "cases",
+   "two branches",
+   "two cases",
+   "piecewise function",
+   "two part function",
+   "branch function"
+  ]
+ },
+ "s:cases-system-two": {
+  "name": "system of equations",
+  "kw": [
+   "cases",
+   "simultaneous equations",
+   "equation system",
+   "linear system",
+   "two equations"
+  ]
+ },
+ "s:dcases-two-branches": {
+  "name": "display cases",
+  "kw": [
+   "dcases",
+   "display style piecewise",
+   "display style cases",
+   "piecewise display",
+   "display mode cases",
+   "large cases",
+   "two branches",
+   "piecewise function"
+  ]
+ },
+ "s:rcases-two-branches": {
+  "name": "right cases",
+  "kw": [
+   "rcases",
+   "piecewise",
+   "right bracket cases",
+   "piecewise right brace",
+   "cases right brace",
+   "right brace cases"
+  ]
+ },
+ "s:aligned-equals": {
+  "name": "aligned equations",
+  "kw": [
+   "derivation",
+   "multiline",
+   "aligned equals",
+   "equation alignment",
+   "aligned derivation",
+   "multi line equations",
+   "aligned at equals",
+   "equals aligned",
+   "aligned formula"
+  ]
+ },
+ "s:aligned-lines": {
+  "name": "aligned lines",
+  "kw": [
+   "multiline",
+   "aligned rows",
+   "aligned multiple lines",
+   "line alignment",
+   "stacked lines",
+   "aligned equations",
+   "multi line alignment",
+   "aligned display"
+  ]
+ },
+ "s:gather-lines": {
+  "name": "centered equations",
+  "kw": [
+   "gather",
+   "multiline",
+   "centered lines",
+   "centered multiple lines",
+   "multi line centered",
+   "centered formulas",
+   "gathered equations",
+   "equation gathering"
+  ]
+ },
+ "s:gathered-lines": {
+  "name": "gathered lines",
+  "kw": [
+   "gathered",
+   "inline centered",
+   "centered lines inline",
+   "gathered equations",
+   "centered multiple lines",
+   "inline gather",
+   "stacked centered",
+   "inline centered lines"
+  ]
+ },
+ "s:split-equals": {
+  "name": "split equation",
+  "kw": [
+   "split",
+   "multiline",
+   "multi-line",
+   "continued equation",
+   "equation split",
+   "break across lines"
+  ]
+ },
+ "s:multline-lines": {
+  "name": "multline equation",
+  "kw": [
+   "multline",
+   "long equation",
+   "long formula",
+   "line wrap",
+   "wrapped equation",
+   "break long equation",
+   "continued equation",
+   "multiple lines"
+  ]
+ },
+ "s:array-two-columns": {
+  "name": "two column array",
+  "kw": [
+   "array",
+   "table",
+   "columns",
+   "two-column",
+   "2 columns",
+   "matrix layout",
+   "grid",
+   "tabular",
+   "column layout"
+  ]
+ },
+ "s:equation-environment": {
+  "name": "equation environment",
+  "kw": [
+   "equation",
+   "numbered equation",
+   "equation number",
+   "numbered formula",
+   "display equation"
+  ]
+ },
+ "s:hat-mathbf-unit-vector": {
+  "name": "bold unit vector hat",
+  "kw": [
+   "unit vector",
+   "unit vector hat",
+   "normalized vector",
+   "normalized direction",
+   "bold unit vector"
+  ]
+ },
+ "s:dot-product": {
+  "name": "dot product",
+  "kw": [
+   "inner product",
+   "scalar product",
+   "dot",
+   "vector dot product",
+   "dot multiplication"
+  ]
+ },
+ "s:cross-product": {
+  "name": "cross product",
+  "kw": [
+   "vector product",
+   "vector cross product",
+   "cross product of vectors"
+  ]
+ },
+ "s:trace-operator": {
+  "name": "trace parentheses",
+  "kw": [
+   "trace",
+   "matrix trace",
+   "diagonal sum",
+   "trace operator",
+   "trace of a matrix"
+  ]
+ },
+ "s:rank-operator": {
+  "name": "rank parentheses",
+  "kw": [
+   "rank",
+   "matrix rank",
+   "rk",
+   "column rank",
+   "rank of matrix"
+  ]
+ },
+ "s:det-operator": {
+  "name": "determinant",
+  "kw": [
+   "det",
+   "matrix determinant",
+   "determinant of matrix",
+   "determinant operator",
+   "det operator"
+  ]
+ },
+ "s:transpose-superscript": {
+  "name": "transpose superscript T",
+  "kw": [
+   "transpose",
+   "t",
+   "matrix transpose",
+   "transpose t",
+   "t transpose",
+   "transposed matrix"
+  ]
+ },
+ "s:conjugate-transpose": {
+  "name": "conjugate transpose superscript",
+  "kw": [
+   "conjugate transpose",
+   "hermitian transpose",
+   "adjoint",
+   "h",
+   "hermitian conjugate",
+   "h conjugate"
+  ]
+ },
+ "s:expectation-bracket": {
+  "name": "expectation brackets",
+  "kw": [
+   "expectation",
+   "expected value",
+   "mean",
+   "average",
+   "e",
+   "first moment",
+   "expectation value",
+   "mean value",
+   "average value"
+  ]
+ },
+ "s:expectation-paren": {
+  "name": "expectation parentheses",
+  "kw": [
+   "expected value",
+   "mean",
+   "average",
+   "e",
+   "expectation",
+   "mathematical expectation"
+  ]
+ },
+ "s:variance-operatorname": {
+  "name": "variance parentheses",
+  "kw": [
+   "variance",
+   "var",
+   "dispersion",
+   "second central moment",
+   "variance operator"
+  ]
+ },
+ "s:covariance": {
+  "name": "covariance brackets",
+  "kw": [
+   "covariance",
+   "cov",
+   "covariance operator"
+  ]
+ },
+ "s:probability": {
+  "name": "probability P parentheses",
+  "kw": [
+   "probability",
+   "chance",
+   "event probability",
+   "p",
+   "p of event"
+  ]
+ },
+ "s:conditional-probability": {
+  "name": "conditional probability",
+  "kw": [
+   "given",
+   "probability given",
+   "given that",
+   "conditional on",
+   "prob given"
+  ]
+ },
+ "s:normal-distribution": {
+  "name": "normal distribution brackets",
+  "kw": [
+   "normal distribution",
+   "gaussian",
+   "gaussian distribution",
+   "normal",
+   "bell curve",
+   "n",
+   "normal law",
+   "gaussian law"
+  ]
+ },
+ "s:combination-c": {
+  "name": "combination C",
+  "kw": [
+   "combination",
+   "choose",
+   "n choose k",
+   "c notation",
+   "binomial coefficient",
+   "ncr",
+   "combination number"
+  ]
+ },
+ "s:permutation-a": {
+  "name": "permutation A",
+  "kw": [
+   "permutation",
+   "arrangement",
+   "npr",
+   "permutations",
+   "permutation number",
+   "ordered arrangement",
+   "arrangement number"
+  ]
+ },
+ "s:factorial-postfix": {
+  "name": "factorial",
+  "kw": [
+   "bang",
+   "exclamation",
+   "exclamation mark",
+   "exclamation point"
+  ]
+ },
+ "s:set-builder": {
+  "name": "set-builder notation",
+  "kw": [
+   "set builder",
+   "set comprehension",
+   "such that",
+   "vertical bar set",
+   "set builder notation",
+   "set definition",
+   "set condition",
+   "property notation",
+   "define set",
+   "condition set"
+  ]
+ },
+ "s:real-set": {
+  "name": "real numbers",
+  "kw": [
+   "reals",
+   "r",
+   "real line",
+   "blackboard bold r",
+   "blackboard r",
+   "set of real numbers"
+  ]
+ },
+ "s:natural-set": {
+  "name": "natural numbers",
+  "kw": [
+   "naturals",
+   "n",
+   "nonnegative integers",
+   "blackboard bold n",
+   "blackboard n",
+   "set of natural numbers",
+   "counting numbers"
+  ]
+ },
+ "s:integer-set": {
+  "name": "integers",
+  "kw": [
+   "z",
+   "whole numbers",
+   "integer ring",
+   "set of integers",
+   "blackboard bold z",
+   "blackboard z",
+   "z set",
+   "mathbb z",
+   "integer numbers"
+  ]
+ },
+ "s:rational-set": {
+  "name": "rational numbers",
+  "kw": [
+   "rationals",
+   "q",
+   "rational field",
+   "blackboard bold q",
+   "blackboard q",
+   "set of rational numbers",
+   "q set"
+  ]
+ },
+ "s:complex-set": {
+  "name": "complex numbers",
+  "kw": [
+   "complex set",
+   "c",
+   "complex plane",
+   "complex field",
+   "blackboard c",
+   "set of complex numbers",
+   "blackboard bold c"
+  ]
+ },
+ "s:real-power": {
+  "name": "real coordinate space",
+  "kw": [
+   "euclidean space",
+   "r n",
+   "rn",
+   "n dimensional real space",
+   "r to the n"
+  ]
+ },
+ "s:power-set": {
+  "name": "power set brackets",
+  "kw": [
+   "power set",
+   "powerset",
+   "set of subsets",
+   "set of all subsets"
+  ]
+ },
+ "s:congruence-mod": {
+  "name": "congruence modulo",
+  "kw": [
+   "congruence",
+   "mod",
+   "congruent",
+   "modular equivalence",
+   "modulo relation",
+   "modulo",
+   "congruent to",
+   "equivalent modulo"
+  ]
+ },
+ "s:gcd": {
+  "name": "greatest common divisor",
+  "kw": [
+   "gcd",
+   "highest common factor",
+   "greatest common factor",
+   "gcf"
+  ]
+ },
+ "s:forall-in": {
+  "name": "for all in",
+  "kw": [
+   "for all",
+   "all elements",
+   "for every",
+   "for each",
+   "for any"
+  ]
+ },
+ "s:exists-in": {
+  "name": "exists in",
+  "kw": [
+   "there exists",
+   "some element",
+   "there is",
+   "for some",
+   "there exists an"
+  ]
+ },
+ "s:logical-and": {
+  "name": "logical and expression",
+  "kw": [
+   "logical and",
+   "and",
+   "conjunction",
+   "logical conjunction",
+   "and operator"
+  ]
+ },
+ "s:logical-or": {
+  "name": "logical or expression",
+  "kw": [
+   "logical or",
+   "or",
+   "disjunction",
+   "vee",
+   "logical disjunction",
+   "or operator",
+   "inclusive or"
+  ]
+ },
+ "s:mapping": {
+  "name": "mapping",
+  "kw": [
+   "map",
+   "domain codomain",
+   "colon arrow",
+   "maps to",
+   "mapping notation",
+   "domain to codomain"
+  ]
+ },
+ "s:braket": {
+  "name": "bra-ket",
+  "kw": [
+   "braket",
+   "dirac notation",
+   "overlap",
+   "bra ket",
+   "bra and ket"
+  ]
+ },
+ "s:unit-suffix": {
+  "name": "unit suffix",
+  "kw": [
+   "unit",
+   "units",
+   "physical unit",
+   "si unit",
+   "measurement unit",
+   "units of measurement",
+   "si units",
+   "physical units",
+   "quantity unit"
+  ]
+ },
+ "c:four-gradient": {
+  "name": "four-gradient",
+  "kw": [
+   "four gradient",
+   "four-derivative",
+   "four derivative",
+   "4-gradient",
+   "four dimensional gradient",
+   "four dimensional derivative",
+   "gradient four vector"
+  ]
+ },
+ "c:stress-tensor": {
+  "name": "stress tensor",
+  "kw": [
+   "cauchy stress tensor",
+   "stress matrix",
+   "cauchy stress",
+   "stress",
+   "mechanical stress tensor"
+  ]
+ },
+ "c:legendre-symbol": {
+  "name": "Legendre symbol",
+  "kw": [
+   "quadratic residue symbol",
+   "legendre symbol",
+   "quadratic character"
+  ]
+ },
+ "c:kronecker-delta": {
+  "name": "Kronecker delta",
+  "kw": [
+   "kronecker delta function",
+   "identity tensor",
+   "delta",
+   "unit tensor",
+   "kronecker delta",
+   "delta ij",
+   "delta subscript"
+  ]
+ },
+ "c:gamma-matrix": {
+  "name": "gamma matrix",
+  "kw": [
+   "dirac gamma matrices",
+   "gamma matrices",
+   "dirac matrices",
+   "gamma",
+   "dirac gamma",
+   "clifford gamma"
+  ]
+ },
+ "c:multi-index-derivative": {
+  "name": "multi-index derivative",
+  "kw": [
+   "multiindex derivative",
+   "multi index derivative",
+   "multi-index partial derivative",
+   "higher order partial derivative",
+   "partial with multi-index",
+   "multi-index partial"
+  ]
+ },
+ "c:levi-civita-symbol-2": {
+  "name": "Levi-Civita epsilon",
+  "kw": [
+   "levi-civita symbol",
+   "levi civita symbol",
+   "permutation symbol",
+   "antisymmetric symbol",
+   "alternating symbol",
+   "epsilon tensor"
+  ]
+ },
+ "c:levi-civita-symbol": {
+  "name": "Levi-Civita varepsilon",
+  "kw": [
+   "levi-civita symbol",
+   "permutation symbol",
+   "antisymmetric symbol",
+   "epsilon symbol",
+   "levi-civita tensor",
+   "epsilon tensor",
+   "alternating symbol",
+   "epsilon",
+   "levi civita symbol",
+   "permutation tensor",
+   "antisymmetric tensor"
+  ]
+ },
+ "c:dirac-matrices": {
+  "name": "dirac matrices",
+  "kw": [
+   "gamma matrices",
+   "dirac gamma matrices",
+   "gamma matrix",
+   "dirac gamma",
+   "gamma"
+  ]
+ },
+ "c:minkowski-metric": {
+  "name": "Minkowski metric",
+  "kw": [
+   "minkowski tensor",
+   "flat metric",
+   "minkowski metric",
+   "eta",
+   "spacetime metric"
+  ]
+ },
+ "c:homotopy-group": {
+  "name": "homotopy group",
+  "kw": [
+   "pi n"
+  ]
+ },
+ "c:laplace-transform": {
+  "name": "Laplace transform L",
+  "kw": [
+   "laplace transform",
+   "laplace",
+   "laplace integral",
+   "laplace transform l"
+  ]
+ },
+ "c:fourier-transform": {
+  "name": "Fourier transform",
+  "kw": [
+   "fourier integral",
+   "fourier transform",
+   "fourier transform f"
+  ]
+ },
+ "c:big-o": {
+  "name": "Big O",
+  "kw": [
+   "asymptotic upper bound",
+   "big-o notation",
+   "big-o",
+   "big o",
+   "big oh",
+   "o notation"
+  ]
+ },
+ "c:covariant-derivative": {
+  "name": "covariant derivative",
+  "kw": [
+   "nabla",
+   "covariant differentiation"
+  ]
+ },
+ "c:bohr-radius": {
+  "name": "bohr radius",
+  "kw": [
+   "bohr's radius",
+   "bohr orbit radius",
+   "a0",
+   "a zero"
+  ]
+ },
+ "c:differential-form-sheaf": {
+  "name": "differential form sheaf",
+  "kw": [
+   "sheaf of differential forms",
+   "forms sheaf",
+   "omega sheaf"
+  ]
+ },
+ "c:probability": {
+  "name": "probability P",
+  "kw": [
+   "probability",
+   "probability measure",
+   "p",
+   "blackboard bold p",
+   "probability p"
+  ]
+ },
+ "c:expectation": {
+  "name": "expectation E",
+  "kw": [
+   "expectation",
+   "expected value",
+   "mean",
+   "expectation operator",
+   "expectation e",
+   "expectation value",
+   "mathematical expectation",
+   "e"
+  ]
+ },
+ "c:hilbert-space": {
+  "name": "Hilbert space",
+  "kw": [
+   "h space",
+   "hilbert space",
+   "h"
+  ]
+ },
+ "c:euler-s-number": {
+  "name": "euler's number",
+  "kw": [
+   "euler number",
+   "natural base",
+   "e",
+   "e constant",
+   "napier's constant",
+   "base of natural logarithm",
+   "natural log base",
+   "natural exponential base"
+  ]
+ },
+ "c:trace": {
+  "name": "trace tr",
+  "kw": [
+   "trace",
+   "tr",
+   "matrix trace",
+   "trace operator",
+   "trace of a matrix"
+  ]
+ },
+ "c:trace-2": {
+  "name": "trace Tr",
+  "kw": [
+   "trace",
+   "tr",
+   "trace operator",
+   "matrix trace",
+   "trace of a matrix",
+   "capital tr"
+  ]
+ },
+ "c:power-set": {
+  "name": "power set P",
+  "kw": [
+   "power set",
+   "powerset",
+   "power set operator",
+   "power set p",
+   "p",
+   "set of all subsets"
+  ]
+ },
+ "c:vacuum-permeability": {
+  "name": "vacuum permeability",
+  "kw": [
+   "magnetic constant",
+   "permeability of free space",
+   "mu naught",
+   "mu zero",
+   "mu nought",
+   "permeability of vacuum"
+  ]
+ },
+ "c:borel-sigma-algebra": {
+  "name": "borel sigma-algebra",
+  "kw": [
+   "borel sigma-field",
+   "borel sets",
+   "borel algebra",
+   "borel sigma algebra",
+   "borel field",
+   "borel measurable sets"
+  ]
+ },
+ "c:lie-algebra": {
+  "name": "Lie algebra",
+  "kw": [
+   "fraktur g",
+   "gothic g",
+   "lie algebra",
+   "gothic g symbol",
+   "fraktur g symbol"
+  ]
+ },
+ "c:transpose": {
+  "name": "transpose",
+  "kw": [
+   "transposition",
+   "t",
+   "matrix transpose",
+   "transpose operator",
+   "transpose t",
+   "t transpose"
+  ]
+ },
+ "c:mellin-transform": {
+  "name": "Mellin transform",
+  "kw": [
+   "mellin integral",
+   "mellin transform"
+  ]
+ },
+ "c:test-function-space": {
+  "name": "test function space",
+  "kw": [
+   "d space",
+   "space of test functions",
+   "d"
+  ]
+ },
+ "c:primitive-root-of-unity": {
+  "name": "primitive root of unity",
+  "kw": [
+   "zeta root",
+   "nth root of unity"
+  ]
+ },
+ "c:hamiltonian-operator": {
+  "name": "Hamiltonian operator",
+  "kw": [
+   "hamiltonian",
+   "energy operator",
+   "hamiltonian operator",
+   "h hat",
+   "total energy operator"
+  ]
+ },
+ "c:schwartz-space": {
+  "name": "Schwartz space",
+  "kw": [
+   "rapidly decreasing functions",
+   "schwartz space",
+   "schwartz class",
+   "schwartz function space",
+   "script s"
+  ]
+ },
+ "c:normal-distribution": {
+  "name": "normal distribution N",
+  "kw": [
+   "normal distribution",
+   "gaussian distribution",
+   "bell curve",
+   "normal distribution n",
+   "gauss distribution"
+  ]
+ },
+ "c:position-operator": {
+  "name": "position operator",
+  "kw": [
+   "coordinate operator",
+   "x operator",
+   "x hat",
+   "coordinate observable"
+  ]
+ },
+ "c:real-part": {
+  "name": "real part operator",
+  "kw": [
+   "real part",
+   "re",
+   "real part function",
+   "real component",
+   "re operator"
+  ]
+ },
+ "c:dirac-adjoint": {
+  "name": "Dirac adjoint",
+  "kw": [
+   "dirac conjugate",
+   "adjoint spinor",
+   "barred spinor",
+   "dirac adjoint",
+   "dirac adjoint spinor",
+   "psi bar",
+   "bar psi"
+  ]
+ },
+ "c:vacuum-permittivity": {
+  "name": "vacuum permittivity",
+  "kw": [
+   "permittivity of free space",
+   "electric constant",
+   "epsilon zero",
+   "epsilon0",
+   "epsilon naught",
+   "vacuum dielectric constant",
+   "epsilon nought",
+   "epsilon sub zero"
+  ]
+ },
+ "c:field": {
+  "name": "field F",
+  "kw": [
+   "field",
+   "f",
+   "field f",
+   "blackboard f",
+   "f field"
+  ]
+ },
+ "c:identity-matrix": {
+  "name": "identity matrix I",
+  "kw": [
+   "identity matrix",
+   "identity",
+   "unit matrix",
+   "i",
+   "identity matrix i",
+   "unit matrix i",
+   "bold i"
+  ]
+ },
+ "c:structure-sheaf": {
+  "name": "structure sheaf",
+  "kw": [
+   "ring of integers",
+   "structure sheaf o",
+   "o x"
+  ]
+ },
+ "c:imaginary-unit": {
+  "name": "imaginary unit",
+  "kw": [
+   "i",
+   "imaginary number",
+   "imaginary unit i",
+   "upright i",
+   "sqrt minus one",
+   "square root of negative one"
+  ]
+ },
+ "c:ell-p-space": {
+  "name": "ell^p space",
+  "kw": [
+   "lp space",
+   "little l p space",
+   "ell p space",
+   "l p space",
+   "little l p"
+  ]
+ },
+ "c:conjugate-transpose": {
+  "name": "conjugate transpose H",
+  "kw": [
+   "conjugate transpose",
+   "hermitian transpose",
+   "hermitian adjoint",
+   "h",
+   "hermitian conjugate",
+   "conjugate transpose h",
+   "h conjugate transpose"
+  ]
+ },
+ "c:zero-matrix": {
+  "name": "zero matrix",
+  "kw": [
+   "null matrix",
+   "bold zero",
+   "0 matrix"
+  ]
+ },
+ "c:momentum-operator": {
+  "name": "momentum operator",
+  "kw": [
+   "momentum observable",
+   "p operator",
+   "p hat",
+   "linear momentum operator"
+  ]
+ },
+ "c:fundamental-group": {
+  "name": "fundamental group",
+  "kw": [
+   "pi1",
+   "first homotopy group",
+   "pi one",
+   "pi sub one"
+  ]
+ },
+ "c:imaginary-part": {
+  "name": "Im operator",
+  "kw": [
+   "imaginary part",
+   "im",
+   "imag",
+   "imaginary part operator",
+   "imaginary part function",
+   "im operator",
+   "imaginary component"
+  ]
+ },
+ "c:prime-ideal": {
+  "name": "prime ideal",
+  "kw": [
+   "prime ideal p",
+   "fraktur p"
+  ]
+ },
+ "c:annihilation-operator": {
+  "name": "annihilation operator",
+  "kw": [
+   "lowering operator",
+   "destruction operator",
+   "a operator",
+   "a hat"
+  ]
+ },
+ "c:variance": {
+  "name": "variance",
+  "kw": [
+   "var",
+   "variance operator",
+   "second central moment",
+   "var operator"
+  ]
+ },
+ "c:finite-field": {
+  "name": "finite field F",
+  "kw": [
+   "finite field",
+   "galois field",
+   "field with q elements",
+   "f",
+   "finite field f",
+   "galois field f",
+   "f q",
+   "gf q"
+  ]
+ },
+ "c:homomorphism": {
+  "name": "Hom homomorphism",
+  "kw": [
+   "hom",
+   "hom-set",
+   "hom group",
+   "hom functor",
+   "homomorphism set",
+   "hom space",
+   "set of homomorphisms"
+  ]
+ },
+ "c:christoffel-symbols-2": {
+  "name": "christoffel symbols",
+  "kw": [
+   "christoffel connection",
+   "affine connection coefficients",
+   "christoffel symbol",
+   "connection coefficients",
+   "christoffel coefficients"
+  ]
+ },
+ "c:topology": {
+  "name": "topology",
+  "kw": [
+   "topological structure",
+   "family of open sets",
+   "topology t",
+   "collection of open sets"
+  ]
+ },
+ "c:basic-reproduction-number": {
+  "name": "basic reproduction number",
+  "kw": [
+   "basic reproductive number",
+   "r0",
+   "r zero",
+   "r naught",
+   "basic reproduction ratio"
+  ]
+ },
+ "c:projective-space": {
+  "name": "projective space",
+  "kw": [
+   "projective n-space",
+   "projective n space"
+  ]
+ },
+ "c:number-operator": {
+  "name": "number operator",
+  "kw": [
+   "particle number operator",
+   "occupation number operator"
+  ]
+ },
+ "c:radon-transform": {
+  "name": "Radon transform",
+  "kw": [
+   "radon transform",
+   "radon transformation"
+  ]
+ },
+ "c:c-0-space": {
+  "name": "C_0 space",
+  "kw": [
+   "continuous functions vanishing at infinity",
+   "c0 space",
+   "vanishing continuous functions",
+   "c zero space",
+   "functions vanishing at infinity"
+  ]
+ },
+ "c:chi-square-distribution": {
+  "name": "chi-square distribution",
+  "kw": [
+   "chi-squared distribution",
+   "chi-square",
+   "chi-squared",
+   "chi square distribution",
+   "chi square",
+   "chi2 distribution"
+  ]
+ },
+ "c:christoffel-symbols": {
+  "name": "Christoffel symbols",
+  "kw": [
+   "connection coefficients",
+   "christoffel symbols",
+   "christoffel symbol"
+  ]
+ },
+ "c:closure": {
+  "name": "closure",
+  "kw": [
+   "closure operator",
+   "topological closure"
+  ]
+ },
+ "c:identity-map": {
+  "name": "identity map id",
+  "kw": [
+   "identity map",
+   "identity",
+   "identity function",
+   "id",
+   "identity morphism",
+   "identity operator"
+  ]
+ },
+ "c:general-linear-group": {
+  "name": "general linear group",
+  "kw": [
+   "gl",
+   "full linear group",
+   "invertible matrices",
+   "invertible matrix group"
+  ]
+ },
+ "c:quaternions": {
+  "name": "quaternions",
+  "kw": [
+   "quaternion algebra",
+   "hamilton quaternions",
+   "quaternion space",
+   "quaternion numbers",
+   "quaternion division algebra"
+  ]
+ },
+ "c:uniform-distribution": {
+  "name": "uniform distribution U",
+  "kw": [
+   "uniform distribution",
+   "uniform random variable",
+   "continuous uniform distribution"
+  ]
+ },
+ "c:dolbeault-operator": {
+  "name": "dolbeault operator",
+  "kw": [
+   "cauchy-riemann operator",
+   "d-bar operator",
+   "bar partial",
+   "dbar",
+   "d bar"
+  ]
+ },
+ "c:boltzmann-constant": {
+  "name": "boltzmann constant",
+  "kw": [
+   "boltzmann's constant",
+   "k b",
+   "kb"
+  ]
+ },
+ "c:maximal-ideal": {
+  "name": "maximal ideal",
+  "kw": [
+   "ideal m"
+  ]
+ },
+ "c:anti-up-quark": {
+  "name": "anti-up quark",
+  "kw": [
+   "antiup quark",
+   "anti up quark",
+   "anti-u quark",
+   "u bar",
+   "ubar"
+  ]
+ },
+ "c:spectrum": {
+  "name": "spectrum",
+  "kw": [
+   "prime spectrum",
+   "prime ideal spectrum",
+   "spec of ring"
+  ]
+ },
+ "c:circle-group": {
+  "name": "circle group",
+  "kw": [
+   "unit circle",
+   "one-dimensional torus",
+   "circle",
+   "modulus one group",
+   "t group"
+  ]
+ },
+ "c:anti-charm-quark": {
+  "name": "anti-charm quark",
+  "kw": [
+   "anticharm quark",
+   "anti charm quark",
+   "anti-c quark",
+   "c bar",
+   "cbar"
+  ]
+ },
+ "c:diag": {
+  "name": "diag operator",
+  "kw": [
+   "diagonal",
+   "diagonal operator",
+   "diagonal matrix from vector"
+  ]
+ },
+ "c:sphere": {
+  "name": "sphere",
+  "kw": [
+   "unit sphere"
+  ]
+ },
+ "c:field-2": {
+  "name": "field K",
+  "kw": [
+   "scalar field",
+   "ground field",
+   "coefficient field",
+   "field k",
+   "k field",
+   "base field"
+  ]
+ },
+ "c:magnetic-flux-quantum": {
+  "name": "magnetic flux quantum",
+  "kw": [
+   "flux quantum",
+   "superconducting flux quantum",
+   "phi zero",
+   "phi 0",
+   "phi naught"
+  ]
+ },
+ "c:orthogonal-group": {
+  "name": "orthogonal group",
+  "kw": [
+   "o",
+   "orthogonal matrices",
+   "o n"
+  ]
+ },
+ "c:special-orthogonal-group": {
+  "name": "special orthogonal group",
+  "kw": [
+   "so",
+   "rotation group",
+   "so n",
+   "rotation matrices"
+  ]
+ },
+ "c:clifford-algebra": {
+  "name": "clifford algebra",
+  "kw": [
+   "geometric algebra",
+   "cl"
+  ]
+ },
+ "c:pauli-vector": {
+  "name": "pauli vector",
+  "kw": [
+   "pauli matrix vector",
+   "sigma vector",
+   "pauli spin vector",
+   "vector of pauli matrices",
+   "sigma matrix vector"
+  ]
+ },
+ "c:density-operator": {
+  "name": "density operator",
+  "kw": [
+   "density matrix",
+   "quantum density operator",
+   "statistical operator",
+   "rho"
+  ]
+ },
+ "c:mass-flow-rate": {
+  "name": "mass flow rate",
+  "kw": [
+   "mass flow",
+   "mass flowrate",
+   "m-dot",
+   "m dot",
+   "mdot",
+   "rate of mass flow"
+  ]
+ },
+ "c:interior": {
+  "name": "interior int",
+  "kw": [
+   "interior",
+   "int",
+   "interior operator",
+   "topological interior",
+   "interior of a set"
+  ]
+ },
+ "c:special-linear-group": {
+  "name": "special linear group",
+  "kw": [
+   "sl",
+   "unimodular group"
+  ]
+ },
+ "c:divergence": {
+  "name": "div operator",
+  "kw": [
+   "divergence",
+   "div",
+   "divergence operator",
+   "divergence of a vector field",
+   "del dot",
+   "nabla dot"
+  ]
+ },
+ "c:cartan-subalgebra": {
+  "name": "Cartan subalgebra",
+  "kw": [
+   "maximal torus subalgebra",
+   "cartan subalgebra"
+  ]
+ },
+ "c:partition-function": {
+  "name": "partition function",
+  "kw": [
+   "statistical partition function",
+   "canonical partition function",
+   "grand partition function",
+   "configurational partition function",
+   "state sum",
+   "sum over states"
+  ]
+ },
+ "c:bessel-function-of-the-first-kind-of-ord": {
+  "name": "Bessel function of the first kind of order zero",
+  "kw": [
+   "bessel function j0",
+   "zeroth-order bessel function",
+   "j zero",
+   "order zero bessel function",
+   "first kind bessel zero"
+  ]
+ },
+ "c:logarithmic-integral": {
+  "name": "logarithmic integral Li",
+  "kw": [
+   "logarithmic integral",
+   "offset logarithmic integral",
+   "logarithmic integral function",
+   "li operator"
+  ]
+ },
+ "c:integers-modulo-n": {
+  "name": "integers modulo n",
+  "kw": [
+   "residue class ring",
+   "z mod n",
+   "z modulo n",
+   "mod n integers"
+  ]
+ },
+ "c:covariance": {
+  "name": "covariance cov",
+  "kw": [
+   "covariance",
+   "covariance operator",
+   "cov",
+   "covariance of random variables"
+  ]
+ },
+ "c:adjoint-representation": {
+  "name": "adjoint representation",
+  "kw": [
+   "adjoint map",
+   "adjoint action",
+   "ad operator",
+   "ad map",
+   "ad representation"
+  ]
+ },
+ "c:unit-disk": {
+  "name": "unit disk",
+  "kw": [
+   "open unit disk",
+   "unit disc",
+   "open unit disc"
+  ]
+ },
+ "c:lambert-w-function-principal-branch": {
+  "name": "Lambert W function principal branch",
+  "kw": [
+   "principal branch of lambert w",
+   "lambert w function principal branch",
+   "lambert w0"
+  ]
+ },
+ "c:automorphism-group": {
+  "name": "automorphism group",
+  "kw": [
+   "group of automorphisms",
+   "aut"
+  ]
+ },
+ "c:error-function": {
+  "name": "error function",
+  "kw": [
+   "erf",
+   "gauss error function",
+   "error integral",
+   "gaussian error function"
+  ]
+ },
+ "c:special-unitary-group": {
+  "name": "special unitary group",
+  "kw": [
+   "su",
+   "unitary matrices determinant one"
+  ]
+ },
+ "c:unitary-group": {
+  "name": "unitary group",
+  "kw": [
+   "u",
+   "group of unitary matrices"
+  ]
+ },
+ "c:indicator-function": {
+  "name": "indicator function",
+  "kw": [
+   "indicator",
+   "indicator variable",
+   "indicator random variable",
+   "indicator function of a set"
+  ]
+ },
+ "c:zeroth-homotopy-group": {
+  "name": "zeroth homotopy group",
+  "kw": [
+   "pi zero",
+   "path components",
+   "pi0",
+   "0th homotopy group",
+   "connected components group"
+  ]
+ },
+ "c:symplectic-group": {
+  "name": "symplectic group",
+  "kw": [
+   "sp",
+   "symplectic matrix group",
+   "group of symplectic matrices"
+  ]
+ },
+ "c:image": {
+  "name": "im operator",
+  "kw": [
+   "image",
+   "im",
+   "range",
+   "image of a map"
+  ]
+ },
+ "c:affine-space": {
+  "name": "affine space",
+  "kw": [
+   "affine n-space",
+   "affine plane",
+   "affine n space"
+  ]
+ },
+ "c:endomorphism-ring": {
+  "name": "endomorphism ring",
+  "kw": [
+   "end",
+   "endomorphism algebra",
+   "ring of endomorphisms"
+  ]
+ },
+ "c:c-infty": {
+  "name": "C^\\infty",
+  "kw": [
+   "smooth functions",
+   "infinitely differentiable functions",
+   "c infinity",
+   "smooth",
+   "smooth class",
+   "infinitely differentiable",
+   "c infinity space"
+  ]
+ },
+ "c:covariance-2": {
+  "name": "covariance Cov",
+  "kw": [
+   "covariance",
+   "cov"
+  ]
+ },
+ "c:spin-group": {
+  "name": "spin group",
+  "kw": [
+   "spin",
+   "spinor group"
+  ]
+ },
+ "c:rank": {
+  "name": "rank operator",
+  "kw": [
+   "rank",
+   "matrix rank",
+   "row rank",
+   "column rank",
+   "rank of matrix",
+   "rank of a matrix"
+  ]
+ },
+ "c:aleph-naught": {
+  "name": "aleph-naught",
+  "kw": [
+   "aleph-zero",
+   "aleph null",
+   "countable cardinal",
+   "aleph nought",
+   "aleph zero",
+   "countable infinity"
+  ]
+ },
+ "c:identity-matrix-2": {
+  "name": "identity matrix I subscript",
+  "kw": [
+   "identity matrix",
+   "unit matrix",
+   "identity",
+   "i"
+  ]
+ },
+ "c:special-linear-lie-algebra": {
+  "name": "special linear Lie algebra",
+  "kw": [
+   "special linear lie algebra",
+   "sl",
+   "special linear algebra",
+   "lie algebra sl",
+   "fraktur sl"
+  ]
+ },
+ "c:sinc-function": {
+  "name": "sinc function",
+  "kw": [
+   "sinc",
+   "sampling function",
+   "cardinal sine",
+   "normalized sinc",
+   "cardinal sine function"
+  ]
+ },
+ "c:residue": {
+  "name": "residue",
+  "kw": [
+   "res"
+  ]
+ },
+ "c:span": {
+  "name": "span",
+  "kw": [
+   "linear span",
+   "generated subspace",
+   "spanning space"
+  ]
+ },
+ "c:volume": {
+  "name": "volume vol",
+  "kw": [
+   "volume",
+   "vol",
+   "volume form",
+   "volume element",
+   "volume measure"
+  ]
+ },
+ "c:angular-momentum-operator": {
+  "name": "angular momentum operator",
+  "kw": [
+   "orbital angular momentum operator",
+   "l operator",
+   "l hat"
+  ]
+ },
+ "c:adjoint": {
+  "name": "adjoint",
+  "kw": [
+   "adjoint action",
+   "adjoint representation",
+   "group adjoint action",
+   "adjoint map",
+   "adjoint homomorphism"
+  ]
+ },
+ "c:l": {
+  "name": "L",
+  "kw": [
+   "logspace",
+   "logarithmic space",
+   "l class",
+   "l",
+   "log space",
+   "log-space",
+   "deterministic logspace",
+   "l complexity class"
+  ]
+ },
+ "c:identity": {
+  "name": "identity map Id",
+  "kw": [
+   "identity",
+   "identity map",
+   "id",
+   "identity operator",
+   "identity function",
+   "identity morphism"
+  ]
+ },
+ "c:sign": {
+  "name": "sign function sgn",
+  "kw": [
+   "sign",
+   "signum",
+   "sign function",
+   "sgn",
+   "sign of permutation",
+   "signum function",
+   "sign of a number",
+   "sign of real number"
+  ]
+ },
+ "c:galois-group": {
+  "name": "Galois group",
+  "kw": [
+   "gal",
+   "automorphism group of extension",
+   "galois group",
+   "galois automorphism group"
+  ]
+ },
+ "c:radical": {
+  "name": "radical",
+  "kw": [
+   "rad",
+   "radical of ideal",
+   "radical of an ideal",
+   "ideal radical"
+  ]
+ },
+ "c:ext-functor": {
+  "name": "Ext functor",
+  "kw": [
+   "ext",
+   "extension functor",
+   "ext functor",
+   "ext group",
+   "extension group"
+  ]
+ },
+ "c:sign-2": {
+  "name": "sign function sign",
+  "kw": [
+   "sign",
+   "sign function",
+   "signum",
+   "signum function",
+   "sign of a number",
+   "sign of real number"
+  ]
+ },
+ "c:hyperbolic-secant": {
+  "name": "hyperbolic secant",
+  "kw": [
+   "sech",
+   "hyperbolic secant function"
+  ]
+ },
+ "c:jacobi-elliptic-function-sn": {
+  "name": "jacobi elliptic function sn",
+  "kw": [
+   "sn",
+   "elliptic sine",
+   "sine amplitude",
+   "jacobi sn",
+   "jacobi elliptic sine",
+   "sn function"
+  ]
+ },
+ "c:adjugate": {
+  "name": "adjugate",
+  "kw": [
+   "adjoint",
+   "adj",
+   "adjugate matrix",
+   "classical adjoint"
+  ]
+ },
+ "c:symmetric-group": {
+  "name": "symmetric group",
+  "kw": [
+   "sym",
+   "group of permutations"
+  ]
+ },
+ "c:support": {
+  "name": "support",
+  "kw": [
+   "supp",
+   "support of measure"
+  ]
+ },
+ "c:tor-functor": {
+  "name": "tor functor",
+  "kw": [
+   "tor",
+   "torsion functor",
+   "tor functors"
+  ]
+ },
+ "c:l-infty-space": {
+  "name": "L^\\infty space",
+  "kw": [
+   "essentially bounded functions",
+   "l infinity space",
+   "l infinity",
+   "l-infinity",
+   "space of essentially bounded functions"
+  ]
+ },
+ "c:p": {
+  "name": "P",
+  "kw": [
+   "polynomial time",
+   "complexity class p",
+   "ptime",
+   "p class",
+   "deterministic polynomial time",
+   "polynomial time class"
+  ]
+ },
+ "c:ricci-tensor": {
+  "name": "ricci tensor",
+  "kw": [
+   "ricci",
+   "ricci curvature",
+   "ricci tensor field"
+  ]
+ },
+ "c:complementary-error-function": {
+  "name": "complementary error function",
+  "kw": [
+   "erfc"
+  ]
+ },
+ "c:torus": {
+  "name": "torus",
+  "kw": [
+   "n torus",
+   "n dimensional torus",
+   "n-dimensional torus",
+   "product of circles"
+  ]
+ },
+ "c:gradient": {
+  "name": "gradient",
+  "kw": [
+   "grad",
+   "gradient operator",
+   "gradient vector"
+  ]
+ },
+ "c:diffeomorphism-group": {
+  "name": "diffeomorphism group",
+  "kw": [
+   "diff",
+   "group of diffeomorphisms"
+  ]
+ },
+ "c:domain": {
+  "name": "domain",
+  "kw": [
+   "dom",
+   "domain operator",
+   "domain of a relation",
+   "domain of relation",
+   "domain of a function",
+   "domain of function",
+   "definition domain"
+  ]
+ },
+ "c:interior-2": {
+  "name": "interior Int",
+  "kw": [
+   "interior",
+   "int",
+   "interior operator",
+   "interior of a set",
+   "set interior"
+  ]
+ },
+ "c:stirling-number-of-the-second-kind": {
+  "name": "Stirling number of the second kind",
+  "kw": [
+   "second kind stirling number",
+   "stirling number second kind",
+   "second kind stirling numbers",
+   "stirling second kind"
+  ]
+ },
+ "c:complex-projective-space": {
+  "name": "complex projective space",
+  "kw": [
+   "cpn",
+   "complex projective n-space"
+  ]
+ },
+ "c:bohr-magneton": {
+  "name": "bohr magneton",
+  "kw": [
+   "bohr's magneton"
+  ]
+ },
+ "c:least-common-multiple": {
+  "name": "least common multiple",
+  "kw": [
+   "lcm",
+   "lowest common multiple",
+   "smallest common multiple"
+  ]
+ },
+ "c:vectorization": {
+  "name": "vectorization",
+  "kw": [
+   "vec",
+   "vec operator",
+   "vectorise"
+  ]
+ },
+ "c:logarithmic-integral-2": {
+  "name": "logarithmic integral li",
+  "kw": [
+   "logarithmic integral",
+   "li",
+   "logarithmic integral function"
+  ]
+ },
+ "c:volume-2": {
+  "name": "volume Vol",
+  "kw": [
+   "volume",
+   "vol",
+   "volume measure"
+  ]
+ },
+ "c:galois-field": {
+  "name": "Galois field",
+  "kw": [
+   "galois field",
+   "gf",
+   "finite field"
+  ]
+ },
+ "c:grassmannian": {
+  "name": "grassmannian",
+  "kw": [
+   "gr",
+   "grassmann manifold",
+   "grassmann variety",
+   "grassmann space"
+  ]
+ },
+ "c:jacobi-elliptic-function-cn": {
+  "name": "jacobi elliptic function cn",
+  "kw": [
+   "cn",
+   "elliptic cosine",
+   "cosine amplitude",
+   "jacobi cn",
+   "cn function",
+   "cosine amplitude function"
+  ]
+ },
+ "c:order": {
+  "name": "order",
+  "kw": [
+   "ord",
+   "order operator",
+   "group order",
+   "element order",
+   "order of an element",
+   "order of element",
+   "multiplicative order"
+  ]
+ },
+ "c:borel-subalgebra": {
+  "name": "borel subalgebra",
+  "kw": [
+   "borel",
+   "maximal solvable subalgebra",
+   "borel lie subalgebra"
+  ]
+ },
+ "c:jacobi-elliptic-function-dn": {
+  "name": "jacobi elliptic function dn",
+  "kw": [
+   "dn",
+   "delta amplitude",
+   "jacobi dn",
+   "dn function",
+   "delta amplitude function"
+  ]
+ },
+ "c:inverse-fourier-transform": {
+  "name": "inverse Fourier transform",
+  "kw": [
+   "inverse fourier transform",
+   "fourier inverse transform"
+  ]
+ },
+ "c:special-linear-lie-algebra-2": {
+  "name": "special linear lie algebra",
+  "kw": [
+   "traceless matrices",
+   "sl n",
+   "sl"
+  ]
+ },
+ "c:c-c-space": {
+  "name": "C_c space",
+  "kw": [
+   "compactly supported continuous functions",
+   "continuous functions with compact support"
+  ]
+ },
+ "c:continuum": {
+  "name": "continuum",
+  "kw": [
+   "cardinality of the continuum",
+   "continuum cardinal",
+   "c",
+   "cardinality of reals",
+   "power of the continuum",
+   "cardinality of real numbers"
+  ]
+ },
+ "c:kl-divergence": {
+  "name": "kl divergence",
+  "kw": [
+   "kullback-leibler divergence",
+   "relative entropy",
+   "information divergence",
+   "kullback leibler distance"
+  ]
+ },
+ "c:exponential-distribution": {
+  "name": "exponential distribution",
+  "kw": [
+   "exp"
+  ]
+ },
+ "c:principal-argument": {
+  "name": "principal argument",
+  "kw": [
+   "arg principal value",
+   "principal argument function",
+   "arg"
+  ]
+ },
+ "c:projective-special-linear-group": {
+  "name": "projective special linear group",
+  "kw": [
+   "psl"
+  ]
+ },
+ "c:electron-mass": {
+  "name": "electron mass",
+  "kw": [
+   "mass of electron",
+   "electron rest mass",
+   "rest mass of electron"
+  ]
+ },
+ "c:proj": {
+  "name": "Proj",
+  "kw": [
+   "projective spectrum",
+   "proj construction",
+   "proj scheme"
+  ]
+ },
+ "c:curl": {
+  "name": "curl operator",
+  "kw": [
+   "curl",
+   "rot",
+   "rotation",
+   "rotation operator",
+   "rot operator"
+  ]
+ },
+ "c:principal-value": {
+  "name": "principal value",
+  "kw": [
+   "cauchy principal value",
+   "pv",
+   "principal value integral"
+  ]
+ },
+ "c:induced-representation": {
+  "name": "induced representation",
+  "kw": [
+   "induction",
+   "induced module",
+   "representation induction"
+  ]
+ },
+ "c:beta-distribution": {
+  "name": "beta distribution",
+  "kw": []
+ },
+ "c:picard-group": {
+  "name": "Picard group",
+  "kw": [
+   "pic",
+   "picard group",
+   "divisor class group"
+  ]
+ },
+ "c:inverse-laplace-transform": {
+  "name": "inverse Laplace transform",
+  "kw": [
+   "inverse laplace transform",
+   "laplace inverse",
+   "inverse laplace transformation"
+  ]
+ },
+ "c:projective-general-linear-group": {
+  "name": "projective general linear group",
+  "kw": [
+   "pgl",
+   "projective linear group"
+  ]
+ },
+ "c:mean-squared-error": {
+  "name": "mean squared error",
+  "kw": [
+   "mse",
+   "mean square error",
+   "mean square prediction error"
+  ]
+ },
+ "c:rydberg-constant": {
+  "name": "rydberg constant",
+  "kw": [
+   "rydberg's constant",
+   "r infinity constant"
+  ]
+ },
+ "c:bounded-variation": {
+  "name": "bounded variation",
+  "kw": [
+   "bv space",
+   "bv",
+   "bounded variation space",
+   "functions of bounded variation",
+   "bv functions"
+  ]
+ },
+ "c:special-orthogonal-lie-algebra": {
+  "name": "special orthogonal lie algebra",
+  "kw": [
+   "skew-symmetric matrices",
+   "lie algebra so"
+  ]
+ },
+ "c:real-projective-space": {
+  "name": "real projective space",
+  "kw": [
+   "real projective n-space",
+   "projective space over reals"
+  ]
+ },
+ "c:outer-automorphism-group": {
+  "name": "outer automorphism group",
+  "kw": [
+   "out"
+  ]
+ },
+ "c:con": {
+  "name": "Con",
+  "kw": [
+   "consistency",
+   "consistency statement",
+   "con",
+   "consistency formula",
+   "consistency of a theory",
+   "theory consistency"
+  ]
+ },
+ "c:gamma-distribution": {
+  "name": "gamma distribution",
+  "kw": [
+   "gamma probability distribution"
+  ]
+ },
+ "c:stirling-number-of-the-first-kind": {
+  "name": "Stirling number of the first kind",
+  "kw": [
+   "first kind stirling number",
+   "stirling numbers of first kind"
+  ]
+ },
+ "c:distributions": {
+  "name": "distributions",
+  "kw": [
+   "distribution space",
+   "d prime space",
+   "generalized functions",
+   "dual space of test functions",
+   "schwartz distributions"
+  ]
+ },
+ "c:dtime": {
+  "name": "DTIME",
+  "kw": [
+   "deterministic time class",
+   "dtime",
+   "deterministic time complexity"
+  ]
+ },
+ "c:np": {
+  "name": "NP",
+  "kw": [
+   "nondeterministic polynomial time",
+   "nptime",
+   "np",
+   "nondeterministic polynomial time class"
+  ]
+ },
+ "c:tempered-distributions": {
+  "name": "tempered distributions",
+  "kw": [
+   "s prime space",
+   "tempered distribution space",
+   "space of tempered distributions",
+   "distributions of slow growth"
+  ]
+ },
+ "c:general-linear-lie-algebra": {
+  "name": "general linear lie algebra",
+  "kw": [
+   "gl n",
+   "gl"
+  ]
+ },
+ "c:alternating-group": {
+  "name": "alternating group",
+  "kw": [
+   "alt",
+   "even permutations",
+   "even permutation group"
+  ]
+ },
+ "c:category-of-sets": {
+  "name": "category of sets",
+  "kw": [
+   "sets",
+   "set category"
+  ]
+ },
+ "c:standard-error": {
+  "name": "standard error",
+  "kw": [
+   "se",
+   "standard error of the mean",
+   "standard error of mean"
+  ]
+ },
+ "c:avogadro-constant": {
+  "name": "avogadro constant",
+  "kw": [
+   "avogadro's number",
+   "avogadro's constant",
+   "n sub a"
+  ]
+ },
+ "c:proton-mass": {
+  "name": "proton mass",
+  "kw": [
+   "mass of proton",
+   "proton rest mass",
+   "mp",
+   "m sub p"
+  ]
+ },
+ "c:characteristic": {
+  "name": "characteristic",
+  "kw": [
+   "characteristic of field",
+   "char",
+   "field characteristic",
+   "ring characteristic"
+  ]
+ },
+ "c:c-c-infty": {
+  "name": "C_c^\\infty",
+  "kw": [
+   "compactly supported smooth functions",
+   "test functions",
+   "c c infinity",
+   "smooth functions with compact support",
+   "compactly supported smooth function space",
+   "cc infinity"
+  ]
+ },
+ "c:symplectic-lie-algebra": {
+  "name": "symplectic lie algebra",
+  "kw": [
+   "symplectic algebra",
+   "sp n",
+   "sp"
+  ]
+ },
+ "c:matrix-ring": {
+  "name": "matrix ring",
+  "kw": [
+   "matrix algebra",
+   "ring of matrices",
+   "mat n"
+  ]
+ },
+ "c:nc": {
+  "name": "NC",
+  "kw": [
+   "nick's class",
+   "nc"
+  ]
+ },
+ "c:poisson-distribution": {
+  "name": "poisson distribution",
+  "kw": [
+   "poisson",
+   "poisson law"
+  ]
+ },
+ "c:poly": {
+  "name": "poly",
+  "kw": [
+   "polynomial bound",
+   "polynomial time bound"
+  ]
+ },
+ "c:cauchy-distribution": {
+  "name": "cauchy distribution",
+  "kw": [
+   "cauchy",
+   "lorentzian distribution"
+  ]
+ },
+ "c:dspace": {
+  "name": "DSPACE",
+  "kw": [
+   "deterministic space",
+   "dspace"
+  ]
+ },
+ "c:bernoulli-distribution": {
+  "name": "bernoulli distribution",
+  "kw": [
+   "ber",
+   "two-point distribution",
+   "bernoulli law",
+   "binary distribution"
+  ]
+ },
+ "c:ac": {
+  "name": "AC",
+  "kw": [
+   "ac class",
+   "alternating circuit",
+   "ac",
+   "ac complexity class"
+  ]
+ },
+ "c:pspace": {
+  "name": "PSPACE",
+  "kw": [
+   "polynomial space",
+   "pspace",
+   "polynomial space class",
+   "polynomial space complexity"
+  ]
+ },
+ "c:ntime": {
+  "name": "NTIME",
+  "kw": [
+   "nondeterministic time",
+   "ntime"
+  ]
+ },
+ "c:nspace": {
+  "name": "NSPACE",
+  "kw": [
+   "nondeterministic space",
+   "nspace"
+  ]
+ },
+ "c:multiset-coefficient": {
+  "name": "multiset coefficient",
+  "kw": [
+   "multichoose",
+   "multiset binomial coefficient",
+   "multiset number",
+   "combinations with repetition",
+   "multiset combinations"
+  ]
+ },
+ "c:th": {
+  "name": "Th",
+  "kw": [
+   "theory of a structure",
+   "theory operator",
+   "th",
+   "elementary theory"
+  ]
+ },
+ "c:bmo-space": {
+  "name": "BMO space",
+  "kw": [
+   "bmo",
+   "bounded mean oscillation",
+   "bmo space",
+   "bounded mean oscillation space"
+  ]
+ },
+ "c:special-unitary-lie-algebra": {
+  "name": "special unitary lie algebra",
+  "kw": [
+   "traceless anti-hermitian matrices",
+   "special unitary algebra",
+   "su"
+  ]
+ },
+ "c:binomial-distribution": {
+  "name": "binomial distribution",
+  "kw": [
+   "bin",
+   "binomial random variable"
+  ]
+ },
+ "c:bias": {
+  "name": "bias",
+  "kw": [
+   "estimator bias",
+   "bias of an estimator",
+   "estimation bias"
+  ]
+ },
+ "c:stabilizer": {
+  "name": "stabilizer",
+  "kw": [
+   "stabiliser",
+   "isotropy group",
+   "stabilizer subgroup",
+   "stab"
+  ]
+ },
+ "c:correlation-coefficient": {
+  "name": "correlation coefficient",
+  "kw": [
+   "corr",
+   "pearson correlation",
+   "pearson correlation coefficient"
+  ]
+ },
+ "c:nexp": {
+  "name": "NEXP",
+  "kw": [
+   "nondeterministic exponential time",
+   "nexptime",
+   "nexp"
+  ]
+ },
+ "c:h-0-1": {
+  "name": "H_0^1",
+  "kw": [
+   "h01 space",
+   "zero boundary sobolev space",
+   "sobolev space with zero boundary",
+   "zero trace sobolev space",
+   "sobolev space with zero trace",
+   "h01 sobolev"
+  ]
+ },
+ "c:inner-automorphism-group": {
+  "name": "inner automorphism group",
+  "kw": [
+   "inn",
+   "group of inner automorphisms"
+  ]
+ },
+ "c:category-of-topological-spaces": {
+  "name": "category of topological spaces",
+  "kw": [
+   "top",
+   "topological spaces category"
+  ]
+ },
+ "c:lipschitz-space": {
+  "name": "Lipschitz space",
+  "kw": [
+   "lipschitz functions",
+   "lipschitz space",
+   "lipschitz function space",
+   "space of lipschitz functions"
+  ]
+ },
+ "c:uniform-distribution-2": {
+  "name": "uniform distribution Unif",
+  "kw": [
+   "uniform distribution",
+   "continuous uniform distribution"
+  ]
+ },
+ "c:essential-supremum": {
+  "name": "essential supremum",
+  "kw": [
+   "ess sup"
+  ]
+ },
+ "c:exp": {
+  "name": "EXP",
+  "kw": [
+   "exptime",
+   "exp class",
+   "exp",
+   "deterministic exponential time"
+  ]
+ },
+ "c:bqp": {
+  "name": "BQP",
+  "kw": [
+   "bounded-error quantum polynomial time",
+   "bqp",
+   "bounded error quantum polynomial time"
+  ]
+ },
+ "c:nullity": {
+  "name": "nullity",
+  "kw": [
+   "dimension of null space",
+   "null space dimension",
+   "kernel dimension",
+   "dimension of kernel"
+  ]
+ },
+ "c:geometric-distribution": {
+  "name": "geometric distribution",
+  "kw": [
+   "geometric random variable"
+  ]
+ },
+ "c:ph": {
+  "name": "PH",
+  "kw": [
+   "polynomial hierarchy",
+   "ph",
+   "polynomial-time hierarchy"
+  ]
+ },
+ "c:homotopy-category": {
+  "name": "homotopy category",
+  "kw": [
+   "ho",
+   "homotopy category of spaces"
+  ]
+ },
+ "c:conp": {
+  "name": "coNP",
+  "kw": [
+   "complement np",
+   "co-np",
+   "conp",
+   "co np",
+   "complement of np"
+  ]
+ },
+ "c:nl": {
+  "name": "NL",
+  "kw": [
+   "nondeterministic logspace",
+   "nlogspace",
+   "nl",
+   "nondeterministic logarithmic space",
+   "nondeterministic log space"
+  ]
+ },
+ "c:bpp": {
+  "name": "BPP",
+  "kw": [
+   "bounded-error probabilistic polynomial time",
+   "bpp",
+   "bounded error probabilistic polynomial time"
+  ]
+ },
+ "c:beta-reduction": {
+  "name": "beta reduction",
+  "kw": [
+   "beta-reduction",
+   "beta reduction step"
+  ]
+ },
+ "c:many-one-reduction": {
+  "name": "many-one reduction",
+  "kw": [
+   "many-one reducibility",
+   "karp reduction",
+   "m-reduction",
+   "many one reduction",
+   "many-one reducible"
+  ]
+ },
+ "c:parity-p": {
+  "name": "parity P",
+  "kw": [
+   "oplus p",
+   "parity complexity class",
+   "parity p",
+   "parity-p"
+  ]
+ },
+ "c:essential-infimum": {
+  "name": "essential infimum",
+  "kw": [
+   "ess inf",
+   "essential lower bound"
+  ]
+ },
+ "c:pa": {
+  "name": "PA",
+  "kw": [
+   "peano arithmetic",
+   "first-order peano arithmetic",
+   "pa theory",
+   "pa",
+   "peano axioms"
+  ]
+ },
+ "c:combinations": {
+  "name": "combinations",
+  "kw": [
+   "binomial coefficient",
+   "ncr",
+   "combination number",
+   "c",
+   "combination",
+   "choose",
+   "n choose k"
+  ]
+ },
+ "c:sat": {
+  "name": "SAT",
+  "kw": [
+   "boolean satisfiability",
+   "satisfiability",
+   "sat",
+   "satisfiability problem"
+  ]
+ },
+ "c:tqbf": {
+  "name": "TQBF",
+  "kw": [
+   "true quantified boolean formula",
+   "qbf",
+   "tqbf",
+   "true qbf",
+   "quantified boolean satisfiability"
+  ]
+ },
+ "c:zfc": {
+  "name": "ZFC",
+  "kw": [
+   "zfc set theory",
+   "zermelo-fraenkel set theory",
+   "zfc",
+   "zermelo fraenkel set theory",
+   "zermelo-fraenkel"
+  ]
+ },
+ "c:condition-number": {
+  "name": "condition number",
+  "kw": [
+   "conditioning number"
+  ]
+ },
+ "c:null-space": {
+  "name": "null space",
+  "kw": [
+   "nullspace",
+   "null",
+   "kernel of matrix"
+  ]
+ },
+ "c:ip": {
+  "name": "IP",
+  "kw": [
+   "interactive polynomial time",
+   "interactive proof",
+   "ip",
+   "interactive proof system",
+   "interactive proofs"
+  ]
+ },
+ "c:arccotangent": {
+  "name": "arccotangent",
+  "kw": [
+   "inverse cotangent",
+   "arccot",
+   "cot inverse"
+  ]
+ },
+ "c:column-space": {
+  "name": "column space",
+  "kw": [
+   "col",
+   "column span",
+   "columnspace",
+   "span of columns"
+  ]
+ },
+ "c:permutations": {
+  "name": "permutations",
+  "kw": [
+   "npr",
+   "permutation number",
+   "a",
+   "arrangement number",
+   "ordered arrangements"
+  ]
+ },
+ "c:zpp": {
+  "name": "ZPP",
+  "kw": [
+   "zero-error probabilistic polynomial time",
+   "zpp",
+   "zero error probabilistic polynomial time",
+   "zero error randomized polynomial time"
+  ]
+ },
+ "c:alpha-equivalence": {
+  "name": "alpha equivalence",
+  "kw": [
+   "alpha-equivalence",
+   "alpha equivalent"
+  ]
+ },
+ "c:orbit": {
+  "name": "orbit",
+  "kw": []
+ },
+ "c:row-space": {
+  "name": "row space",
+  "kw": [
+   "row span",
+   "rowspace",
+   "span of rows"
+  ]
+ },
+ "c:rp": {
+  "name": "RP",
+  "kw": [
+   "randomized polynomial time",
+   "rp class",
+   "rp",
+   "one-sided error polynomial time"
+  ]
+ },
+ "c:turing-reduction": {
+  "name": "Turing reduction",
+  "kw": [
+   "turing reducibility",
+   "cook reduction",
+   "t-reduction",
+   "turing reduction",
+   "turing reducible",
+   "oracle reduction"
+  ]
+ },
+ "c:polynomial-time-reduction": {
+  "name": "polynomial-time reduction",
+  "kw": [
+   "polynomial time reduction",
+   "p-reduction",
+   "karp reduction"
+  ]
+ },
+ "c:3sat": {
+  "name": "3SAT",
+  "kw": [
+   "3-sat",
+   "three-sat",
+   "3-satisfiability",
+   "3sat",
+   "three sat"
+  ]
+ },
+ "c:halt": {
+  "name": "HALT",
+  "kw": [
+   "halting problem"
+  ]
+ }
+}
