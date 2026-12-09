@@ -2,30 +2,50 @@ import { MathfieldElement } from 'mathlive';
 import 'mathlive/fonts.css';
 import 'mathlive/static.css';
 import './ui/style.css';
+import './app.css';
 import dict from '../dict/dist/dict.json' with { type: 'json' };
+import { DEFAULT_LAYOUT, layout, type LayoutOptions } from './core/layout.ts';
 import { fillPreview, showCode } from './core/template.ts';
-import type { Entry } from './core/types.ts';
+import type { Entry, Lang } from './core/types.ts';
 import { Freq } from './ui/freq.ts';
 import { esc, md } from './ui/html.ts';
+import { nameOf, onLang, setLang, t, translate, uiLang, type UiLang } from './ui/i18n.ts';
 import { setupLines } from './ui/lines.ts';
 import { MatrixTools } from './ui/matrix.ts';
 import { setupContextMenu } from './ui/menu.ts';
+import { centerArrays, fixBoundsCache, selectWholeAtoms } from './ui/mlinternal.ts';
+import { load, save } from './ui/prefs.ts';
 import { setupSourceLink } from './ui/sourcelink.ts';
+import { setupTextModeKey } from './ui/textmode.ts';
 import { setupToolbar } from './ui/toolbar.ts';
+import { setupScrollBar } from './ui/hscroll.ts';
 import { showEmptySlots } from './ui/slots.ts';
 import { FuzzyInput } from './ui/panel.ts';
 
 MathfieldElement.fontsDirectory = null; // fonts come from mathlive/fonts.css
 MathfieldElement.soundsDirectory = null;
+// MathLive's own words (color names in the swatches, the insert-matrix submenu) follow the interface language.
+const mathliveLocale = () => (MathfieldElement.locale = uiLang() === 'en' ? 'en' : 'zh-cn');
+mathliveLocale();
 
 const entries = dict as Entry[];
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
+// Dictionary languages: which words lead to entries (Chinese by pinyin, English). Command names always do.
+const DICT_KEY = 'zerolatex-dict';
+const DICT_LANGS: Lang[] = ['zh-Hans', 'en'];
+let dictLangs = new Set<Lang>(load(DICT_KEY)?.split(',').filter((l): l is Lang => DICT_LANGS.includes(l as Lang)) ?? DICT_LANGS);
+const withLangs = (): Entry[] => entries.map(e => ({ ...e, keys: e.keys.filter(k => k.lang === 'cmd' || dictLangs.has(k.lang)) }));
+let active = withLangs();
+
 // Created here rather than in the HTML so the settings above apply before it first renders.
 const mf = new MathfieldElement();
 mf.id = 'mf';
-mf.setAttribute('placeholder', '\\text{试试打 genhao}');
 $('mfSlot').replaceWith(mf);
+// No virtual keyboard (its button is hidden in style.css). MathLive keeps the system keyboard away on touch
+// screens so its own can show; let the system one come up instead, since everything here is typed letters.
+mf.mathVirtualKeyboardPolicy = 'manual';
+mf.shadowRoot?.querySelector('[part=keyboard-sink]')?.setAttribute('inputmode', 'text');
 // Add a matrix column with Ctrl+, (MathLive's own Alt+Tab is the window switcher on
 // Windows). Keybindings can only be read once the field is in the page.
 mf.keybindings = [
@@ -33,70 +53,225 @@ mf.keybindings = [
   { key: 'ctrl+[Comma]', ifMode: 'math', command: 'addColumnAfter' },
   { key: 'shift+ctrl+[Comma]', ifMode: 'math', command: 'addColumnBefore' },
 ];
-const formatting = setupContextMenu(mf, entries);
+centerArrays(mf); // \left[ \begin{array} … \right] (augmented matrices) without empty space above the rows
+fixBoundsCache(mf); // drag-selecting in multi-line blocks jumped to the formula's start
+selectWholeAtoms(mf); // a drag reaching into a root takes the whole root, as it does for a fraction
+setupTextModeKey(mf); // " with a selection converts it, like the text mode switch
+const formatting = setupContextMenu(mf, entries, id => input.openSet(id));
 showEmptySlots(mf);
 new MatrixTools(mf); // before the popup, so its keyboard handler sees keys first
 const src = $<HTMLTextAreaElement>('src');
 const freq = new Freq();
 const freqInfo = $('freqInfo');
-const showFreq = () => (freqInfo.textContent = freq.size ? `已记住 ${freq.size} 组“输入 → 候选”` : '');
-const input = new FuzzyInput(mf, entries, freq, showFreq);
-mf.before(setupToolbar(mf, formatting, input));
+const showFreq = () => (freqInfo.textContent = freq.size ? t().freqCount(freq.size) : t().freqNone);
+const input = new FuzzyInput(mf, active, freq, showFreq);
+const toolbar = setupToolbar(mf, formatting, input);
+mf.before(toolbar.bar);
+setupScrollBar(mf); // phones show no scroll bar for the field
 setupLines(mf); // after the popup, which first puts typed letters in on Shift/Ctrl+Enter
-showFreq();
+// ?keylog: list the keyboard events the formula gets (for reporting a misbehaving mobile keyboard)
+if (new URLSearchParams(location.search).has('keylog')) void import('./ui/keylog.ts').then(m => m.showKeyLog(mf));
 
 for (const b of document.querySelectorAll<HTMLButtonElement>('[data-try]')) {
   b.addEventListener('mousedown', e => e.preventDefault()); // keep the selection in the field
-  b.addEventListener('click', () => input.startWith(b.dataset.try!));
+  b.addEventListener('click', () => {
+    if (!input.enabled) toolbar.setPopup(true);
+    input.startWith(b.dataset.try!);
+  });
 }
 
-// Source view, synced both ways
-mf.addEventListener('input', () => {
-  if (document.activeElement !== src) src.value = mf.value;
-});
-src.addEventListener('input', () => (mf.value = src.value));
-// Highlighting between formula and source (experimental; can be switched off below the source box).
-const link = setupSourceLink(mf, src);
-const linkBox = $<HTMLInputElement>('linkSource');
-try {
-  linkBox.checked = localStorage.getItem('fuzzy-latex-source-link') !== '0';
-} catch {
-  /* storage unavailable */
+// Source view, synced both ways. The box shows the LaTeX laid out for reading (core/layout.ts; settings in the
+// LaTeX card). Only whitespace differs from MathLive's own LaTeX, so what is typed in the box feeds the formula.
+const LAYOUT_KEY = 'zerolatex-layout';
+function loadLayout(): LayoutOptions {
+  const o = { ...DEFAULT_LAYOUT };
+  try {
+    const v = JSON.parse(load(LAYOUT_KEY) ?? '{}') as Record<string, unknown>;
+    for (const k of ['readable', 'align', 'spaceRelations'] as const) if (typeof v[k] === 'boolean') o[k] = v[k];
+    if (v.indent === 2 || v.indent === 4) o.indent = v.indent;
+  } catch {
+    /* unreadable: defaults */
+  }
+  return o;
 }
-link.enabled = linkBox.checked;
+let layoutOpts = loadLayout();
+const shown = (latex: string) => layout(latex, layoutOpts);
+/** The box grows with its text (up to a limit in app.css). */
+const fitSource = () => {
+  src.style.height = 'auto';
+  src.style.height = `${src.scrollHeight + src.offsetHeight - src.clientHeight}px`;
+};
+const showSource = () => {
+  src.value = shown(mf.value).text;
+  fitSource();
+};
+mf.addEventListener('input', () => document.activeElement !== src && showSource());
+src.addEventListener('input', () => {
+  mf.value = src.value;
+  fitSource();
+});
+addEventListener('resize', fitSource);
+// Highlighting between formula and source (experimental; can be switched off above the source box).
+const link = setupSourceLink(mf, src, shown);
+// Laid out, lines keep their indentation and lined-up & instead of wrapping; compact LaTeX wraps.
+const showWrap = () => {
+  src.wrap = layoutOpts.readable ? 'off' : 'soft';
+  src.parentElement?.classList.toggle('nowrap', layoutOpts.readable);
+};
+showWrap();
+showSource(); // also after a reload, which may bring back old text (browsers restore form fields)
+const linkBox = $<HTMLInputElement>('linkSource');
+const LINK_KEY = 'fuzzy-latex-source-link';
+link.enabled = linkBox.checked = load(LINK_KEY) !== '0';
 linkBox.addEventListener('change', () => {
   link.enabled = linkBox.checked;
-  try {
-    localStorage.setItem('fuzzy-latex-source-link', linkBox.checked ? '1' : '0');
-  } catch {
-    /* storage unavailable */
-  }
+  save(LINK_KEY, linkBox.checked ? '1' : '0');
 });
 
-$<HTMLInputElement>('showScores').addEventListener('change', e => (input.showScores = (e.target as HTMLInputElement).checked));
+// Dictionary browser, rendered when opened
+const dictBox = $<HTMLDetailsElement>('dictBox');
+const dictBody = $('dictBody');
+const dictFilter = $<HTMLInputElement>('dictFilter');
+function renderDict() {
+  const f = dictFilter.value.trim().toLowerCase();
+  const rows = active.filter(
+    e => !f || [e.id, e.latex, ...Object.values(e.names), ...e.keys.map(k => k.label)].some(s => s?.toLowerCase().includes(f)),
+  );
+  dictBody.innerHTML = rows
+    .slice(0, 300)
+    .map(e => {
+      const name = nameOf(e);
+      const other = Object.values(e.names).find(n => n && n !== name) ?? '';
+      return `<tr><td class="pv">${e.children ? '›' : md(fillPreview(e.latex, ''))}</td>
+        <td>${esc(name)}<br><span class="count">${esc(other)}</span></td>
+        <td><code>${esc(e.children ? t().optionSet(e.children.length) : showCode(e.latex))}</code></td>
+        <td class="kw">${esc(e.keys.map(k => k.label).join(t().listSep))}</td></tr>`;
+    })
+    .join('');
+}
+dictBox.addEventListener('toggle', () => dictBox.open && renderDict());
+dictFilter.addEventListener('input', renderDict);
+
+// Copy buttons above the source: placeholders are an editing aid, copied LaTeX leaves them out.
+const copyButton = (id: string, key: 'copyLatex' | 'copyMathml', text: () => string) => {
+  const b = $<HTMLButtonElement>(id);
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  b.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text());
+      b.textContent = t().copied;
+      b.classList.add('done');
+    } catch {
+      b.textContent = t().copyFailed;
+    }
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      b.textContent = t()[key];
+      b.classList.remove('done');
+    }, 1400);
+  });
+};
+copyButton('copyLatex', 'copyLatex', () => shown(mf.getValue('latex-without-placeholders')).text); // laid out as shown
+copyButton('copyMathml', 'copyMathml', () => mf.getValue('math-ml'));
+
+// Help dialog
+const help = $<HTMLDialogElement>('help');
+$('helpBtn').addEventListener('click', () => help.showModal());
+help.querySelector('[data-close]')?.addEventListener('click', () => help.close());
+help.addEventListener('click', e => e.target === help && help.close()); // a click on the backdrop
+help.addEventListener('close', () => mf.focus());
+
+// ── panels: the settings menu under the header, the layout menu in the LaTeX card ──
+/** A panel its button opens and closes; a press elsewhere or Esc closes it. */
+function popover(btn: HTMLElement, panel: HTMLElement) {
+  const show = (open: boolean) => {
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => show(panel.hidden === true));
+  document.addEventListener('mousedown', e => {
+    if (!panel.hidden && !panel.contains(e.target as Node) && !btn.contains(e.target as Node)) show(false);
+  });
+  document.addEventListener('keydown', e => e.key === 'Escape' && !panel.hidden && show(false));
+}
+popover($('settingsBtn'), $('settings'));
+popover($('layoutBtn'), $('layoutPanel'));
+
+/** A row of buttons of which one is pressed. */
+function segmented(id: string, current: string, pick: (v: string) => void) {
+  const seg = $(id);
+  const show = (v: string) => {
+    for (const b of seg.querySelectorAll<HTMLElement>('[data-v]')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+  };
+  seg.addEventListener('click', e => {
+    const v = (e.target as Element).closest<HTMLElement>('[data-v]')?.dataset.v;
+    if (!v) return;
+    pick(v);
+    show(v);
+  });
+  show(current);
+}
+
+segmented('langSeg', uiLang(), v => setLang(v as UiLang));
+
+// Theme: data-theme on the root forces light or dark (style.css); without it the system's choice applies.
+// index.html sets it from the same key before the first paint.
+const root = document.documentElement;
+segmented('themeSeg', root.dataset.theme ?? 'system', v => {
+  if (v === 'light' || v === 'dark') root.dataset.theme = v;
+  else delete root.dataset.theme;
+  save('zerolatex-theme', v === 'system' ? null : v);
+});
+
+const dictBoxes = [...document.querySelectorAll<HTMLInputElement>('[data-dict]')];
+for (const box of dictBoxes) {
+  box.checked = dictLangs.has(box.dataset.dict as Lang);
+  box.addEventListener('change', () => {
+    dictLangs = new Set(dictBoxes.filter(b => b.checked).map(b => b.dataset.dict as Lang));
+    save(DICT_KEY, [...dictLangs].join(','));
+    input.entries = active = withLangs();
+    if (dictBox.open) renderDict();
+  });
+}
+
+// Layout of the LaTeX box
+const alignBox = $<HTMLInputElement>('layoutAlign');
+const spacesBox = $<HTMLInputElement>('layoutSpaces');
+const showLayout = () => {
+  alignBox.checked = layoutOpts.align;
+  spacesBox.checked = layoutOpts.spaceRelations;
+  for (const el of [alignBox, spacesBox, ...$('indentSeg').querySelectorAll('button')]) el.disabled = !layoutOpts.readable;
+  showWrap();
+};
+const setLayout = (change: Partial<LayoutOptions>) => {
+  layoutOpts = { ...layoutOpts, ...change };
+  save(LAYOUT_KEY, JSON.stringify(layoutOpts));
+  showLayout();
+  showSource();
+};
+segmented('layoutSeg', layoutOpts.readable ? 'readable' : 'compact', v => setLayout({ readable: v === 'readable' }));
+segmented('indentSeg', String(layoutOpts.indent), v => setLayout({ indent: Number(v) }));
+alignBox.addEventListener('change', () => setLayout({ align: alignBox.checked }));
+spacesBox.addEventListener('change', () => setLayout({ spaceRelations: spacesBox.checked }));
+showLayout();
+
+const scoresBox = $<HTMLInputElement>('showScores');
+input.showScores = scoresBox.checked;
+scoresBox.addEventListener('change', () => (input.showScores = scoresBox.checked));
 $('resetFreq').addEventListener('click', () => {
   freq.clear();
   showFreq();
 });
 
-// Dictionary browser, rendered when opened
-$('dictCount').textContent = `${entries.length} 条`;
-const dictBody = $('dictBody');
-const dictFilter = $<HTMLInputElement>('dictFilter');
-function renderDict() {
-  const f = dictFilter.value.trim().toLowerCase();
-  const rows = entries.filter(
-    e => !f || [e.id, e.latex, ...Object.values(e.names), ...e.keys.map(k => k.label)].some(s => s?.toLowerCase().includes(f)),
-  );
-  dictBody.innerHTML = rows
-    .slice(0, 300)
-    .map(
-      e => `<tr><td class="pv">${e.children ? '›' : md(fillPreview(e.latex, ''))}</td>
-        <td>${esc(e.names['zh-Hans'] ?? '')}<br><span class="count">${esc(e.names.en ?? '')}</span></td>
-        <td><code>${esc(e.children ? `选项集：${e.children.length} 项` : showCode(e.latex))}</code></td>
-        <td class="kw">${esc(e.keys.map(k => k.label).join('，'))}</td></tr>`,
-    )
-    .join('');
-}
-$<HTMLDetailsElement>('dictBox').addEventListener('toggle', e => (e.target as HTMLDetailsElement).open && renderDict());
-dictFilter.addEventListener('input', renderDict);
+// ── interface language: the marked page text, then what code draws ──
+const showLang = () => {
+  mathliveLocale();
+  mf.setAttribute('placeholder', t().placeholder);
+  showFreq();
+  $('dictCount').textContent = t().dictCount(entries.length);
+  if (dictBox.open) renderDict();
+};
+translate();
+showLang();
+onLang(showLang);
+root.classList.add('i18n-ready');

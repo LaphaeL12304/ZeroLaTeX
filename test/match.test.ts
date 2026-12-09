@@ -76,4 +76,29 @@ describe('templateFor', () => {
     expect(templateFor('\\int', 'f')).toBe('\\int#0');
     expect(templateFor('\\sqrt{#0}', '')).toBe('\\sqrt{#0}');
   });
+  it('leaves things that are already one piece alone', () => {
+    const T = '#@^{\\mathrm{T}}';
+    for (const sel of [
+      '\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}',
+      '\\begin{bmatrix}a\\\\b\\end{bmatrix}',
+      '\\left[\\begin{array}{cc|c}1&2&3\\end{array}\\right]',
+      '\\mathbf{A}',
+      '\\hat{x}',
+      'A_1',
+      'x_{ij}',
+      '\\alpha',
+      '12',
+    ])
+      expect(templateFor(T, sel)).toBe(T);
+  });
+  it('still groups what is not one piece', () => {
+    expect(templateFor('#@^{-1}', 'AB')).toBe('\\left(#@\\right)^{-1}');
+    expect(templateFor('#@^{2}', 'x^2')).toBe('\\left(#@\\right)^{2}');
+    expect(templateFor('#@^{2}', '\\frac{a}{b}')).toBe('\\left(#@\\right)^{2}');
+    expect(templateFor('#@^{2}', '\\begin{matrix}1&2\\end{matrix}')).toBe('\\left(#@\\right)^{2}');
+    const AB = '\\begin{pmatrix}1\\end{pmatrix}+\\begin{pmatrix}2\\end{pmatrix}';
+    expect(templateFor('#@^{\\mathrm{T}}', AB)).toBe('\\left(#@\\right)^{\\mathrm{T}}');
+    expect(templateFor('#@^{2}', '\\left(a\\right)+\\left(b\\right)')).toBe('\\left(#@\\right)^{2}');
+    expect(templateFor('#@^{2}', '\\left(a+\\left(b\\right)\\right)')).toBe('#@^{2}');
+  });
 });

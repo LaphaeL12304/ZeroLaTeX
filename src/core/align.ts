@@ -9,7 +9,7 @@ export const ALIGNED = /^(aligned|alignedat|align\*?|alignat\*?|flalign\*?|split
 /** Centered lines (gathered), aligned at each line's first relation, or flush left (both aligned). */
 export type Alignment = 'center' | 'relation' | 'left';
 
-const RELATIONS = new Set([
+export const RELATIONS = new Set([
   'le', 'leq', 'ge', 'geq', 'ne', 'neq', 'lt', 'gt', 'leqslant', 'geqslant', 'll', 'gg', 'approx', 'equiv', 'sim',
   'simeq', 'cong', 'propto', 'asymp', 'doteq', 'triangleq', 'coloneqq', 'eqqcolon', 'to', 'rightarrow',
   'longrightarrow', 'Rightarrow', 'Longrightarrow', 'leftarrow', 'Leftarrow', 'leftrightarrow', 'Leftrightarrow',
@@ -56,13 +56,12 @@ export function leadingRelation(cell: string): string | null {
 }
 
 /**
- * What a new row's cell holds, modelled on the same cell of the row it continues: empty stays empty, a cell
- * starting with a relation becomes that relation and an empty slot ("=b" → "=#?"), anything else a slot.
+ * What a new row's cell holds, modelled on the same cell of the row it continues: empty stays empty, anything
+ * else becomes an empty slot. No relation is carried over: most lines of a derivation start with a new left
+ * side, and typing a relation aligns the line anyway (lines.ts).
  */
 export function newCell(reference: string): string {
-  if (!reference.trim()) return '';
-  const rel = leadingRelation(reference);
-  return rel ? `${rel}#?` : '#?';
+  return reference.trim() ? '#?' : '';
 }
 
 /** A line with its alignment point (&): before its first relation, or at the start when it has none. */

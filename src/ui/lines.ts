@@ -2,19 +2,21 @@
 //
 // Shift+Enter (or Ctrl/Cmd+Enter) starts a new line:
 // - in a matrix: a new row below (MathLive's own);
-// - in a multi-line block or cases: a new row shaped like the caret's row (see addLine), so a derivation gets
-//   "= ▢" and a system of equations (cases) "▢ = ▢" again;
+// - in a multi-line block or cases: a new empty row (see addLine): one slot, right of the & in an aligned block;
+//   cases get a slot in each column again;
 // - right after a multi-line block that is the whole formula: a new row at its end;
 // - anywhere else: the formula is split at the caret (after the top-level item holding it) into an `aligned`
 //   block, each line aligned at its first relation. `aligned` works inside any math delimiters, unlike
 //   align* / gather.
-// In a block aligned at relations, typing a line's first relation moves the line's & in front of it.
+// In a block aligned at relations, typing a line's first relation moves the line's & in front of it: what was
+// typed before it becomes the left part ("y" then "=" → "y &="), and a relation typed first continues the line
+// above ("&=").
 // Backspace on an empty line of a multi-line block or cases removes that line (the caret goes to the end of the
 // line above), the reverse of Shift+Enter.
 //
 // The key handler is registered after the candidate popup's: that one first puts any typed letters in.
 import type { MathfieldElement } from 'mathlive';
-import { ALIGNED, firstRelation, leadingRelation, linesLatex, MULTILINE, newCell, relationAt } from '../core/align.ts';
+import { ALIGNED, leadingRelation, linesLatex, MULTILINE, newCell } from '../core/align.ts';
 import { selectionContent } from '../core/template.ts';
 import {
   atomAt,
@@ -79,8 +81,8 @@ export function setupLines(mf: MathfieldElement): void {
 }
 
 /**
- * A cell nobody has typed into: empty, an unfilled slot, or the "= ▢" a new line starts with (a relation followed
- * by an unfilled slot; a relation typed by hand has no slot after it).
+ * A cell nobody has typed into: empty, an unfilled slot, or a relation followed by an unfilled slot (templates
+ * such as "&= ▢"; a relation typed by hand has no slot after it).
  */
 function untouched(latex: string): boolean {
   const t = latex.trim();
@@ -124,23 +126,22 @@ export function breakLine(mf: MathfieldElement): void {
   const at = topLevelStops(mf).find(s => s >= caret) ?? end;
   const before = mf.getValue(0, at, 'latex').trim();
   const after = mf.getValue(at, end, 'latex').trim();
-  // A new empty line continues the first one: "= ▢" under its relation when it has one.
-  const rel = firstRelation(before);
-  const next = after || (rel >= 0 ? `${relationAt(before, rel)}#?` : '#?');
+  // The new line starts empty, as a slot right of the &; typing a relation aligns it (realignTyped).
+  const next = after || '#?';
   quietly(() => {
     mf.executeCommand('selectAll');
-    mf.insert(linesLatex([before || '#?', next], 'relation'), { format: 'latex', selectionMode: 'after' });
+    mf.insert(linesLatex([before || '#?', next], 'relation'), { format: 'latex', mode: 'math', selectionMode: 'after' });
     const lines = soleTopArray(mf);
     if (!lines) return;
     if (after) selectCell(mf, lines, 1, 0);
-    else selectSlot(mf, lines, 1, true);
+    else selectSlot(mf, lines, 1);
   });
 }
 
 /**
- * Add a row above or below the caret's row. In multi-line blocks and cases the new row copies that row's shape:
- * a cell starting with a relation gets the relation and an empty slot, an empty cell stays empty, any other
- * cell gets a slot. The caret then goes to the slot after the relation (in cases: the first slot).
+ * Add a row above or below the caret's row. In multi-line blocks and cases the new row follows that row's shape
+ * (newCell: an empty cell stays empty, any other gets a slot); in an aligned block it is one slot right of the &.
+ * The caret goes to the first slot.
  */
 export function addLine(mf: MathfieldElement, a: ArrayAtom, where: 'before' | 'after'): void {
   const command = where === 'after' ? 'addRowAfter' : 'addRowBefore';
@@ -151,21 +152,20 @@ export function addLine(mf: MathfieldElement, a: ArrayAtom, where: 'before' | 'a
   const [rows, cols] = shapeOf(a);
   const ref = caretCell(mf, a)?.[0] ?? rows - 1;
   const shape = Array.from({ length: cols }, (_, c) => newCell(cellLatex(mf, a, ref, c)));
-  // In an aligned block a line continuing at a relation ("&= ▢") leaves its left part empty.
-  if (ALIGNED.test(a.environmentName) && cols > 1 && leadingRelation(cellLatex(mf, a, ref, 1))) shape[0] = '';
+  // In an aligned block the line starts right of the &: what has no relation lines up with the lines above,
+  // and a relation typed later pulls what precedes it to the left (realignTyped).
+  if (ALIGNED.test(a.environmentName) && cols > 1) [shape[0], shape[1]] = ['', '#?'];
   quietly(() => {
     mf.executeCommand(command);
     const row = caretCell(mf, a)?.[0] ?? (where === 'after' ? ref + 1 : ref);
     withoutUndo(mf, () => shape.forEach((latex, c) => setCell(mf, a, row, c, latex)));
-    selectSlot(mf, a, row, !/cases$/.test(a.environmentName));
+    selectSlot(mf, a, row);
   });
 }
 
-/** Select an empty slot of this row: preferably one right after a relation, else the first one. */
-function selectSlot(mf: MathfieldElement, a: ArrayAtom, row: number, afterRelation: boolean): void {
-  const atoms = a.rows[row].flatMap((_, c) => cellAtoms(a, row, c));
-  const slots = atoms.filter(x => x.type === 'placeholder');
-  const pick = (afterRelation && slots.find(x => atoms[atoms.indexOf(x) - 1]?.type === 'mrel')) || slots[0];
+/** Select the first empty slot of this row (or put the caret in its first cell). */
+function selectSlot(mf: MathfieldElement, a: ArrayAtom, row: number): void {
+  const pick = a.rows[row].flatMap((_, c) => cellAtoms(a, row, c)).find(x => x.type === 'placeholder');
   if (!pick) return void selectCell(mf, a, row, 0);
   const end = offsetOfAtom(mf, pick);
   mf.selection = { ranges: [[end - 1, end]] };

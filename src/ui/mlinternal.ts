@@ -227,11 +227,11 @@ export function setCell(mf: MathfieldElement, a: ArrayAtom, row: number, col: nu
   const [start, end] = [offsetOfAtom(mf, cell[0]), offsetOfAtom(mf, cell[cell.length - 1])];
   if (start !== end) {
     mf.selection = { ranges: [[start, end]] };
-    if (latex) mf.insert(latex, { format: 'latex', selectionMode: 'after' });
+    if (latex) mf.insert(latex, { format: 'latex', mode: 'math', selectionMode: 'after' });
     else mf.executeCommand('deleteBackward');
   } else if (latex) {
     mf.position = start;
-    mf.insert(latex, { format: 'latex', selectionMode: 'after' });
+    mf.insert(latex, { format: 'latex', mode: 'math', selectionMode: 'after' });
   }
 }
 
@@ -355,4 +355,227 @@ function spansOnce(mf: MathfieldElement, fine: boolean): SourceSpan[] | null {
     spans[k].parent = p ? spanOf.get(index.get(p)!)! : -1;
   });
   return spans;
+}
+
+interface Box {
+  classes?: string;
+  height: number;
+  depth: number;
+  children?: Box[];
+}
+/** The math axis, in em (MathLive's AXIS_HEIGHT): matrices are centred on it. */
+const AXIS = 0.25;
+
+/**
+ * A column rule (the | of an augmented matrix) is drawn as one box as tall as the whole table, all of it counted
+ * above the baseline and moved down by CSS alone. Top-aligned arrays overwrite the table's height and depth, which
+ * hides that; centred, the rule would push the brackets up. Give it the height and depth it is drawn with.
+ */
+function centerRules(box: unknown): unknown {
+  const b = box as Box | undefined;
+  const rules = b?.children?.filter(c => c.classes?.includes('ML__vertical-separator')) ?? [];
+  if (!b?.children || !rules.length) return box;
+  for (const r of rules) {
+    const total = r.height + r.depth;
+    r.height = total / 2 + AXIS;
+    r.depth = total - r.height;
+  }
+  b.height = Math.max(...b.children.map(c => c.height ?? 0));
+  b.depth = Math.max(...b.children.map(c => c.depth ?? 0));
+  return box;
+}
+
+/**
+ * MathLive draws an `array` top-aligned (its first row on the baseline), where LaTeX centres it on the math axis.
+ * Wrapped in \left[ … \right] (an augmented matrix) the brackets then stretch above the rows into empty space.
+ * Render arrays the way matrices are rendered, which is the centring LaTeX gives; the LaTeX itself is untouched.
+ * MathLive does not export its array class, so it is taken from a throwaway array before the field is used.
+ */
+export function centerArrays(mf: MathfieldElement): void {
+  const m = modelOf(mf);
+  if (!m) return;
+  const saved = mf.value;
+  try {
+    mf.value = '\\begin{array}{c}x\\end{array}';
+    const atom = (modelOf(mf)?.root.body ?? []).find(a => a.type === 'array');
+    const proto = atom && (Object.getPrototypeOf(atom) as { render?: (c: unknown) => unknown; __centered?: boolean });
+    if (proto?.render && !proto.__centered) {
+      const render = proto.render;
+      proto.render = function (this: { environmentName: string; isMultiline?: boolean }, context: unknown) {
+        if (this.environmentName !== 'array' || this.isMultiline) return render.call(this, context);
+        this.environmentName = 'matrix';
+        try {
+          return centerRules(render.call(this, context));
+        } finally {
+          this.environmentName = 'array';
+        }
+      };
+      proto.__centered = true;
+    }
+  } catch {
+    /* a future MathLive: arrays keep their own placement */
+  } finally {
+    mf.value = saved;
+  }
+}
+
+type Bounds = { left: number; right: number; top: number; bottom: number };
+
+/** A bounds cache whose entries cannot be changed from outside: copies go in, copies come out. */
+class PrivateBounds extends Map<string, Bounds> {
+  override get(id: string): Bounds | undefined {
+    const b = super.get(id);
+    return b && { ...b };
+  }
+  override set(id: string, b: Bounds): this {
+    return super.set(id, { ...b });
+  }
+}
+
+/**
+ * Work around a MathLive hit-testing bug (0.111): getRangeBoundingRect grows the bounds it got for a range's first
+ * atom into the bounds of the whole range, and that object is the one kept in the field's atomBoundsCache. Once a
+ * pointer search has measured the top level, the formula's start marker "covers" the whole formula, so a point in
+ * a gap (right of a short line, between the lines of a block) lands on it and a drag selects from the very start.
+ * MathLive assigns a fresh cache on every render; each one is wrapped as it is assigned.
+ */
+export function fixBoundsCache(mf: MathfieldElement): void {
+  const field = (mf as unknown as { _mathfield?: { atomBoundsCache?: Map<string, Bounds> } })._mathfield;
+  if (!field) return;
+  const wrap = (m: Map<string, Bounds> | undefined) => (m && !(m instanceof PrivateBounds) ? new PrivateBounds(m) : m);
+  let cache = wrap(field.atomBoundsCache);
+  Object.defineProperty(field, 'atomBoundsCache', {
+    configurable: true,
+    get: () => cache,
+    set: (m: Map<string, Bounds> | undefined) => (cache = wrap(m)),
+  });
+}
+
+interface Placed {
+  id?: string;
+  type: string;
+  parent?: Placed;
+  parentBranch?: unknown;
+  leftSibling?: Placed;
+}
+
+/**
+ * While a pointer drag selects, MathLive widens a selection that reaches into a fraction, a script, an accent or a
+ * box to the whole of it, but not one reaching into a root, \left…\right, \text or an enclosure: dragging from
+ * "±" into √(4−20) selected "±" plus the radicand. Widen those too: lift both ends of the selection until they
+ * sit in the same branch (or the same multi-line block), so an atom the drag reaches into is taken whole. A drag that starts on a root's sign
+ * (MathLive puts that point inside the radicand) takes the whole root, as one starting just before it does.
+ */
+export function selectWholeAtoms(mf: MathfieldElement): void {
+  let fixing = false;
+  let dragging = false;
+  let grabbed: string | null = null; // the root whose sign the drag started on
+  mf.addEventListener(
+    'pointerdown',
+    e => {
+      dragging = e.button === 0;
+      // By position: layout spans of the root lie over its sign, so the event target is rarely the sign itself.
+      const sign = [...(mf.shadowRoot?.querySelectorAll<HTMLElement>('.ML__sqrt-sign') ?? [])].find(el => {
+        const r = el.getBoundingClientRect();
+        return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      });
+      grabbed = sign?.closest<HTMLElement>('[data-atom-id]')?.dataset.atomId ?? null;
+    },
+    { capture: true },
+  );
+  for (const end of ['pointerup', 'pointercancel']) addEventListener(end, () => (dragging = false), { capture: true });
+  mf.addEventListener('selection-change', () => {
+    if (fixing || !dragging) return;
+    const m = modelOf(mf);
+    const range = mf.selection.ranges[0];
+    if (!m || !range || range[0] === range[1]) return;
+    const at = (o: number) => m.at(o) as Placed | undefined;
+    const depth = (a: Placed) => {
+      let d = 0;
+      for (let p = a.parent; p; p = p.parent) d++;
+      return d;
+    };
+    let [s, e] = range[0] < range[1] ? range : [range[1], range[0]];
+    for (let guard = 0; guard < 64; guard++) {
+      const as = at(s);
+      const ae = at(e);
+      if (!as || !ae) return;
+      // Same branch, or cells of the same block (MathLive selects across the cells of a line, or across lines).
+      if (as.parent === ae.parent && (as.parent?.type === 'array' || String(as.parentBranch) === String(ae.parentBranch))) break;
+      const [ds, de] = [depth(as), depth(ae)];
+      if (ds >= de) {
+        const p = as.parent;
+        if (!p?.parent || !p.leftSibling) return;
+        s = m.offsetOf(p.leftSibling); // just before the atom the start is inside
+      }
+      if (de >= ds) {
+        const p = ae.parent;
+        if (!p?.parent) return;
+        e = m.offsetOf(p); // just after the atom the end is inside
+      }
+    }
+    const inGrabbed = (a: Placed | undefined) => {
+      for (let p = a?.parent; p; p = p.parent) if (p.id === grabbed) return p;
+      return null;
+    };
+    const g = grabbed ? (inGrabbed(at(s)) ?? inGrabbed(at(e))) : null;
+    if (g?.leftSibling) {
+      if (inGrabbed(at(s))) s = m.offsetOf(g.leftSibling);
+      if (inGrabbed(at(e))) e = m.offsetOf(g);
+    }
+    if (s === Math.min(...range) && e === Math.max(...range)) return;
+    fixing = true;
+    try {
+      mf.selection = { ranges: [[s, e]], direction: mf.selection.direction };
+    } finally {
+      fixing = false;
+    }
+  });
+}
+
+/** An atom the selection covers, with what text mode needs to know about it. */
+export interface SelectedAtom {
+  /** 'math' or 'text'. */
+  mode: string;
+  type: string;
+  /** What it was written as: "a", "+", "\\alpha"… */
+  command: string;
+  /** The character it shows (text atoms: the character itself). */
+  value: string;
+  /** Has a font, color or background of its own. */
+  styled: boolean;
+  /** Its LaTeX, structure and styles included. */
+  latex: string;
+}
+
+/**
+ * The atoms the selection covers at its own level, in order (an atom's insides come with it, in its LaTeX).
+ * Null when nothing is selected or the selection's ends sit at different levels.
+ */
+export function selectedAtoms(mf: MathfieldElement): { range: [number, number]; atoms: SelectedAtom[] } | null {
+  const m = modelOf(mf);
+  const r = mf.selection.ranges[0];
+  if (!m || !r || r[0] === r[1]) return null;
+  const [s, e] = r[0] < r[1] ? r : [r[1], r[0]];
+  type Full = Placed & { mode?: string; command?: string; value?: string; style?: object };
+  const before = m.at(s) as Full | undefined;
+  const last = m.at(e) as Full | undefined;
+  if (!before || !last) return null;
+  const level = (a: Full) => a.parent === before.parent && String(a.parentBranch) === String(before.parentBranch);
+  if (!level(last)) return null;
+  const atoms: SelectedAtom[] = [];
+  for (let o = s + 1; o <= e; o++) {
+    const a = m.at(o) as Full | undefined;
+    if (!a || !level(a) || a.type === 'first') continue;
+    const from = a.leftSibling ? m.offsetOf(a.leftSibling) : o - 1;
+    atoms.push({
+      mode: a.mode ?? 'math',
+      type: a.type,
+      command: a.command ?? '',
+      value: a.value ?? '',
+      styled: Object.keys(a.style ?? {}).length > 0,
+      latex: mf.getValue(from, o, 'latex'),
+    });
+  }
+  return { range: [s, e], atoms };
 }

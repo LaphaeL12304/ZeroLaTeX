@@ -1,21 +1,38 @@
+/* Theme: light by default, dark when the system asks for it, either one forced by data-theme on the root
+   (set from the settings menu). The dark tokens appear twice for that reason. */
 :root {
-  --bg: #f6f6f3; --card: #ffffff; --fg: #1d1d1f; --muted: #6c6c72; --line: #e2e2dd;
-  --accent: #2f6feb; --accent-soft: #e9f0ff; --code: #7a3db8; --shadow: 0 10px 30px rgba(0, 0, 0, .12);
+  color-scheme: light;
+  --bg: #f5f5f2; --card: #ffffff; --fg: #1d1d1f; --muted: #6c6c72; --line: #e2e2dd; --line-soft: #ecece8;
+  --accent: #2f6feb; --accent-soft: #e9f0ff; --on-accent: #ffffff; --code: #7a3db8;
+  --sel-bg: #c9dcff; --sel-fg: #000000;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .12); --shadow-sm: 0 1px 2px rgba(0, 0, 0, .05), 0 4px 16px rgba(0, 0, 0, .04);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #141416; --card: #1f1f23; --fg: #ececf0; --muted: #9b9ba4; --line: #34343b;
-    --accent: #78a6ff; --accent-soft: #26324b; --code: #c79bff; --shadow: 0 10px 30px rgba(0, 0, 0, .5);
+    color-scheme: dark;
+    --bg: #131316; --card: #1d1d22; --fg: #ececf0; --muted: #9b9ba4; --line: #34343b; --line-soft: #2a2a30;
+    --accent: #78a6ff; --accent-soft: #26324b; --on-accent: #0d1424; --code: #c79bff;
+    --sel-bg: #34548f; --sel-fg: #ffffff;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .5); --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
   }
 }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #131316; --card: #1d1d22; --fg: #ececf0; --muted: #9b9ba4; --line: #34343b; --line-soft: #2a2a30;
+  --accent: #78a6ff; --accent-soft: #26324b; --on-accent: #0d1424; --code: #c79bff;
+  --sel-bg: #34548f; --sel-fg: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .5); --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
+}
+
+/* Interface language (ui/i18n.ts): blocks kept in both languages show by the root's lang; until the English
+   text is in, the Chinese it replaces stays invisible instead of flashing. */
+:root[lang="en"] [data-l="zh"], :root:not([lang="en"]) [data-l="en"] { display: none !important; }
+:root[lang="en"]:not(.i18n-ready) :is([data-i18n], [data-i18n-html]) { visibility: hidden; }
 * { box-sizing: border-box; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
   font: 15px/1.6 system-ui, -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 }
-main { max-width: 820px; margin: 0 auto; padding: 40px 16px 80px; }
-h1 { font-size: 22px; margin: 0 0 6px; }
-.lead { color: var(--muted); margin: 0 0 22px; }
 kbd {
   font: 12px ui-monospace, monospace; padding: 1px 5px; border: 1px solid var(--line);
   border-bottom-width: 2px; border-radius: 4px; background: var(--card);
@@ -25,25 +42,53 @@ math-field {
   display: block; width: 100%; font-size: 30px; padding: 16px 18px;
   border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--fg);
   --caret-color: var(--accent); --primary-color: var(--accent);
+  /* MathLive picks its colors by the system theme; these keep them on the page's theme when it is forced. */
+  --selection-background-color: var(--sel-bg); --selection-color: var(--sel-fg);
+  --contains-highlight-background-color: var(--accent-soft);
+  --highlight-text: color-mix(in srgb, var(--accent) 10%, transparent);
+  --text-highlight-background-color: color-mix(in srgb, var(--accent) 10%, transparent);
+  --smart-fence-color: currentColor; --latex-color: var(--code);
+  /* its right-click menu */
+  --ui-menu-bg: var(--card); --ui-menu-text: var(--fg);
+  --ui-menu-bg-active: var(--accent); --ui-menu-text-active: var(--on-accent);
+  --ui-menu-bg-active-muted: var(--line); --ui-menu-text-active-muted: var(--fg);
+  --ui-menu-divider: 1px solid var(--line); --ui-menu-shadow: var(--shadow);
 }
 math-field:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* No on-screen keyboard or menu button: letters go through the candidate popup, the menu opens on right-click. */
+math-field::part(virtual-keyboard-toggle), math-field::part(menu-toggle) { display: none; }
 
 /* Toolbar above the field */
-.tb { position: relative; display: flex; align-items: center; gap: 4px; margin: 0 0 6px; font-size: 13px; }
-.tb > button {
+.tb { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 6px; font-size: 13px; }
+/* .drop-btn: the same look for a drop-down elsewhere (the LaTeX card's layout menu) */
+.tb > button, .drop-btn {
+  white-space: nowrap;
   font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 7px;
   padding: 3px 9px; cursor: pointer; line-height: 1.5;
 }
-.tb > button:hover, .tb > button[aria-expanded] { border-color: var(--accent); color: var(--accent); }
+.drop-btn { font-size: 13px; }
+.tb > button:hover, .tb > button[aria-expanded], .drop-btn:hover, .drop-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 .tb > button.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 .tb-sep { width: 1px; height: 18px; background: var(--line); margin: 0 4px; }
 .tb-gap { flex: 1; }
 .tb-caret { font-size: 10px; color: var(--muted); }
 .tb-a { font-weight: 700; text-decoration: underline 3px #d7170b; text-underline-offset: 2px; }
 .tb-bg { font-weight: 700; background: #fff1c2; color: #1d1d1f; padding: 0 3px; border-radius: 3px; }
-.tb-switch b { font-weight: 600; }
-.tb-switch[aria-checked="true"] b { color: var(--accent); }
-.tb-switch[aria-checked="false"] b { color: var(--muted); }
+.tb-toggle { color: var(--fg); padding: 3px 6px; white-space: nowrap; }
+
+/* switch: a checkbox drawn as a sliding knob */
+.toggle { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
+.toggle input { position: absolute; opacity: 0; pointer-events: none; }
+.toggle-ui {
+  position: relative; flex: none; width: 30px; height: 18px; border-radius: 999px; background: var(--line); transition: background .15s;
+}
+.toggle-ui::after {
+  content: ''; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--card); box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform .15s;
+}
+.toggle input:checked + .toggle-ui { background: var(--accent); }
+.toggle input:checked + .toggle-ui::after { transform: translateX(12px); }
+.toggle input:focus-visible + .toggle-ui { outline: 2px solid var(--accent); outline-offset: 2px; }
 .tb-pop {
   position: absolute; z-index: 30; background: var(--card); border: 1px solid var(--line); border-radius: 10px;
   box-shadow: var(--shadow); padding: 6px;
@@ -70,23 +115,24 @@ math-field:focus-within { outline: 2px solid var(--accent); outline-offset: 2px;
 }
 .tb-list hr { border: 0; border-top: 1px solid var(--line); margin: 4px 2px; }
 .tb-note { color: var(--muted); font-size: 12px; margin: 6px 2px 0; max-width: 220px; }
-/* A formula wider than the field scrolls sideways: MathLive keeps the caret in view, the bar shows where you are. */
+/* A formula wider than the field scrolls sideways: MathLive keeps the caret in view, the bar (hscroll.ts) shows
+   where you are.
+   Scrolling one way clips the other, so the padding keeps inside what reaches past the height MathLive measures:
+   limits and accents by a few pixels, and above all the gray boxes of empty slots (slots.ts), which MathLive
+   counts as zero height and which rise up to about 0.7em above their line (an empty numerator at the top). */
 math-field::part(content) {
-  overflow-x: auto; overflow-y: hidden; padding-bottom: 4px;
-  scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  overflow-x: auto; overflow-y: hidden; padding-block: 0.8em 10px;
+  scrollbar-width: none; /* the page draws its own bar under the field (hscroll.ts) */
+  /* holds the source-link highlight overlays (sourcelink.ts), drawn under the formula and scrolling with it */
+  position: relative; z-index: 0;
 }
 
-.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 0; }
-.row .label { color: var(--muted); font-size: 13px; margin-right: 2px; }
+.muted { color: var(--muted); }
 .chip {
   font: 13px ui-monospace, monospace; padding: 4px 10px; border-radius: 999px; cursor: pointer;
   border: 1px solid var(--line); background: var(--card); color: var(--fg);
 }
 .chip:hover { border-color: var(--accent); color: var(--accent); }
-.tip { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
-
-section { margin-top: 26px; }
-section h2, summary { font-size: 14px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
 summary { cursor: pointer; }
 textarea, input[type="search"] {
   width: 100%; padding: 10px 12px; border-radius: 10px;
@@ -103,13 +149,11 @@ textarea { min-height: 64px; resize: vertical; }
   font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre-wrap; overflow-wrap: break-word;
   color: transparent;
 }
+/* laid out (main.ts): lines keep their indentation instead of wrapping, and both scroll sideways together */
+.src-wrap.nowrap textarea, .src-wrap.nowrap .src-mirror { white-space: pre; overflow-wrap: normal; }
+.src-wrap.nowrap textarea { overflow-x: auto; }
 .src-mirror mark { color: transparent; background: var(--accent-soft); box-shadow: 0 0 0 1px var(--accent); border-radius: 3px; }
 input[type="search"] { margin: 4px 0 10px; font-family: inherit; }
-.tools { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; font-size: 13px; color: var(--muted); margin-top: 8px; }
-.tools button {
-  font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line);
-  border-radius: 6px; padding: 2px 10px; cursor: pointer;
-}
 
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; }

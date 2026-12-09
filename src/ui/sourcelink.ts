@@ -1,20 +1,32 @@
 // Linked highlighting between the formula and its LaTeX source (experimental).
 // - Caret or selection in the formula: the matching part of the source is highlighted.
 // - Caret or selection in the source: the matching elements of the formula are highlighted.
-// The map from elements to source comes from sourceSpans (mlinternal.ts). While the source box holds text that
-// MathLive has not normalized yet (being typed), or the map cannot be built, nothing is highlighted.
+// The map from elements to source comes from sourceSpans (mlinternal.ts), in MathLive's own LaTeX; the box shows
+// that LaTeX laid out (core/layout.ts), and the layout's position map carries the spans over. While the box holds
+// text that is not the laid-out formula (being typed), or the map cannot be built, nothing is highlighted.
 import type { MathfieldElement } from 'mathlive';
+import type { Laid } from '../core/layout.ts';
 import { esc } from './html.ts';
 import { atomAt, offsetOfAtom, sourceSpans, type SourceSpan } from './mlinternal.ts';
 
 const HI = 'fz-src-hi';
-const STYLE = `.${HI} { background: rgba(47, 111, 235, .16); box-shadow: 0 0 0 1px rgba(47, 111, 235, .45); border-radius: 3px; }`;
+/** On an element whose content reaches past its own box: the highlight is drawn by an overlay (OVER) instead. */
+const OUT = 'fz-src-hi-out';
+const OVER = 'fz-src-hi-over';
+// The page's theme tokens reach into the field's shadow root, so the highlight follows light / dark.
+const STYLE = `.${HI}, .${OVER} {
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
+  box-shadow: 0 0 0 1.5px var(--accent); border-radius: 3px;
+}
+.${HI}.${OUT} { background: none; box-shadow: none; }
+.${OVER} { position: absolute; z-index: -1; pointer-events: none; }`;
 
 export interface SourceLink {
   enabled: boolean;
 }
 
-export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement): SourceLink {
+/** `view`: how the box shows a formula's LaTeX (its layout). */
+export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement, view: (latex: string) => Laid): SourceLink {
   // A mirror behind the (transparent) textarea draws the highlight: a textarea cannot color part of its text.
   const wrap = document.createElement('div');
   wrap.className = 'src-wrap';
@@ -23,12 +35,21 @@ export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement):
   mirror.setAttribute('aria-hidden', 'true');
   src.replaceWith(wrap);
   wrap.append(mirror, src);
-  src.addEventListener('scroll', () => (mirror.scrollTop = src.scrollTop));
+  const follow = () => {
+    mirror.scrollTop = src.scrollTop;
+    mirror.scrollLeft = src.scrollLeft;
+  };
+  src.addEventListener('scroll', follow);
 
   let enabled = true;
   // Computed afresh each time (a few milliseconds): the formula may rebuild its elements, with new ids, while the
   // text stays the same, and right after typing in the source its model may not have caught up yet.
-  const current = () => (src.value === mf.value ? sourceSpans(mf) : null);
+  const current = (): SourceSpan[] | null => {
+    const v = view(mf.value);
+    if (v.text !== src.value) return null;
+    const at = (i: number) => v.at[i];
+    return sourceSpans(mf)?.map(s => ({ ...s, start: at(s.start), end: s.end > s.start ? at(s.end - 1) + 1 : at(s.start) })) ?? null;
+  };
 
   // ── source side ──
   const paintSource = (range: [number, number] | null) => {
@@ -39,7 +60,7 @@ export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement):
     }
     const [a, b] = range;
     mirror.innerHTML = `${esc(t.slice(0, a))}<mark>${esc(t.slice(a, b))}</mark>${esc(t.slice(b))}\n`;
-    mirror.scrollTop = src.scrollTop;
+    follow();
   };
 
   // ── formula side ──
@@ -48,8 +69,31 @@ export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement):
   const mark = () => {
     const root = mf.shadowRoot;
     if (!root) return;
-    for (const el of root.querySelectorAll(`.${HI}`)) if (!lit.includes((el as HTMLElement).dataset.atomId ?? '')) el.classList.remove(HI);
-    for (const id of lit) for (const el of root.querySelectorAll(`[data-atom-id="${CSS.escape(id)}"]`)) el.classList.add(HI);
+    for (const el of root.querySelectorAll(`.${HI}`)) if (!lit.includes((el as HTMLElement).dataset.atomId ?? '')) el.classList.remove(HI, OUT);
+    for (const o of root.querySelectorAll(`.${OVER}`)) o.remove();
+    const content = root.querySelector<HTMLElement>('[part=content]');
+    for (const id of lit)
+      for (const el of root.querySelectorAll<HTMLElement>(`[data-atom-id="${CSS.escape(id)}"]`)) {
+        el.classList.add(HI);
+        // A multi-line block's own element is one line tall (MathLive lays the rows out around it): cover what it
+        // draws with an overlay in the scrolling content, so the highlight takes the block's real height.
+        const box = el.getBoundingClientRect();
+        const parts = [...el.querySelectorAll('*')].filter(c => !c.children.length).map(c => c.getBoundingClientRect()).filter(r => r.width && r.height);
+        if (!content || !parts.length) continue;
+        const [l, r, t, b] = [Math.min(...parts.map(p => p.left)), Math.max(...parts.map(p => p.right)), Math.min(...parts.map(p => p.top)), Math.max(...parts.map(p => p.bottom))];
+        if (t >= box.top - 2 && b <= box.bottom + 2 && l >= box.left - 2 && r <= box.right + 2) continue;
+        el.classList.add(OUT);
+        const c = content.getBoundingClientRect();
+        const o = document.createElement('div');
+        o.className = OVER;
+        Object.assign(o.style, {
+          left: `${Math.min(l, box.left) - c.left - content.clientLeft + content.scrollLeft}px`,
+          top: `${Math.min(t, box.top) - c.top - content.clientTop + content.scrollTop}px`,
+          width: `${Math.max(r, box.right) - Math.min(l, box.left)}px`,
+          height: `${Math.max(b, box.bottom) - Math.min(t, box.top)}px`,
+        });
+        content.append(o);
+      }
   };
   const paintFormula = (ids: string[]) => {
     const root = mf.shadowRoot;
@@ -59,7 +103,11 @@ export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement):
       s.textContent = STYLE;
       root.append(s);
       // MathLive redraws by replacing elements (on blur, on every edit), which drops the marks: put them back.
-      new MutationObserver(() => lit.length && mark()).observe(root, { childList: true, subtree: true });
+      // Our own overlays coming and going are not redraws.
+      const ours = (n: Node) => n instanceof Element && n.classList.contains(OVER);
+      new MutationObserver(records => {
+        if (lit.length && records.some(r => ![...r.addedNodes, ...r.removedNodes].every(ours))) mark();
+      }).observe(root, { childList: true, subtree: true });
       styled = true;
     }
     lit = ids;

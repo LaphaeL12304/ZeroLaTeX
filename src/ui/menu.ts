@@ -5,7 +5,9 @@ import type { MathfieldElement } from 'mathlive';
 import { selectionContent, templateFor } from '../core/template.ts';
 import type { Entry } from '../core/types.ts';
 import { esc, md } from './html.ts';
+import { nameOf, t } from './i18n.ts';
 import { breakLine } from './lines.ts';
+import { toggleTextMode } from './textmode.ts';
 
 type MenuItem = MathfieldElement['menuItems'][number]; // not exported by the package root
 
@@ -21,9 +23,18 @@ export interface Formatting {
   backgrounds: MenuItem[];
 }
 
-export function setupContextMenu(mf: MathfieldElement, entries: Entry[]): Formatting {
-  const defaults = mf.menuItems;
-  const reuse = (id: string, label: string): MenuItem[] => {
+/** `openSet`: open an option set's list at the caret, as the candidate popup shows it (FuzzyInput.openSet). */
+export function setupContextMenu(mf: MathfieldElement, entries: Entry[], openSet: (id: string) => void): Formatting {
+  // MathLive has no Chinese names for its color swatches: give them ours (tooltips here and in the toolbar).
+  const colorName = (id: string) => t().colorNames[id.replace(/^(background-)?color-/, '')] ?? id;
+  const named = (item: MenuItem): MenuItem => {
+    const sub = (item as { submenu?: unknown }).submenu;
+    if (!Array.isArray(sub)) return item;
+    const swatches = (sub as MenuItem[]).map(s => ('id' in s && s.id ? ({ ...s, ariaLabel: () => colorName(s.id!) } as MenuItem) : s));
+    return { ...item, submenu: swatches } as MenuItem;
+  };
+  const defaults = mf.menuItems.map(i => ('id' in i && (i.id === 'color' || i.id === 'background-color') ? named(i) : i));
+  const reuse = (id: string, label: () => string): MenuItem[] => {
     const item = defaults.find(i => 'id' in i && i.id === id);
     return item ? [{ ...item, label } as MenuItem] : [];
   };
@@ -44,7 +55,7 @@ export function setupContextMenu(mf: MathfieldElement, entries: Entry[]): Format
   const fonts = (byId.get('g:fonts')?.children ?? []).map(id => byId.get(id)).filter((e): e is Entry => !!e);
   const applyFont = (e: Entry) => {
     const sel = mf.selectionIsCollapsed ? '' : selectionContent(mf.getValue(mf.selection, 'latex'));
-    mf.insert(templateFor(e.latex, sel), { format: 'latex', selectionMode: 'placeholder' });
+    mf.insert(templateFor(e.latex, sel), { format: 'latex', mode: 'math', selectionMode: 'placeholder' });
     mf.focus();
   };
   const clear = (style: Parameters<MathfieldElement['applyStyle']>[0]) => {
@@ -53,34 +64,33 @@ export function setupContextMenu(mf: MathfieldElement, entries: Entry[]): Format
   };
   const clearFont = () => clear({ variant: 'normal', variantStyle: '' });
   const fontItems: MenuItem[] = [
-    { id: 'font-none', label: `<span style="display:inline-block;min-width:2.2em"></span>无字体`, onMenuSelect: clearFont },
+    { id: 'font-none', label: () => `<span style="display:inline-block;min-width:2.2em"></span>${esc(t().noFont)}`, onMenuSelect: clearFont },
     { type: 'divider' },
   ];
-  fontItems.push(...fonts.map(e => ({
-    id: `font-${e.id}`,
-    label: `<span style="display:inline-block;min-width:2.2em">${md(e.latex.replace('#0', 'A'))}</span>${esc(e.names['zh-Hans'] ?? e.id)}`,
-    onMenuSelect: () => applyFont(e),
-  })));
+  fontItems.push(...fonts.map(e => {
+    const preview = `<span style="display:inline-block;min-width:2.2em">${md(e.latex.replace('#0', 'A'))}</span>`;
+    return { id: `font-${e.id}`, label: () => preview + esc(nameOf(e)), onMenuSelect: () => applyFont(e) };
+  }));
 
   const items: MenuItem[] = [
     {
       id: 'cut',
-      label: '剪切',
+      label: () => t().cut,
       keyboardShortcut: 'meta+X',
       visible: () => !mf.selectionIsCollapsed,
       onMenuSelect: () => mf.executeCommand('cutToClipboard'),
     },
-    { id: 'copy-latex', label: '复制 LaTeX', keyboardShortcut: 'meta+C', onMenuSelect: () => void copy('latex-without-placeholders') },
-    { id: 'copy-mathml', label: '复制 MathML', onMenuSelect: () => void copy('math-ml') },
-    { id: 'paste', label: '粘贴', keyboardShortcut: 'meta+V', onMenuSelect: () => mf.executeCommand('pasteFromClipboard') },
-    { id: 'select-all', label: '全选', keyboardShortcut: 'meta+A', onMenuSelect: () => mf.executeCommand('selectAll') },
+    { id: 'copy-latex', label: () => t().copyLatex, keyboardShortcut: 'meta+C', onMenuSelect: () => void copy('latex-without-placeholders') },
+    { id: 'copy-mathml', label: () => t().copyMathml, onMenuSelect: () => void copy('math-ml') },
+    { id: 'paste', label: () => t().paste, keyboardShortcut: 'meta+V', onMenuSelect: () => mf.executeCommand('pasteFromClipboard') },
+    { id: 'select-all', label: () => t().selectAll, keyboardShortcut: 'meta+A', onMenuSelect: () => mf.executeCommand('selectAll') },
     { type: 'divider' },
-    ...(fontItems.length ? [{ id: 'fonts', label: '字体', visible: () => mf.mode === 'math', submenu: fontItems } as MenuItem] : []),
-    ...reuse('color', '文字颜色'),
-    ...reuse('background-color', '背景色'),
+    ...(fontItems.length ? [{ id: 'fonts', label: () => t().font, visible: () => mf.mode === 'math', submenu: fontItems } as MenuItem] : []),
+    ...reuse('color', () => t().color),
+    ...reuse('background-color', () => t().background),
     {
       id: 'new-line',
-      label: '换行',
+      label: () => t().newLine,
       keyboardShortcut: 'shift+[Return]',
       visible: () => mf.mode === 'math',
       onMenuSelect: () => {
@@ -90,19 +100,21 @@ export function setupContextMenu(mf: MathfieldElement, entries: Entry[]): Format
     },
     {
       id: 'to-text',
-      label: '切换到文本输入',
-      keyboardShortcut: 'shift+[Quote]',
+      label: () => t().toText,
+      keyboardShortcut: '"', // shown only; MathLive would print Shift+[QUOTE]
       visible: () => mf.mode === 'math',
-      onMenuSelect: () => mf.executeCommand(['switchMode', 'text']),
+      onMenuSelect: () => toggleTextMode(mf), // with a selection: converts it
     },
     {
       id: 'to-math',
-      label: '切换回公式输入',
-      keyboardShortcut: 'shift+[Quote]',
+      label: () => t().toMath,
+      keyboardShortcut: '"', // shown only; MathLive would print Shift+[QUOTE]
       visible: () => mf.mode === 'text',
-      onMenuSelect: () => mf.executeCommand(['switchMode', 'math']),
+      onMenuSelect: () => toggleTextMode(mf),
     },
-    ...(defaults.some(i => 'id' in i && i.id === 'insert-matrix') ? [{ type: 'divider' } as const, ...reuse('insert-matrix', '插入矩阵')] : []),
+    { type: 'divider' },
+    // The same kinds and size grid as typing 矩阵 / matrix, instead of MathLive's own 5 × 5 picker.
+    { id: 'insert-matrix', label: () => t().insertMatrix, visible: () => mf.mode === 'math', onMenuSelect: () => openSet('g:matrix') },
   ];
   mf.menuItems = items;
   const swatches = (id: string) => {

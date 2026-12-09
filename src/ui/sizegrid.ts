@@ -98,9 +98,26 @@ export function gridHtml(pick: [number, number], current?: [number, number], kin
   return `<div class="sg" style="grid-template-columns: repeat(${GRID}, 1fr)">${cells}</div>`;
 }
 
-export function cellAt(target: EventTarget | null): [number, number] | null {
-  const el = (target as Element | null)?.closest?.<HTMLElement>('.sg i');
-  return el ? [Number(el.dataset.r), Number(el.dataset.c)] : null;
+/**
+ * The cell under the pointer: the one hit, or the nearest one when the pointer is between cells (the columns
+ * stretch with the panel, so there are gaps a click can land in).
+ */
+export function cellAt(e: MouseEvent): [number, number] | null {
+  const target = e.target as Element | null;
+  const size = (el: HTMLElement): [number, number] => [Number(el.dataset.r), Number(el.dataset.c)];
+  const hit = target?.closest?.<HTMLElement>('.sg i');
+  if (hit) return size(hit);
+  const grid = target?.closest?.('.sg');
+  if (!grid) return null;
+  let best: HTMLElement | null = null;
+  let dist = Infinity;
+  for (const el of grid.querySelectorAll<HTMLElement>('i')) {
+    const r = el.getBoundingClientRect();
+    const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right);
+    const dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
+    if (dx * dx + dy * dy < dist) [best, dist] = [el, dx * dx + dy * dy];
+  }
+  return best ? size(best) : null;
 }
 
 export const sizeLabel = (r: number, c: number | null): string => esc(`${r} × ${c ?? '?'}`);

@@ -4,6 +4,7 @@
 import type { MathfieldElement } from 'mathlive';
 import { linesLatex, MULTILINE, type Alignment } from '../core/align.ts';
 import { esc, md } from './html.ts';
+import { t } from './i18n.ts';
 import { addLine } from './lines.ts';
 import { arrayRange, arrayRect, arraysIn, caretArray, caretToCell, cellLatex, shapeOf, type ArrayAtom } from './mlinternal.ts';
 import { cellAt, gridHtml, sizeLabel } from './sizegrid.ts';
@@ -24,11 +25,7 @@ interface Action {
   align?: Alignment;
 }
 
-const ALIGNMENTS: [Alignment, string][] = [
-  ['relation', '按关系符对齐'],
-  ['left', '左对齐'],
-  ['center', '居中'],
-];
+const ALIGNMENTS: Alignment[] = ['relation', 'left', 'center'];
 
 /** How a multi-line block is laid out now. */
 function alignmentOf(mf: MathfieldElement, a: ArrayAtom): Alignment {
@@ -37,12 +34,7 @@ function alignmentOf(mf: MathfieldElement, a: ArrayAtom): Alignment {
   return Array.from({ length: rows }, (_, r) => cellLatex(mf, a, r, 0).trim()).every(c => !c) ? 'left' : 'relation';
 }
 
-const DOTS: [latex: string, name: string][] = [
-  ['\\cdots', '横向省略号'],
-  ['\\vdots', '竖向省略号'],
-  ['\\ddots', '斜向省略号'],
-  ['\\ldots', '底部省略号'],
-];
+const DOTS = ['\\cdots', '\\vdots', '\\ddots', '\\ldots'];
 
 const BRACKETS: [env: string, preview: string][] = [
   ['pmatrix', '\\begin{pmatrix}\\,\\end{pmatrix}'],
@@ -76,7 +68,8 @@ export class MatrixTools {
     this.mf = mf;
     this.btn = document.createElement('button');
     this.btn.className = 'mx-btn';
-    this.btn.title = '矩阵设置（Shift+F10）';
+    this.btn.title = t().matrixButton;
+    this.btn.dataset.i18nAttr = 'title:matrixButton';
     this.btn.hidden = true;
     this.btn.innerHTML =
       '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 2h12v12H2zM2 6.5h12M2 10h12M6.5 2v12M10 2v12" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
@@ -90,7 +83,9 @@ export class MatrixTools {
   private bind(): void {
     const mf = this.mf;
     for (const el of [this.btn, this.menu]) el.addEventListener('mousedown', e => e.preventDefault()); // keep focus in the field
-    this.btn.addEventListener('mouseenter', () => this.show(false));
+    // Hovering opens the menu, for a mouse only: a tap also reports the pointer entering, and its click would then
+    // close the menu it just opened.
+    this.btn.addEventListener('pointerenter', e => e.pointerType === 'mouse' && this.show(false));
     this.btn.addEventListener('click', () => (this.open ? this.hide() : this.show(false)));
 
     document.addEventListener('mousemove', e => this.onPointer(e.clientX, e.clientY), { passive: true });
@@ -105,13 +100,13 @@ export class MatrixTools {
 
     this.menu.addEventListener('click', e => {
       const t = e.target as Element;
-      const size = cellAt(t);
+      const size = cellAt(e);
       if (size && this.target) return this.resize(this.target, size[0], size[1]);
       const i = t.closest<HTMLElement>('[data-a]')?.dataset.a;
       if (i !== undefined) this.run(Number(i));
     });
     this.menu.addEventListener('mousemove', e => {
-      const size = cellAt(e.target);
+      const size = cellAt(e);
       if (String(size) !== String(this.pick)) {
         this.pick = size;
         this.paint();
@@ -249,23 +244,23 @@ export class MatrixTools {
     const cmd = (c: Command) => () => this.mf.executeCommand(c);
     const multi = MULTILINE.test(a.environmentName);
     const all: Action[] = [
-      { label: '在上方插入一行', keys: 'Shift+Alt+Enter', run: () => addLine(this.mf, a, 'before') },
-      { label: '在下方插入一行', keys: 'Shift+Enter', run: () => addLine(this.mf, a, 'after') },
-      { label: '在左侧插入一列', keys: 'Shift+Ctrl+,', run: cmd('addColumnBefore'), columns: true },
-      { label: '在右侧插入一列', keys: 'Ctrl+,', run: cmd('addColumnAfter'), columns: true },
-      { label: '删除所在行', run: cmd('removeRow') },
-      { label: '删除所在列', run: cmd('removeColumn'), columns: true },
-      ...DOTS.map(([latex, name]) => ({
-        label: name,
+      { label: t().rowAbove, keys: 'Shift+Alt+Enter', run: () => addLine(this.mf, a, 'before') },
+      { label: t().rowBelow, keys: 'Shift+Enter', run: () => addLine(this.mf, a, 'after') },
+      { label: t().colLeft, keys: 'Shift+Ctrl+,', run: cmd('addColumnBefore'), columns: true },
+      { label: t().colRight, keys: 'Ctrl+,', run: cmd('addColumnAfter'), columns: true },
+      { label: t().deleteRow, run: cmd('removeRow') },
+      { label: t().deleteColumn, run: cmd('removeColumn'), columns: true },
+      ...DOTS.map(latex => ({
+        label: t().dots[latex],
         dots: latex,
-        run: () => this.mf.insert(latex, { format: 'latex', selectionMode: 'after' }),
+        run: () => this.mf.insert(latex, { format: 'latex', mode: 'math', selectionMode: 'after' }),
       })),
       ...BRACKETS.map(([env]) => ({
         label: env,
         bracket: env,
         run: () => this.mf.executeCommand(['setEnvironment', env as 'pmatrix']),
       })),
-      ...ALIGNMENTS.map(([mode, label]) => ({ label, align: mode, run: () => this.realign(a, mode) })),
+      ...ALIGNMENTS.map(mode => ({ label: t().alignments[mode], align: mode, run: () => this.realign(a, mode) })),
     ];
     this.actions = all.filter(
       x =>
@@ -302,12 +297,12 @@ export class MatrixTools {
       .join('');
     const pick = this.pick ?? [rows, cols];
     this.menu.innerHTML = `
-      <div class="mx-head">${multi ? `多行公式 · ${esc(a.environmentName)} · ${rows} 行` : `矩阵 · ${esc(a.environmentName)} · ${sizeLabel(rows, cols)}`}</div>
+      <div class="mx-head">${multi ? esc(t().multiHead(a.environmentName, rows)) : t().matrixHead(esc(a.environmentName), sizeLabel(rows, cols))}</div>
       ${this.actions.map((x, i) => (x.bracket || x.dots || x.align ? '' : item(x, i))).join('')}
-      ${dots ? `<div class="mx-sec">省略号 <span>${inCell ? '插入到光标所在格' : '先把光标放进要填的格子'}</span></div><div class="mx-brs">${dots}</div>` : ''}
-      ${aligns ? `<div class="mx-sec">对齐方式</div><div class="mx-brs">${aligns}</div>` : ''}
-      ${brackets ? `<div class="mx-sec">括号</div><div class="mx-brs">${brackets}</div>` : ''}
-      ${hasColumns(a) && !multi ? `<div class="mx-sec">尺寸 <span>${this.pick ? `改为 ${sizeLabel(pick[0], pick[1])}` : '点格子调整'}</span></div>${gridHtml(pick, [rows, cols])}` : ''}`;
+      ${dots ? `<div class="mx-sec">${esc(t().dotsSection)} <span>${esc(inCell ? t().dotsInCell : t().dotsNoCell)}</span></div><div class="mx-brs">${dots}</div>` : ''}
+      ${aligns ? `<div class="mx-sec">${esc(t().alignSection)}</div><div class="mx-brs">${aligns}</div>` : ''}
+      ${brackets ? `<div class="mx-sec">${esc(t().bracketSection)}</div><div class="mx-brs">${brackets}</div>` : ''}
+      ${hasColumns(a) && !multi ? `<div class="mx-sec">${esc(t().sizeSection)} <span>${this.pick ? t().resizeTo(sizeLabel(pick[0], pick[1])) : esc(t().clickToResize)}</span></div>${gridHtml(pick, [rows, cols])}` : ''}`;
     this.place();
   }
 
@@ -335,7 +330,9 @@ export class MatrixTools {
     const range = arrayRange(this.mf, a);
     if (!range) return;
     this.mf.selection = { ranges: [range] };
-    this.mf.insert(linesLatex(lines, mode), { format: 'latex', selectionMode: 'after' });
+    // Math mode spelled out (here and in every insert of ours): the caret may have been sitting in a \text{}, at
+    // the end of the last cell, and an insert in text mode would put the LaTeX in as literal text.
+    this.mf.insert(linesLatex(lines, mode), { format: 'latex', mode: 'math', selectionMode: 'after' });
     const end = this.mf.position;
     this.target = arraysIn(this.mf).find(x => arrayRange(this.mf, x)?.[1] === end) ?? null;
   }

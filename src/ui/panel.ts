@@ -1,14 +1,13 @@
 import type { MathfieldElement } from 'mathlive';
-import { pages, RAW_ID, type Candidate } from '../core/candidates.ts';
+import { LIST_DEFAULTS, pages, RAW_ID, type Candidate } from '../core/candidates.ts';
 import { fillPreview, rawLatex, selectionContent, showCode, templateFor } from '../core/template.ts';
 import type { Entry } from '../core/types.ts';
 import type { Freq } from './freq.ts';
 import { esc, md } from './html.ts';
+import { nameOf, t, translate } from './i18n.ts';
 import { cellAt, GRID, gridHtml, lastSize, shapeOf, type Shape } from './sizegrid.ts';
 
 export { esc, md };
-
-const nameOf = (e: Entry): string => e.names['zh-Hans'] ?? e.names.en ?? e.id;
 
 /** Short code shown in a row: environments as "pmatrix 2×2", the full template in the tooltip. */
 function codeLabel(tpl: string): string {
@@ -19,6 +18,10 @@ function codeLabel(tpl: string): string {
   return `${m[1]} ${rows.length}×${cols}`;
 }
 const isTall = (tpl: string) => /\\\\|\\begin\{/.test(tpl);
+
+/** A list row's usual height, and the popup's own parts around the list (head, page bars), in px: estimates. */
+const ROW = 50;
+const CHROME = 100;
 
 /** An open option-set submenu: which page row it belongs to, its entries, and the highlighted one. */
 interface Sub {
@@ -53,6 +56,21 @@ export class FuzzyInput {
   private sub: Sub | null = null;
   private grid: Grid | null = null;
   private busy = false;
+  /** An option set's list open on its own, without typed letters (the right-click menu's Insert matrix). */
+  private solo = false;
+  /**
+   * The text the popup just took, and from which event. Some mobile keyboards (WeChat's, even in English) send
+   * one keystroke twice, as a keydown and again as text, or let the text through to the field although it was
+   * cancelled; within a moment, the same text again belongs to the same keystroke and is dropped.
+   */
+  private took: { text: string; from: 'keydown' | 'text'; at: number } | null = null;
+  /** Where the pointer last was, and when and where each side panel last appeared (see settled). */
+  private pointer = { x: -1, y: -1 };
+  private shown = new Map<HTMLElement, { at: number; x: number; y: number }>();
+  private tookAgain(text: string, from?: 'keydown'): boolean {
+    const t = this.took;
+    return !!t && t.text === text && (!from || t.from === from) && performance.now() - t.at < 150;
+  }
   private pop: HTMLDivElement;
   private bufEl: HTMLElement;
   private selNote: HTMLElement;
@@ -63,22 +81,21 @@ export class FuzzyInput {
   private subList: HTMLOListElement;
   private gridEl: HTMLDivElement;
   private mf: MathfieldElement;
-  private entries: Entry[];
-  private byId: Map<string, Entry>;
+  private all: Entry[] = [];
+  private byId = new Map<string, Entry>();
   private freq: Freq;
   private onPick: () => void;
 
   constructor(mf: MathfieldElement, entries: Entry[], freq: Freq, onPick: () => void = () => {}) {
     this.mf = mf;
     this.entries = entries;
-    this.byId = new Map(entries.map(e => [e.id, e]));
     this.freq = freq;
     this.onPick = onPick;
     this.pop = document.createElement('div');
     this.pop.className = 'pop';
     this.pop.hidden = true;
     this.pop.innerHTML = `
-      <div class="pop-head"><span class="buf"></span><span class="pop-hint">空格/数字 选择 · 回车 原样 · ↑↓ · Esc</span></div>
+      <div class="pop-head"><span class="buf"></span><span class="pop-hint" data-i18n="popHint"></span></div>
       <div class="sel-note"></div>
       <button class="page-bar" data-p="-1"></button>
       <ol></ol>
@@ -90,6 +107,7 @@ export class FuzzyInput {
     this.gridEl = document.createElement('div');
     this.gridEl.className = 'pop gridpop';
     this.gridEl.hidden = true;
+    translate(this.pop);
     document.body.append(this.pop, this.subEl, this.gridEl);
     this.bufEl = this.pop.querySelector('.buf')!;
     this.selNote = this.pop.querySelector('.sel-note')!;
@@ -97,6 +115,15 @@ export class FuzzyInput {
     this.list = this.pop.querySelector('ol')!;
     this.subList = this.subEl.querySelector('ol')!;
     this.bind();
+  }
+
+  /** Entries the popup searches (main.ts swaps in the set for the chosen dictionary languages). */
+  get entries(): Entry[] {
+    return this.all;
+  }
+  set entries(list: Entry[]) {
+    this.all = list;
+    this.byId = new Map(list.map(e => [e.id, e]));
   }
 
   set showScores(on: boolean) {
@@ -113,12 +140,29 @@ export class FuzzyInput {
   }
   private on = true;
 
-  /** Open the popup with some text already typed (used by the demo chips). */
+  /** Open the popup with some text already typed (used by the demo chips, which turn the popup on first). */
   startWith(text: string): void {
-    this.on = true;
     this.mf.focus();
     this.buf = text;
     this.refresh();
+  }
+
+  /**
+   * Open an option set's list on its own at the caret, as if picked in the popup: the right-click menu's
+   * Insert matrix shows the same kinds and size grid as typing 矩阵 / matrix.
+   */
+  openSet(id: string): void {
+    const set = this.byId.get(id);
+    if (!set?.children) return;
+    if (this.buf) this.commitRaw(true, false);
+    this.close();
+    this.mf.focus();
+    this.solo = true;
+    const items = this.kids(set);
+    this.sub = { row: -1, items, hi: 0 };
+    // The usual first pick (a plain matrix) shows its size grid right away.
+    if (items[0] && shapeOf(items[0].latex)) this.openGrid(items[0], () => this.subList.querySelector('[data-i="0"]'));
+    else this.paint();
   }
 
   private get items(): Candidate[] {
@@ -131,7 +175,15 @@ export class FuzzyInput {
 
   private refresh(): void {
     if (!this.buf) return this.close();
-    this.pages = pages(this.entries, this.buf, { bonus: this.freq.bonus });
+    // As many rows per page as fit on screen (the first page also has the raw-input row).
+    const rows = Math.max(3, Math.min(LIST_DEFAULTS.max + 1, Math.floor((this.room() - CHROME) / ROW)));
+    const { min, max, pageSize } = LIST_DEFAULTS;
+    this.pages = pages(this.entries, this.buf, {
+      bonus: this.freq.bonus,
+      min: Math.min(min, rows - 1),
+      max: Math.min(max, rows - 1),
+      pageSize: Math.min(pageSize, rows),
+    });
     this.page = 0;
     this.hi = 0;
     this.sub = null;
@@ -158,16 +210,24 @@ export class FuzzyInput {
   // ───────── painting ─────────
 
   private paint(): void {
+    if (this.solo) {
+      this.pop.hidden = true;
+      this.paintSub();
+      this.paintGrid();
+      return;
+    }
     const sel = this.selectionLatex();
     this.bufEl.textContent = this.buf;
-    this.selNote.innerHTML = sel ? '作用于框选：' + md(sel) : '';
+    this.selNote.innerHTML = sel ? esc(t().onSelection) + md(sel) : '';
     const n = this.pages.length;
     this.upBar.hidden = this.downBar.hidden = n < 2;
     this.upBar.disabled = this.page === 0;
     this.downBar.disabled = this.page === n - 1;
-    this.upBar.textContent = `▲ 上一页`;
-    this.downBar.textContent = `▼ 下一页 · ${this.page + 1}/${n}`;
+    this.upBar.textContent = t().prevPage;
+    this.downBar.textContent = t().nextPage(this.page + 1, n);
     this.list.innerHTML = this.items.map((it, i) => this.row(it, i, sel)).join('');
+    this.pop.hidden = false;
+    this.fit();
     this.list.querySelector('.on')?.scrollIntoView({ block: 'nearest' });
     this.place();
     this.paintSub(sel);
@@ -180,7 +240,7 @@ export class FuzzyInput {
     if (it.raw) {
       const sc = Number.isFinite(it.score) ? it.score.toFixed(0) : '';
       return `<li class="${cls} raw" data-i="${i}">${n}<span class="pv">${md(rawLatex(this.buf))}</span>
-        <span class="meta"><b>原样输入</b></span><code class="badge">⏎ 回车</code><span class="sc">${sc}</span></li>`;
+        <span class="meta"><b>${esc(t().asTyped)}</b></span><code class="badge">${esc(t().enterKey)}</code><span class="sc">${sc}</span></li>`;
     }
     const e = it.entry;
     const sc = `<span class="sc">${it.base.toFixed(0)}+${(it.score - it.base).toFixed(0)}</span>`;
@@ -195,7 +255,7 @@ export class FuzzyInput {
         <code class="opens-code"><span class="chev">›</span></code>${sc}</li>`;
     }
     const tpl = templateFor(e.latex, sel);
-    const pkg = !e.pkg ? '' : e.pkg === 'mathlive' ? ' · 非标准 LaTeX' : ` · ${e.pkg}`;
+    const pkg = !e.pkg ? '' : e.pkg === 'mathlive' ? ` · ${t().nonStandard}` : ` · ${e.pkg}`;
     const shape = shapeOf(e.latex);
     const grid = shape ? ' opens' : '';
     return `<li class="${cls}${grid}${this.grid?.entry === e && !this.sub ? ' open' : ''}" data-i="${i}">${n}
@@ -218,9 +278,13 @@ export class FuzzyInput {
           <span class="meta"><b>${esc(nameOf(e))}${grid ? ' ›' : ''}</b></span></li>`;
       })
       .join('');
+    if (this.subEl.hidden) this.appeared(this.subEl);
     this.subEl.hidden = false;
-    const row = this.list.querySelector(`[data-i="${this.sub.row}"]`)?.getBoundingClientRect();
-    this.beside(this.subEl, this.pop.getBoundingClientRect(), row?.top);
+    if (this.solo) this.below(this.subEl);
+    else {
+      const row = this.list.querySelector(`[data-i="${this.sub.row}"]`)?.getBoundingClientRect();
+      this.beside(this.subEl, this.pop.getBoundingClientRect(), row?.top);
+    }
     this.subList.querySelector('.on')?.scrollIntoView({ block: 'nearest' });
   }
 
@@ -230,14 +294,29 @@ export class FuzzyInput {
       this.gridEl.hidden = true;
       return;
     }
-    const digits = { grid: '行数、列数', row: '列数', col: '行数', square: '阶数' }[g.shape.kind];
+    const digits = t().gridDigits[g.shape.kind];
     this.gridEl.innerHTML = `
       <div class="grid-head"><b>${esc(nameOf(g.entry))}</b><span>${g.shape.size(g.rowsTyped ?? g.r, g.rowsTyped ? null : g.c)}</span></div>
       ${gridHtml([g.r, g.c], undefined, g.shape.kind)}
-      <div class="grid-hint">方向键调整 · 空格插入 · 数字：${digits} · Esc 返回</div>`;
+      <div class="grid-hint">${esc(t().gridHint(digits))}</div>`;
+    if (this.gridEl.hidden) this.appeared(this.gridEl);
     this.gridEl.hidden = false;
     const panel = (this.sub ? this.subEl : this.pop).getBoundingClientRect();
     this.beside(this.gridEl, panel, g.anchor()?.getBoundingClientRect().top);
+  }
+
+  private appeared(el: HTMLElement): void {
+    this.shown.set(el, { at: performance.now(), ...this.pointer });
+  }
+
+  /**
+   * Whether the pointer may act on a side panel: not while it is still where it was when the panel appeared under it
+   * (a tap whose click lands on the submenu it opened, a narrow window where the submenu covers the list). Once it
+   * moves, or a press comes a moment later, it does.
+   */
+  private settled(el: HTMLElement, e: MouseEvent): boolean {
+    const s = this.shown.get(el);
+    return !s || Math.hypot(e.clientX - s.x, e.clientY - s.y) > 6 || performance.now() - s.at > 500;
   }
 
   /** Put a side panel next to `of`, on whichever side has room, level with `top`. */
@@ -250,7 +329,38 @@ export class FuzzyInput {
     el.style.top = `${Math.max(8, Math.min(top - 5, innerHeight - h - 8))}px`;
   }
 
+  /** The room for the popup on screen: above or below the field, whichever is larger (phones: above the keyboard). */
+  private room(): number {
+    const vv = window.visualViewport;
+    const top = vv?.offsetTop ?? 0;
+    const bottom = top + (vv?.height ?? innerHeight);
+    const fr = this.mf.getBoundingClientRect();
+    return Math.max(bottom - fr.bottom, fr.top - top) - 20;
+  }
+
+  /**
+   * Keep the page within the room: the list gets what the popup's other parts leave, and while the page is still
+   * taller than that, its tall previews (matrices, column vectors) shrink, down to a readable size.
+   */
+  private fit(): void {
+    this.list.style.maxHeight = '';
+    const chrome = this.pop.offsetHeight - this.list.offsetHeight;
+    this.list.style.maxHeight = `${Math.max(3 * ROW, this.room() - chrome)}px`;
+    for (let pass = 0; pass < 5 && this.list.scrollHeight > this.list.clientHeight + 1; pass++) {
+      const tall = [...this.list.querySelectorAll<HTMLElement>('.pv')].filter(p => p.offsetHeight > 36);
+      const shrinkable = tall.filter(p => parseFloat(getComputedStyle(p).fontSize) > 9);
+      if (!shrinkable.length) break;
+      for (const p of shrinkable) p.style.fontSize = `${Math.max(9, parseFloat(getComputedStyle(p).fontSize) * 0.8)}px`;
+    }
+  }
+
   private place(): void {
+    this.pop.hidden = false;
+    this.below(this.pop);
+  }
+
+  /** Put a panel under the field (over it when there is no room below), starting at the caret. */
+  private below(el: HTMLElement): void {
     const sr = this.mf.shadowRoot;
     const fr = this.mf.getBoundingClientRect();
     let left: number | undefined = sr?.querySelector('.ML__caret, .ML__text-caret, .ML__latex-caret')?.getBoundingClientRect().left;
@@ -258,14 +368,13 @@ export class FuzzyInput {
       const sel = [...(sr?.querySelectorAll('.ML__selected') ?? [])].map(e => e.getBoundingClientRect()).filter(b => b.width);
       if (sel.length) left = Math.min(...sel.map(b => b.left));
     }
-    this.pop.hidden = false;
-    const pw = this.pop.offsetWidth;
-    const ph = this.pop.offsetHeight;
+    const pw = el.offsetWidth;
+    const ph = el.offsetHeight;
     const x = Math.max(8, Math.min((left ?? fr.left) - 16, innerWidth - pw - 8));
     let y = fr.bottom + 6;
     if (y + ph > innerHeight - 8 && fr.top - ph - 6 > 8) y = fr.top - ph - 6;
-    this.pop.style.left = `${x}px`;
-    this.pop.style.top = `${y}px`;
+    el.style.left = `${x}px`;
+    el.style.top = `${y}px`;
   }
 
   private close(): void {
@@ -273,6 +382,7 @@ export class FuzzyInput {
     this.pages = [];
     this.sub = null;
     this.grid = null;
+    this.solo = false;
     this.pop.hidden = this.subEl.hidden = this.gridEl.hidden = true;
   }
 
@@ -353,6 +463,7 @@ export class FuzzyInput {
   private back(): void {
     if (this.grid) this.grid = null;
     else if (this.sub) this.sub = null;
+    if (this.solo && !this.sub) return this.close();
     this.paint();
   }
 
@@ -368,17 +479,17 @@ export class FuzzyInput {
    * only flushed (click elsewhere, focus lost), not chosen. `latex` overrides the entry's template.
    */
   private commit(target: Entry | null, refocus = true, learn = true, latex?: string): void {
-    if (!this.buf) return this.close();
+    if (!this.buf && !this.solo) return this.close();
     const sel = this.selectionLatex();
     this.busy = true;
     try {
       const tpl = latex ?? (target ? templateFor(target.latex, sel) : rawLatex(this.buf));
-      this.mf.insert(tpl, { format: 'latex', selectionMode: 'placeholder' });
+      this.mf.insert(tpl, { format: 'latex', mode: 'math', selectionMode: 'placeholder' });
     } finally {
       this.busy = false;
     }
     // A lone letter always lists raw input first, so committing it as typed teaches nothing.
-    if (learn && !(!target && [...this.buf].length === 1)) this.freq.bump(this.buf, target ? target.id : RAW_ID);
+    if (learn && this.buf && !(!target && [...this.buf].length === 1)) this.freq.bump(this.buf, target ? target.id : RAW_ID);
     this.close();
     if (refocus) this.mf.focus();
     this.onPick();
@@ -480,7 +591,13 @@ export class FuzzyInput {
     mf.addEventListener(
       'keydown',
       e => {
-        if (e.isComposing || e.key === 'Process' || !this.on) return;
+        if (e.isComposing || e.key === 'Process') return;
+        if (this.solo) {
+          if (this.grid && this.gridKey(e, stop)) return;
+          if (this.sub && this.subKey(e, stop)) return;
+          this.close(); // anything else: the list goes away and the key does its usual thing
+        }
+        if (!this.on) return;
         if (mf.mode !== 'math') {
           if (this.buf) this.commitRaw(true, false);
           return; // text mode and \ source mode keep MathLive's own behaviour
@@ -488,7 +605,9 @@ export class FuzzyInput {
         const plain = !e.ctrlKey && !e.metaKey && !e.altKey;
         if (plain && e.key.length === 1 && /[a-zA-Z]/.test(e.key)) {
           stop(e);
-          this.buf += e.shiftKey ? e.key.toUpperCase() : e.key; // some synthetic events report shift+r as "r"
+          const ch = e.shiftKey ? e.key.toUpperCase() : e.key; // some synthetic events report shift+r as "r"
+          this.buf += ch;
+          this.took = { text: ch, from: 'keydown', at: performance.now() };
           this.refresh();
           return;
         }
@@ -573,7 +692,9 @@ export class FuzzyInput {
         if (e.inputType !== 'insertText' || !e.data) return;
         if (/^([a-zA-Z]|[㐀-鿿])+$/.test(e.data)) {
           stop(e);
+          if (this.tookAgain(e.data, 'keydown')) return; // the keydown already brought it
           this.buf += e.data;
+          this.took = { text: e.data, from: 'text', at: performance.now() };
           this.refresh();
         } else if (this.buf) {
           this.commitRaw();
@@ -582,16 +703,40 @@ export class FuzzyInput {
       { capture: true },
     );
 
-    mf.addEventListener('pointerdown', () => this.buf && this.commitRaw(true, false), { capture: true });
-    mf.addEventListener('blur', () => this.buf && this.commitRaw(false, false));
-    addEventListener('resize', () => this.buf && this.paint());
-    addEventListener('scroll', () => this.buf && this.paint(), { passive: true });
+    // Text that reached the field although its beforeinput was cancelled: the popup already has it.
+    mf.addEventListener(
+      'input',
+      e => {
+        const ie = e as InputEvent;
+        if (e.composedPath()[0] === mf) return; // MathLive's report of its own edit (an insert of ours)
+        if (ie.inputType !== 'insertText' || !ie.data || !this.tookAgain(ie.data)) return;
+        e.stopImmediatePropagation(); // before MathLive's own handler puts it in the formula
+        const sink = mf.shadowRoot?.querySelector('[part=keyboard-sink]');
+        if (sink) sink.textContent = '';
+        this.took = null;
+      },
+      { capture: true },
+    );
+
+    const leave = (refocus: boolean) => (this.buf ? this.commitRaw(refocus, false) : this.solo && this.close());
+    mf.addEventListener('pointerdown', () => leave(true), { capture: true });
+    mf.addEventListener('blur', () => leave(false));
+    addEventListener('resize', () => (this.buf || this.solo) && this.paint());
+    addEventListener('scroll', () => (this.buf || this.solo) && this.paint(), { passive: true });
 
     for (const el of [this.pop, this.subEl, this.gridEl]) el.addEventListener('mousedown', e => e.preventDefault()); // keep focus in the field
     for (const bar of [this.upBar, this.downBar]) bar.addEventListener('click', () => this.turn(Number(bar.dataset.p)));
 
+    const track = (e: PointerEvent) => (this.pointer = { x: e.clientX, y: e.clientY });
+    addEventListener('pointermove', track, { capture: true, passive: true });
+    addEventListener('pointerdown', track, { capture: true, passive: true });
+    // Hover is a mouse thing: after a tap the browser also reports a mouse move at the same spot, which would open
+    // whatever just appeared under the finger.
+    const mouse = (e: PointerEvent) => e.pointerType === 'mouse';
+
     // Hovering a set or a plain matrix opens its submenu / size grid; hovering another row closes it.
-    this.list.addEventListener('mousemove', e => {
+    this.list.addEventListener('pointermove', e => {
+      if (!mouse(e)) return;
       const li = (e.target as Element).closest<HTMLElement>('.cand');
       if (!li) return;
       const i = Number(li.dataset.i);
@@ -609,9 +754,9 @@ export class FuzzyInput {
       const li = (e.target as Element).closest<HTMLElement>('.cand');
       if (li) this.activate(Number(li.dataset.i));
     });
-    this.subList.addEventListener('mousemove', e => {
+    this.subList.addEventListener('pointermove', e => {
       const li = (e.target as Element).closest<HTMLElement>('.cand');
-      if (!li || !this.sub) return;
+      if (!li || !this.sub || !mouse(e) || !this.settled(this.subEl, e)) return;
       const k = Number(li.dataset.i);
       const kid = this.sub.items[k];
       if (shapeOf(kid.latex)) return this.openGrid(kid, () => this.subList.querySelector(`[data-i="${k}"]`));
@@ -624,10 +769,11 @@ export class FuzzyInput {
     });
     this.subList.addEventListener('click', e => {
       const li = (e.target as Element).closest<HTMLElement>('.cand');
-      if (li) this.activateChild(Number(li.dataset.i));
+      if (li && this.settled(this.subEl, e)) this.activateChild(Number(li.dataset.i));
     });
-    this.gridEl.addEventListener('mousemove', e => {
-      const at = cellAt(e.target);
+    this.gridEl.addEventListener('pointermove', e => {
+      if (!mouse(e) || !this.settled(this.gridEl, e)) return;
+      const at = cellAt(e);
       const fit = at && this.grid?.shape.fit(...at);
       if (fit && this.grid && (fit[0] !== this.grid.r || fit[1] !== this.grid.c)) {
         [this.grid.r, this.grid.c] = fit;
@@ -636,8 +782,8 @@ export class FuzzyInput {
       }
     });
     this.gridEl.addEventListener('click', e => {
-      const at = cellAt(e.target);
-      if (at && this.grid) this.insertGrid(at[0], at[1]);
+      const at = cellAt(e);
+      if (at && this.grid && this.settled(this.gridEl, e)) this.insertGrid(at[0], at[1]);
     });
   }
 }

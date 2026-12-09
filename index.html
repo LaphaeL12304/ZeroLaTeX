@@ -3,69 +3,245 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>模糊公式输入</title>
+<title>ZeroLaTeX</title>
+<meta name="description" content="用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。">
+<script>
+  // Theme and interface language before the first paint (src/ui/i18n.ts and main.ts take over from here).
+  (() => {
+    const root = document.documentElement;
+    let lang = null;
+    try {
+      const theme = localStorage.getItem('zerolatex-theme');
+      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+      lang = localStorage.getItem('zerolatex-lang');
+    } catch {}
+    if (lang !== 'zh' && lang !== 'en') lang = /^zh\b/i.test(navigator.language) ? 'zh' : 'en';
+    root.lang = lang === 'en' ? 'en' : 'zh-CN';
+  })();
+</script>
 </head>
 <body>
-<main>
-  <h1>模糊公式输入</h1>
-  <p class="lead">
-    在公式框里直接打英文、拼音或中文，弹出候选后按 <kbd>空格</kbd> 或行号选择，<kbd>回车</kbd> 原样输入，
-    <kbd>↑</kbd><kbd>↓</kbd> 切换（到头会翻页），<kbd>PgUp</kbd><kbd>PgDn</kbd> 翻页，<kbd>Esc</kbd> 取消。
-    带 › 的是选项集或矩阵：选中后展开，再选一次才插入。打 <kbd>Tab</kbd><kbd>+</kbd><kbd>^</kbd> 等其他键时，已打的字母原样进入公式，这个键照常生效。
-  </p>
-
-  <div id="mfSlot"></div>
-
-  <div class="row">
-    <span class="label">点一下试试：</span>
-    <button class="chip" data-try="genhao">genhao</button>
-    <button class="chip" data-try="kaifang">kaifang</button>
-    <button class="chip" data-try="gh">gh</button>
-    <button class="chip" data-try="pf">pf</button>
-    <button class="chip" data-try="fang">fang</button>
-    <button class="chip" data-try="a">a</button>
-    <button class="chip" data-try="G">G</button>
-    <button class="chip" data-try="fen">fen</button>
-    <button class="chip" data-try="sqtr">sqtr（打错）</button>
-    <button class="chip" data-try="juzhen">juzhen</button>
-    <button class="chip" data-try="kuohao">kuohao</button>
-    <button class="chip" data-try="根号">根号</button>
+<header class="app-head">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">Z</span>
+    <span class="brand-name">ZeroLaTeX</span>
+    <span class="brand-tag" data-i18n="brandTag">用拼音或英文打出 LaTeX 公式</span>
   </div>
-  <p class="tip">
-    框选后套用：先选中一段（鼠标拖选，或 <kbd>Shift</kbd>+<kbd>←</kbd>），再打 <code>gh</code> 按空格，选中的内容会进根号；
-    打 <code>pf</code> 会给它加括号再平方。中文输入法打出的汉字也会进候选框。
-    公式上方的工具栏里有文本 / 公式切换（也可以按 <kbd>"</kbd>）、字体、文字颜色、背景色，以及候选框开关
-    （<kbd>Ctrl</kbd>+<kbd>'</kbd>；关掉后字母直接进入公式，打简单公式更快）。右键菜单里也有这些。
-    <kbd>Shift</kbd>+<kbd>Enter</kbd> 换行：多行公式按等号（关系符）对齐，下一行打 <code>=</code> 会自动对齐到上一行的等号下，
-    右上角的设置按钮里可以改成左对齐或居中；在空行（或刚开、还没填的一行）按 <kbd>Backspace</kbd> 删掉这一行。
-    插入矩阵时先选括号再选尺寸（方向键或连按两个数字）；行向量、列向量、单位矩阵按一个数字定长度或阶数，增广矩阵选行数和系数列数。
-    鼠标移到矩阵上、或光标在矩阵里时，右上角会出现矩阵设置按钮，可以加删行列、换括号、调尺寸；
-    也可以用 <kbd>Ctrl</kbd>+<kbd>Enter</kbd> 加行、<kbd>Ctrl</kbd>+<kbd>,</kbd> 加列，<kbd>Shift</kbd>+<kbd>F10</kbd> 打开这个菜单。
-    公式太长时，框底部会出现横向滚动条。
-  </p>
+  <nav class="head-actions">
+    <button type="button" id="helpBtn" class="btn ghost" data-i18n="help">使用说明</button>
+    <button type="button" id="settingsBtn" class="btn ghost icon" data-i18n-attr="aria-label:settings,title:settings" aria-label="设置" aria-haspopup="dialog" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+    </button>
+  </nav>
+  <div id="settings" class="popover" role="dialog" data-i18n-attr="aria-label:settings" aria-label="设置" hidden>
+    <div class="set-row">
+      <span class="set-label" data-i18n="language">界面语言</span>
+      <div class="seg" id="langSeg">
+        <button type="button" data-v="zh" lang="zh-CN">中文</button>
+        <button type="button" data-v="en" lang="en">English</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <span class="set-label" data-i18n="theme">外观</span>
+      <div class="seg" id="themeSeg">
+        <button type="button" data-v="light" data-i18n="themeLight">浅色</button>
+        <button type="button" data-v="dark" data-i18n="themeDark">深色</button>
+        <button type="button" data-v="system" data-i18n="themeSystem">跟随系统</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <span class="set-label" data-i18n="dictLangs">词库语言</span>
+      <div class="set-checks">
+        <label class="check"><input type="checkbox" data-dict="zh-Hans"><span data-i18n="dictZh">中文（拼音）</span></label>
+        <label class="check"><input type="checkbox" data-dict="en"><span data-i18n="dictEn">英文</span></label>
+      </div>
+    </div>
+    <p class="set-note muted" data-i18n="dictNote">LaTeX 命令名（如 sqrt、frac）不受影响，总能找到。</p>
+    <hr>
+    <label class="check"><input type="checkbox" id="showScores" autocomplete="off"><span data-i18n="showScores">候选框里显示匹配得分</span></label>
+    <div class="setting-row">
+      <span>
+        <span data-i18n-html="freq"><b>调频</b>：常选的候选会排得更靠前。</span>
+        <span id="freqInfo" class="muted"></span>
+      </span>
+      <button type="button" id="resetFreq" class="btn small" data-i18n="clear">清空</button>
+    </div>
+  </div>
+</header>
 
-  <section>
-    <h2>LaTeX 源码（可直接改，双向同步；光标在公式或源码里移动时，另一边对应的部分会高亮）</h2>
-    <textarea id="src" spellcheck="false"></textarea>
-    <div class="tools">
-      <label><input type="checkbox" id="linkSource" checked> 源码联动高亮（实验）</label>
-      <label><input type="checkbox" id="showScores"> 候选框显示得分</label>
-      <button id="resetFreq" type="button">清空调频记录</button>
-      <span id="freqInfo"></span>
+<main class="app">
+  <section class="card editor" data-i18n-attr="aria-label:formula" aria-label="公式">
+    <div id="mfSlot"></div>
+    <div class="editor-foot">
+      <div class="try">
+        <span class="muted" data-i18n="tryLabel">试试：</span>
+        <span class="try-set" data-l="zh">
+          <button class="chip" data-try="genhao">genhao</button>
+          <button class="chip" data-try="pf">pf</button>
+          <button class="chip" data-try="jifen">jifen</button>
+          <button class="chip" data-try="juzhen">juzhen</button>
+          <button class="chip" data-try="sqrt">sqrt</button>
+        </span>
+        <span class="try-set" data-l="en">
+          <button class="chip" data-try="sqrt">sqrt</button>
+          <button class="chip" data-try="frac">frac</button>
+          <button class="chip" data-try="integral">integral</button>
+          <button class="chip" data-try="matrix">matrix</button>
+          <button class="chip" data-try="sum">sum</button>
+        </span>
+      </div>
+      <div class="keys muted">
+        <span data-i18n-html="keySpace"><kbd>空格</kbd> 选候选</span>
+        <span data-i18n-html="keyEnter"><kbd>回车</kbd> 原样输入</span>
+        <span data-i18n-html="keyNewLine"><kbd>Shift</kbd>+<kbd>Enter</kbd> 换行</span>
+      </div>
     </div>
   </section>
 
-  <section>
+  <section class="card output" data-i18n-attr="aria-label:source" aria-label="LaTeX 源码">
+    <div class="card-head">
+      <h2>LaTeX</h2>
+      <label class="toggle" data-i18n-attr="title:linkTitle" title="光标在公式或源码里移动时，另一边对应的部分会高亮">
+        <input type="checkbox" id="linkSource" checked><span class="toggle-ui" aria-hidden="true"></span><span data-i18n="link">联动高亮</span>
+      </label>
+      <button type="button" id="layoutBtn" class="drop-btn" aria-haspopup="dialog" aria-expanded="false"><span data-i18n="layout">排版</span> <span class="tb-caret">▾</span></button>
+      <div id="layoutPanel" class="popover layout-pop" role="dialog" data-i18n-attr="aria-label:layout" aria-label="排版" hidden>
+        <div class="set-row">
+          <span class="set-label" data-i18n="layoutStyle">风格</span>
+          <div class="seg" id="layoutSeg">
+            <button type="button" data-v="readable" data-i18n="layoutReadable">易读</button>
+            <button type="button" data-v="compact" data-i18n="layoutCompact">紧凑</button>
+          </div>
+        </div>
+        <label class="check"><input type="checkbox" id="layoutAlign" autocomplete="off"><span data-i18n="layoutAlign">对齐各行的 &amp;</span></label>
+        <label class="check"><input type="checkbox" id="layoutSpaces" autocomplete="off"><span data-i18n="layoutSpaces">关系符两侧留空格</span></label>
+        <div class="set-row">
+          <span class="set-label" data-i18n="layoutIndent">缩进</span>
+          <div class="seg" id="indentSeg">
+            <button type="button" data-v="2">2</button>
+            <button type="button" data-v="4">4</button>
+          </div>
+        </div>
+        <p class="set-note muted" data-i18n="layoutNote">只改空白，公式不变。复制 LaTeX 时也按这里的排版。</p>
+      </div>
+      <span class="spacer"></span>
+      <button type="button" id="copyMathml" class="btn ghost" data-i18n="copyMathml">复制 MathML</button>
+      <button type="button" id="copyLatex" class="btn primary" data-i18n="copyLatex">复制 LaTeX</button>
+    </div>
+    <textarea id="src" spellcheck="false" autocomplete="off" data-i18n-attr="aria-label:source,placeholder:sourcePlaceholder" aria-label="LaTeX 源码" placeholder="公式的 LaTeX 会出现在这里，也可以直接在这里改"></textarea>
+  </section>
+
+  <section class="card dict">
     <details id="dictBox">
-      <summary>词库 <span class="count" id="dictCount"></span></summary>
-      <input type="search" id="dictFilter" placeholder="按名称、关键词或命令筛选">
+      <summary><span data-i18n="dictBrowse">浏览词库</span> <span class="count" id="dictCount"></span></summary>
+      <input type="search" id="dictFilter" autocomplete="off" data-i18n-attr="placeholder:dictFilter" placeholder="按名称、关键词或命令筛选">
       <div class="table-wrap"><table>
-        <thead><tr><th>效果</th><th>名称</th><th>插入</th><th>关键词</th></tr></thead>
+        <thead><tr><th data-i18n="colPreview">效果</th><th data-i18n="colName">名称</th><th data-i18n="colInsert">插入</th><th data-i18n="colKeys">关键词</th></tr></thead>
         <tbody id="dictBody"></tbody>
       </table></div>
     </details>
   </section>
 </main>
+
+<footer class="app-foot" data-i18n-html="footer">
+  基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a>
+  · 词库中的名称和关联词部分由 AI 生成，经人工抽查
+  · 设置和调频记录只保存在你的浏览器里
+</footer>
+
+<dialog id="help" class="dialog" aria-labelledby="helpTitle">
+  <div class="dialog-head">
+    <h2 id="helpTitle" data-i18n="help">使用说明</h2>
+    <button type="button" class="btn ghost icon" data-close data-i18n-attr="aria-label:close" aria-label="关闭">✕</button>
+  </div>
+  <div class="help-grid" data-l="zh">
+    <section>
+      <h3>打公式</h3>
+      <dl>
+        <dt>打拼音或英文</dt><dd>弹出候选：<code>genhao</code>、<code>gh</code>、<code>sqrt</code> 都能找到根号</dd>
+        <dt><kbd>空格</kbd> 或行号</dt><dd>选中候选</dd>
+        <dt><kbd>回车</kbd></dt><dd>已打的字母原样进入公式</dd>
+        <dt><kbd>↑</kbd><kbd>↓</kbd> <kbd>PgUp</kbd><kbd>PgDn</kbd></dt><dd>切换候选、翻页</dd>
+        <dt><kbd>Esc</kbd></dt><dd>取消</dd>
+        <dt><kbd>Tab</kbd> <kbd>+</kbd> <kbd>^</kbd> 等其他键</dt><dd>已打的字母原样进入公式，这个键照常生效</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>套用到选中的内容</h3>
+      <p>先选中一段（拖选，或 <kbd>Shift</kbd>+<kbd>←</kbd>），再打 <code>gh</code> 按空格，选中的内容会进根号；打 <code>pf</code> 会给它加括号再平方。</p>
+      <h3>选项集与矩阵</h3>
+      <p>带 › 的候选选中后先展开，再选一次才插入。矩阵、向量、单位矩阵、增广矩阵先选尺寸：方向键，或直接按数字。</p>
+    </section>
+    <section>
+      <h3>多行公式</h3>
+      <dl>
+        <dt><kbd>Shift</kbd>+<kbd>Enter</kbd></dt><dd>换行。新行是空的，打出 = 等关系符时自动按它对齐</dd>
+        <dt>空行上按 <kbd>Backspace</kbd></dt><dd>删掉这一行</dd>
+      </dl>
+      <p>右上角的设置按钮里可以改成左对齐或居中。</p>
+      <h3>矩阵</h3>
+      <dl>
+        <dt>右上角设置按钮</dt><dd>加删行列、换括号、调尺寸、插入省略号</dd>
+        <dt><kbd>Ctrl</kbd>+<kbd>Enter</kbd> · <kbd>Ctrl</kbd>+<kbd>,</kbd></dt><dd>加一行 · 加一列</dd>
+        <dt><kbd>Shift</kbd>+<kbd>F10</kbd></dt><dd>打开矩阵设置</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>格式与模式</h3>
+      <dl>
+        <dt>工具栏或右键菜单</dt><dd>字体、文字颜色、背景色，都有"无"选项</dd>
+        <dt><kbd>"</kbd> 或工具栏"文本模式"</dt><dd>在公式里写普通文字（如中文说明）</dd>
+        <dt><kbd>Ctrl</kbd>+<kbd>'</kbd> 或工具栏"候选框"</dt><dd>开关候选框：关掉后字母直接进入公式，打简单公式更快</dd>
+      </dl>
+      <h3>源码</h3>
+      <p>下方的 LaTeX 可以直接改，两边同步。打开"联动高亮"时，光标所在的部分会在另一边亮起来。复制 LaTeX 时，没填的空位会被去掉。</p>
+    </section>
+  </div>
+  <div class="help-grid" data-l="en" lang="en">
+    <section>
+      <h3>Typing a formula</h3>
+      <dl>
+        <dt>Type English or pinyin</dt><dd>Candidates pop up: <code>sqrt</code>, <code>root</code> and <code>genhao</code> all find the square root</dd>
+        <dt><kbd>Space</kbd> or a row number</dt><dd>Pick a candidate</dd>
+        <dt><kbd>Enter</kbd></dt><dd>Put the typed letters in as they are</dd>
+        <dt><kbd>↑</kbd><kbd>↓</kbd> <kbd>PgUp</kbd><kbd>PgDn</kbd></dt><dd>Move through the candidates, turn pages</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Cancel</dd>
+        <dt><kbd>Tab</kbd> <kbd>+</kbd> <kbd>^</kbd> and other keys</dt><dd>The typed letters go in as they are, then the key works as usual</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>Applying to a selection</h3>
+      <p>Select something first (drag, or <kbd>Shift</kbd>+<kbd>←</kbd>), then type <code>sqrt</code> and press Space: the selection goes under the root. <code>squared</code> squares it, adding parentheses where needed.</p>
+      <h3>Option sets and matrices</h3>
+      <p>Candidates marked › open a list first; pick again to insert. Matrices, vectors, identity and augmented matrices ask for a size first: use the arrow keys, or type the digits.</p>
+    </section>
+    <section>
+      <h3>Multi-line formulas</h3>
+      <dl>
+        <dt><kbd>Shift</kbd>+<kbd>Enter</kbd></dt><dd>New line. It starts empty and lines up once you type = or another relation</dd>
+        <dt><kbd>Backspace</kbd> on an empty line</dt><dd>Delete the line</dd>
+      </dl>
+      <p>The settings button at the block's top right switches to left or centered alignment.</p>
+      <h3>Matrices</h3>
+      <dl>
+        <dt>Settings button at the top right</dt><dd>Add and delete rows and columns, change brackets, resize, insert dots</dd>
+        <dt><kbd>Ctrl</kbd>+<kbd>Enter</kbd> · <kbd>Ctrl</kbd>+<kbd>,</kbd></dt><dd>Add a row · add a column</dd>
+        <dt><kbd>Shift</kbd>+<kbd>F10</kbd></dt><dd>Open the matrix settings</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>Formatting and modes</h3>
+      <dl>
+        <dt>Toolbar or right-click menu</dt><dd>Font, text color, background; each has a "none" option</dd>
+        <dt><kbd>"</kbd> or "Text mode" in the toolbar</dt><dd>Write plain words inside the formula</dd>
+        <dt><kbd>Ctrl</kbd>+<kbd>'</kbd> or "Suggestions" in the toolbar</dt><dd>Turn the candidate popup off: letters go straight into the formula, quicker for simple formulas</dd>
+      </dl>
+      <h3>Source</h3>
+      <p>The LaTeX below can be edited directly; both sides stay in sync. With "Linked highlight" on, the part under the caret lights up on the other side. Copied LaTeX leaves out unfilled slots.</p>
+    </section>
+  </div>
+</dialog>
+
 <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

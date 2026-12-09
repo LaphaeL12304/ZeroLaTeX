@@ -1,3 +1,9 @@
+/* Page basics the editor page keeps in src/app.css */
+main { max-width: 820px; margin: 0 auto; padding: 40px 16px 80px; }
+h1 { font-size: 22px; margin: 0 0 6px; }
+.lead { color: var(--muted); margin: 0 0 22px; }
+section { margin-top: 26px; }
+section h2 { font-size: 14px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
 /* Review page (review.html); colors come from the tokens in ../ui/style.css. */
 main.review { max-width: 960px; }
 .muted { color: var(--muted); font-size: 13px; }

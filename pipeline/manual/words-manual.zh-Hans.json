@@ -537,6 +537,9 @@
     "keep": [
       "箭头向右",
       "趋于"
+    ],
+    "add": [
+      "趋近"
     ]
   },
   "rightleftharpoons": {

@@ -3,8 +3,33 @@
 // #@ = the selection, or the item just before the caret if nothing is selected
 // #? = an empty slot
 
-/** Selections that can take a superscript without parentheses: x, 12, \alpha, (a+b). */
-export const isAtom = (s: string): boolean => /^([a-zA-Z]|\d+(\.\d+)?|\\[a-zA-Z]+|\\left.*\\right.)$/.test(s.trim());
+/** One symbol, maybe with a subscript: x, 12, \alpha, \mathbf{A} or \hat{x} (a font or accent on one symbol), x_1. */
+const SYMBOL = new RegExp(
+  String.raw`^(?:\d+(?:\.\d+)?|(?:[a-zA-Z]|\\[a-zA-Z]+(?:\{(?:[a-zA-Z0-9]|\\[a-zA-Z]+)\})?)(?:_(?:\{[^{}]*\}|[a-zA-Z0-9]))?)$`,
+);
+/** One matrix that brings its own brackets: its \end is the first \end of that environment. */
+const MATRIX = /^\\begin\{([pbBvV]matrix\*?)\}(?:(?!\\end\{\1\})[\s\S])*\\end\{\1\}$/;
+
+/** One \left … \right group around everything: the \right that closes the first \left ends the selection. */
+function oneGroup(t: string): boolean {
+  if (!/^\\left(?![a-zA-Z])/.test(t)) return false;
+  let depth = 0;
+  const re = /\\(left|right)(?![a-zA-Z])/g;
+  for (let m = re.exec(t); m; m = re.exec(t)) {
+    depth += m[1] === 'left' ? 1 : -1;
+    if (depth === 0) return /^(?:\\[a-zA-Z]+|\\.|.)$/.test(t.slice(re.lastIndex)); // only the closing delimiter left
+  }
+  return false;
+}
+
+/**
+ * Selections that can take a superscript without parentheses: x, 12, \alpha, \mathbf{A}, x_1, (a+b), a matrix
+ * in brackets. Anything else gets parentheses first: (a+b)^2, (x^2)^T, (A+B)^T.
+ */
+export const isAtom = (s: string): boolean => {
+  const t = s.trim();
+  return SYMBOL.test(t) || MATRIX.test(t) || oneGroup(t);
+};
 
 /**
  * LaTeX of a selection, or '' when it holds only empty slots: a clicked placeholder is selected, and whatever is

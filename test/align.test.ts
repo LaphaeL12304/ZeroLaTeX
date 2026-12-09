@@ -38,7 +38,7 @@ describe('new rows', () => {
     expect(leadingRelation('')).toBeNull();
   });
   it('shapes a new cell after the one it continues', () => {
-    expect(newCell('=b')).toBe('=#?');
+    expect(newCell('=b')).toBe('#?'); // no relation carried over
     expect(newCell('\\placeholder{}')).toBe('#?');
     expect(newCell('x+y')).toBe('#?');
     expect(newCell('')).toBe('');
