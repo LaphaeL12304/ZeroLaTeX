@@ -44,6 +44,8 @@ const BRACKETS: [env: string, preview: string][] = [
   ['Vmatrix', '\\begin{Vmatrix}\\,\\end{Vmatrix}'],
   ['matrix', '\\square'],
 ];
+/** cases, dcases, rcases: a system of equations, counted in rows. */
+const isCases = (env: string) => /cases$/.test(env);
 const isMatrixEnv = (env: string) => /^[pbBvV]?matrix$/.test(env);
 const hasColumns = (a: ArrayAtom) => (a.maxColumns ?? 2) > (a.minColumns ?? 1) && !/cases$/.test(a.environmentName);
 
@@ -278,8 +280,9 @@ export class MatrixTools {
     this.btn.hidden = false;
     const multi = MULTILINE.test(this.target.environmentName);
     this.btn.innerHTML = multi ? LINES_ICON : GRID_ICON;
-    this.btn.dataset.i18nAttr = `title:${multi ? 'linesButton' : 'matrixButton'}`;
-    this.btn.title = multi ? t().linesButton : t().matrixButton;
+    const title = multi ? 'linesButton' : isCases(this.target.environmentName) ? 'casesButton' : 'matrixButton';
+    this.btn.dataset.i18nAttr = `title:${title}`;
+    this.btn.title = t()[title];
     [this.btn.style.left, this.btn.style.top] = this.corner(this.target, r).map(v => `${v}px`);
     if (this.open) {
       const b = this.btn.getBoundingClientRect();
@@ -367,7 +370,13 @@ export class MatrixTools {
       .join('');
     const pick = this.pick ?? [rows, cols];
     this.menu.innerHTML = `
-      <div class="mx-head">${multi ? esc(t().multiHead(a.environmentName, rows)) : t().matrixHead(esc(a.environmentName), sizeLabel(rows, cols))}</div>
+      <div class="mx-head">${
+        multi
+          ? esc(t().multiHead(a.environmentName, rows))
+          : isCases(a.environmentName)
+            ? esc(t().casesHead(a.environmentName, rows))
+            : t().matrixHead(esc(a.environmentName), sizeLabel(rows, cols))
+      }</div>
       ${this.actions.map((x, i) => (x.bracket || x.dots || x.align ? '' : item(x, i))).join('')}
       ${dots ? `<div class="mx-sec">${esc(t().dotsSection)} <span>${esc(inCell ? t().dotsInCell : t().dotsNoCell)}</span></div><div class="mx-brs">${dots}</div>` : ''}
       ${aligns ? `<div class="mx-sec">${esc(t().alignSection)}</div><div class="mx-brs">${aligns}</div>` : ''}
