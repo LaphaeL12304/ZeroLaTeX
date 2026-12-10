@@ -32,6 +32,8 @@ interface Model {
 export interface AtomRef {
   id?: string;
   type: string;
+  /** 'math' or 'text'. */
+  mode?: string;
   parent?: unknown;
   /** [row, column] for an atom directly in an array cell. */
   parentBranch?: unknown;

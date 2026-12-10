@@ -47,6 +47,19 @@ const BRACKETS: [env: string, preview: string][] = [
 const isMatrixEnv = (env: string) => /^[pbBvV]?matrix$/.test(env);
 const hasColumns = (a: ArrayAtom) => (a.maxColumns ?? 2) > (a.minColumns ?? 1) && !/cases$/.test(a.environmentName);
 
+type Node = { parent?: Node };
+/** `inner` is `outer` or sits somewhere inside it. */
+function within(inner: ArrayAtom, outer: ArrayAtom): boolean {
+  for (let a: Node | undefined = inner as unknown as Node; a; a = a.parent) if (a === (outer as unknown as Node)) return true;
+  return false;
+}
+/** How deeply an array is nested (the root of the formula: 0). */
+function depth(a: ArrayAtom): number {
+  let d = 0;
+  for (let p = (a as unknown as Node).parent; p; p = p.parent) d++;
+  return d;
+}
+
 /** Pointer distance (px) around a matrix that still counts as "near it". */
 const NEAR = 14;
 
@@ -173,7 +186,14 @@ export class MatrixTools {
   /** Re-evaluate which matrix (if any) gets the button, and where. */
   private refresh(): void {
     if (this.open && this.target && !arraysIn(this.mf).includes(this.target)) this.hide();
-    if (!this.open) this.target = this.hovered ?? (this.mf.hasFocus() ? caretArray(this.mf) : null);
+    if (!this.open) {
+      // The array holding the caret comes first: a matrix inside a multi-line block keeps the button while the
+      // pointer is anywhere over the block around it. An array elsewhere that the pointer is over takes it.
+      // What has the focus, rather than mf.hasFocus(), which can still say yes while the LaTeX box has it.
+      const caret = document.activeElement === this.mf ? caretArray(this.mf) : null;
+      const h = this.hovered;
+      this.target = caret && (!h || within(caret, h)) ? caret : (h ?? caret);
+    }
     this.place();
     if (this.open) this.paint();
   }
@@ -183,7 +203,9 @@ export class MatrixTools {
       !!r && x >= r.left - pad && x <= r.right + pad && y >= r.top - pad && y <= r.bottom + pad;
     const fr = this.mf.getBoundingClientRect();
     let hovered: ArrayAtom | null = null;
-    if (near(fr, NEAR)) for (const a of arraysIn(this.mf)) if (near(arrayRect(this.mf, a), NEAR)) hovered = a; // innermost wins
+    // The innermost array near the pointer (MathLive lists nested arrays before the block around them).
+    if (near(fr, NEAR))
+      for (const a of arraysIn(this.mf)) if (near(arrayRect(this.mf, a), NEAR) && (!hovered || depth(a) > depth(hovered))) hovered = a;
     const overUi = near(this.btn.hidden ? null : this.btn.getBoundingClientRect(), 4) ||
       near(this.menu.hidden ? null : this.menu.getBoundingClientRect(), 4);
     if (this.open) {

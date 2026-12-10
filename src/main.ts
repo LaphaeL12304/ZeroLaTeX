@@ -16,7 +16,7 @@ import { setupContextMenu } from './ui/menu.ts';
 import { centerArrays, fixBoundsCache, selectWholeAtoms } from './ui/mlinternal.ts';
 import { load, save } from './ui/prefs.ts';
 import { setupSourceLink } from './ui/sourcelink.ts';
-import { setupTextModeKey } from './ui/textmode.ts';
+import { keepTextModeThroughIme, setupTextModeKey } from './ui/textmode.ts';
 import { setupToolbar } from './ui/toolbar.ts';
 import { setupScrollBar } from './ui/hscroll.ts';
 import { showEmptySlots } from './ui/slots.ts';
@@ -57,6 +57,7 @@ centerArrays(mf); // \left[ \begin{array} … \right] (augmented matrices) witho
 fixBoundsCache(mf); // drag-selecting in multi-line blocks jumped to the formula's start
 selectWholeAtoms(mf); // a drag reaching into a root takes the whole root, as it does for a fraction
 setupTextModeKey(mf); // " with a selection converts it, like the text mode switch
+keepTextModeThroughIme(mf); // Chinese typed right after switching text mode on stays text
 const formatting = setupContextMenu(mf, entries, id => input.openSet(id));
 showEmptySlots(mf);
 new MatrixTools(mf); // before the popup, so its keyboard handler sees keys first

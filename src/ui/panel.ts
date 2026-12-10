@@ -5,6 +5,7 @@ import type { Entry } from '../core/types.ts';
 import type { Freq } from './freq.ts';
 import { esc, md } from './html.ts';
 import { nameOf, t, translate } from './i18n.ts';
+import { imeInText } from './textmode.ts';
 import { cellAt, GRID, gridHtml, lastSize, shapeOf, type Shape } from './sizegrid.ts';
 
 export { esc, md };
@@ -685,7 +686,7 @@ export class FuzzyInput {
     mf.addEventListener(
       'beforeinput',
       e => {
-        if (this.busy || !this.on || mf.mode !== 'math') return;
+        if (this.busy || !this.on || mf.mode !== 'math' || imeInText()) return; // text-mode IME input is not ours
         // MathLive announces its own edits (Ctrl+Enter adding a row, our inserts) with a beforeinput on the
         // host whose data is the input type ("insertText"); real typing comes from its inner textarea.
         if (e.composedPath()[0] === mf) return;
