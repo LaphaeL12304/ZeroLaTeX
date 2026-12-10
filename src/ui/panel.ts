@@ -6,6 +6,7 @@ import type { Freq } from './freq.ts';
 import { esc, md } from './html.ts';
 import { nameOf, t, translate } from './i18n.ts';
 import { imeInText } from './textmode.ts';
+import { styledSlotSelected } from './mlinternal.ts';
 import { cellAt, GRID, gridHtml, lastSize, shapeOf, type Shape } from './sizegrid.ts';
 
 export { esc, md };
@@ -171,7 +172,9 @@ export class FuzzyInput {
   }
 
   private selectionLatex(): string {
-    return this.mf.selectionIsCollapsed ? '' : selectionContent(this.mf.getValue(this.mf.selection, 'latex'));
+    // A selected empty slot is not content to carry along, styled ones included (\bm{▢}): what goes in replaces it.
+    if (this.mf.selectionIsCollapsed || styledSlotSelected(this.mf)) return '';
+    return selectionContent(this.mf.getValue(this.mf.selection, 'latex'));
   }
 
   private refresh(): void {

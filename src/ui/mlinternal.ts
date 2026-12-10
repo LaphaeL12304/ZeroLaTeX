@@ -581,3 +581,15 @@ export function selectedAtoms(mf: MathfieldElement): { range: [number, number]; 
   }
   return { range: [s, e], atoms };
 }
+
+/**
+ * The selection is one empty slot carrying a style (\bm{▢}, \mathbb{▢}: MathLive keeps a font as a style of the slot
+ * itself). Its LaTeX is more than \placeholder{}, yet it is no content to carry along.
+ */
+export function styledSlotSelected(mf: MathfieldElement): boolean {
+  const m = modelOf(mf);
+  const r = mf.selection.ranges[0];
+  if (!m || !r || Math.abs(r[1] - r[0]) !== 1) return false;
+  const a = m.at(Math.max(r[0], r[1])) as { type?: string; style?: Record<string, unknown> } | undefined;
+  return a?.type === 'placeholder' && !!a.style && Object.keys(a.style).length > 0;
+}
