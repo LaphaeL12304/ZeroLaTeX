@@ -102,6 +102,7 @@ const zh = {
   gridHint: (digits: string) => `方向键调整 · 空格插入 · 数字：${digits} · Esc 返回`,
   // matrix menu
   matrixButton: '矩阵设置（Shift+F10）',
+  linesButton: '多行公式设置',
   rowAbove: '在上方插入一行',
   rowBelow: '在下方插入一行',
   colLeft: '在左侧插入一列',
@@ -210,6 +211,7 @@ const en: Strings = {
   gridDigits: { grid: 'rows, columns', row: 'columns', col: 'rows', square: 'size' },
   gridHint: (digits: string) => `Arrows resize · Space inserts · Digits: ${digits} · Esc back`,
   matrixButton: 'Matrix settings (Shift+F10)',
+  linesButton: 'Multi-line settings',
   rowAbove: 'Insert row above',
   rowBelow: 'Insert row below',
   colLeft: 'Insert column left',

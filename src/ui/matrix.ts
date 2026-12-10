@@ -48,6 +48,20 @@ const isMatrixEnv = (env: string) => /^[pbBvV]?matrix$/.test(env);
 const hasColumns = (a: ArrayAtom) => (a.maxColumns ?? 2) > (a.minColumns ?? 1) && !/cases$/.test(a.environmentName);
 
 type Node = { parent?: Node };
+const GRID_ICON =
+  '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 2h12v12H2zM2 6.5h12M2 10h12M6.5 2v12M10 2v12" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+const LINES_ICON =
+  '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h12M7 1.5v13" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+
+/** The multi-line block an array sits in (the nearest one around it), or null. */
+function blockAround(a: ArrayAtom): ArrayAtom | null {
+  for (let p = (a as unknown as Node).parent; p; p = p.parent) {
+    const env = (p as { type?: string; environmentName?: string });
+    if (env.type === 'array' && MULTILINE.test(env.environmentName ?? '')) return p as unknown as ArrayAtom;
+  }
+  return null;
+}
+
 /** `inner` is `outer` or sits somewhere inside it. */
 function within(inner: ArrayAtom, outer: ArrayAtom): boolean {
   for (let a: Node | undefined = inner as unknown as Node; a; a = a.parent) if (a === (outer as unknown as Node)) return true;
@@ -69,6 +83,13 @@ export class MatrixTools {
   private menu: HTMLDivElement;
   /** Matrix the button belongs to: the hovered one, else the one holding the caret. */
   private target: ArrayAtom | null = null;
+  /**
+   * The multi-line block around the target, with a button of its own at the block's top-left corner: the target's
+   * button (top-right) would otherwise be the only one, and a matrix in the block's first line covers the block's
+   * own corner, so the block's menu was out of reach.
+   */
+  private block: ArrayAtom | null = null;
+  private blockBtn: HTMLButtonElement;
   private hovered: ArrayAtom | null = null;
   private open = false;
   /** Index of the keyboard-highlighted action while the menu was opened from the keyboard; -1 otherwise. */
@@ -84,22 +105,35 @@ export class MatrixTools {
     this.btn.title = t().matrixButton;
     this.btn.dataset.i18nAttr = 'title:matrixButton';
     this.btn.hidden = true;
-    this.btn.innerHTML =
-      '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 2h12v12H2zM2 6.5h12M2 10h12M6.5 2v12M10 2v12" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+    this.btn.innerHTML = GRID_ICON;
+    this.blockBtn = document.createElement('button');
+    this.blockBtn.className = 'mx-btn';
+    this.blockBtn.title = t().linesButton;
+    this.blockBtn.dataset.i18nAttr = 'title:linesButton';
+    this.blockBtn.hidden = true;
+    this.blockBtn.innerHTML = LINES_ICON;
     this.menu = document.createElement('div');
     this.menu.className = 'pop mx-menu';
     this.menu.hidden = true;
-    document.body.append(this.btn, this.menu);
+    document.body.append(this.btn, this.blockBtn, this.menu);
     this.bind();
   }
 
   private bind(): void {
     const mf = this.mf;
-    for (const el of [this.btn, this.menu]) el.addEventListener('mousedown', e => e.preventDefault()); // keep focus in the field
+    for (const el of [this.btn, this.blockBtn, this.menu]) el.addEventListener('mousedown', e => e.preventDefault()); // keep focus in the field
     // Hovering opens the menu, for a mouse only: a tap also reports the pointer entering, and its click would then
     // close the menu it just opened.
     this.btn.addEventListener('pointerenter', e => e.pointerType === 'mouse' && this.show(false));
     this.btn.addEventListener('click', () => (this.open ? this.hide() : this.show(false)));
+    // The block's button: its menu then belongs to the block, and the main button takes the block's corner.
+    const openBlock = () => {
+      if (!this.block) return;
+      this.target = this.block;
+      this.show(false);
+    };
+    this.blockBtn.addEventListener('pointerenter', e => e.pointerType === 'mouse' && openBlock());
+    this.blockBtn.addEventListener('click', openBlock);
 
     document.addEventListener('mousemove', e => this.onPointer(e.clientX, e.clientY), { passive: true });
     // MathLive re-renders on the next animation frame; measure after that.
@@ -194,6 +228,7 @@ export class MatrixTools {
       const h = this.hovered;
       this.target = caret && (!h || within(caret, h)) ? caret : (h ?? caret);
     }
+    this.block = !this.open && this.target && !MULTILINE.test(this.target.environmentName) ? blockAround(this.target) : null;
     this.place();
     if (this.open) this.paint();
   }
@@ -207,6 +242,7 @@ export class MatrixTools {
     if (near(fr, NEAR))
       for (const a of arraysIn(this.mf)) if (near(arrayRect(this.mf, a), NEAR) && (!hovered || depth(a) > depth(hovered))) hovered = a;
     const overUi = near(this.btn.hidden ? null : this.btn.getBoundingClientRect(), 4) ||
+      near(this.blockBtn.hidden ? null : this.blockBtn.getBoundingClientRect(), 4) ||
       near(this.menu.hidden ? null : this.menu.getBoundingClientRect(), 4);
     if (this.open) {
       const keep = overUi || (this.target && near(arrayRect(this.mf, this.target), NEAR)) || this.kbd >= 0;
@@ -220,19 +256,31 @@ export class MatrixTools {
     }
   }
 
+  /**
+   * Where an array's button goes: a matrix's at its top-right corner (top-left when that is past the field's edge),
+   * a multi-line block's at its top-left corner, clear of the matrices in its lines.
+   */
+  private corner(a: ArrayAtom, r: DOMRect): [number, number] {
+    const fr = this.mf.getBoundingClientRect();
+    const left = MULTILINE.test(a.environmentName) || r.right + 16 > fr.right;
+    return [left ? r.left - 14 : r.right - 6, r.top - 12];
+  }
+
   private place(): void {
     const r = this.target && arrayRect(this.mf, this.target);
-    if (!r) {
+    const br = !this.open && this.block ? arrayRect(this.mf, this.block) : null;
+    this.blockBtn.hidden = !br;
+    if (br && this.block) [this.blockBtn.style.left, this.blockBtn.style.top] = this.corner(this.block, br).map(v => `${v}px`);
+    if (!r || !this.target) {
       this.btn.hidden = true;
       return;
     }
     this.btn.hidden = false;
-    const fr = this.mf.getBoundingClientRect();
-    // Top-right corner of the matrix; top-left when that would cover MathLive's own buttons at the field's right.
-    let x = r.right - 6;
-    if (x > fr.right - 80) x = r.left - 14;
-    this.btn.style.left = `${x}px`;
-    this.btn.style.top = `${r.top - 12}px`;
+    const multi = MULTILINE.test(this.target.environmentName);
+    this.btn.innerHTML = multi ? LINES_ICON : GRID_ICON;
+    this.btn.dataset.i18nAttr = `title:${multi ? 'linesButton' : 'matrixButton'}`;
+    this.btn.title = multi ? t().linesButton : t().matrixButton;
+    [this.btn.style.left, this.btn.style.top] = this.corner(this.target, r).map(v => `${v}px`);
     if (this.open) {
       const b = this.btn.getBoundingClientRect();
       const w = this.menu.offsetWidth;
