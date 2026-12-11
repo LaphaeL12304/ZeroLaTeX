@@ -1,6 +1,7 @@
-// Readable layout for the LaTeX source box. Only whitespace changes, never inside braces (\text{…} keeps its
-// spaces), so the formula is the same; `at` maps every position of the input to the output, which keeps the
-// formula ↔ source highlighting working on the laid-out text.
+// What the LaTeX source box shows. Unfilled slots (MathLive's \placeholder{}) are left out, as copying leaves them
+// out (withoutSlots). The readable layout changes only whitespace, never inside braces (\text{…} keeps its spaces),
+// so the formula is the same. `at` maps every position of the input to the output, which keeps the formula ↔ source
+// highlighting working on the text shown (present).
 //
 // - An environment with two or more rows (aligned, cases, matrices…) gets one row per line, indented, with \\ at
 //   the end of the row; nested ones indent further, also inside braces (\frac{…}, \mathbf{…} around a matrix):
@@ -239,4 +240,38 @@ export function layout(src: string, o: LayoutOptions): Laid {
   out.at[src.length] = out.text.length;
   for (let i = src.length - 1; i >= 0; i--) if (out.at[i] < 0 || out.at[i] > out.text.length) out.at[i] = out.at[i + 1];
   return { text: out.text, at: out.at };
+}
+
+/**
+ * LaTeX without MathLive's \placeholder{} (the slots nobody has filled), as it will be copied: \frac{}{2}. A slot
+ * dropped between a command name and a letter leaves a space, so the two do not run together (\alpha b).
+ */
+export function withoutSlots(src: string): Laid {
+  const tokens = tokenize(src);
+  const out = new Out(src.length);
+  let prev = '';
+  let gap = false; // a slot was dropped right after a command name
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    if (t.s === '\\placeholder') {
+      const j = group(tokens, group(tokens, i + 1, '[', ']'), '{', '}');
+      for (let k = i; k < j; k++) out.skip(tokens[k]);
+      gap ||= /^\\[a-zA-Z]+$/.test(prev);
+      i = j - 1;
+      continue;
+    }
+    if (gap && /^[a-zA-Z]/.test(t.s)) out.put(' ');
+    gap = false;
+    out.copy(t);
+    prev = t.s;
+  }
+  out.at[src.length] = out.text.length;
+  return { text: out.text, at: out.at };
+}
+
+/** What the LaTeX box shows for a formula's LaTeX: without unfilled slots, laid out; one position map for both. */
+export function present(src: string, o: LayoutOptions): Laid {
+  const a = withoutSlots(src);
+  const b = layout(a.text, o);
+  return { text: b.text, at: a.at.map(i => b.at[i]) };
 }

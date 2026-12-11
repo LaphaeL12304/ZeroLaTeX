@@ -4,7 +4,7 @@ import 'mathlive/static.css';
 import './ui/style.css';
 import './app.css';
 import dict from '../dict/dist/dict.json' with { type: 'json' };
-import { DEFAULT_LAYOUT, layout, type LayoutOptions } from './core/layout.ts';
+import { DEFAULT_LAYOUT, present, type LayoutOptions } from './core/layout.ts';
 import { fillPreview, showCode } from './core/template.ts';
 import type { Entry, Lang } from './core/types.ts';
 import { Freq } from './ui/freq.ts';
@@ -96,7 +96,7 @@ function loadLayout(): LayoutOptions {
   return o;
 }
 let layoutOpts = loadLayout();
-const shown = (latex: string) => layout(latex, layoutOpts);
+const shown = (latex: string) => present(latex, layoutOpts); // without unfilled slots, laid out
 /** The box grows with its text (up to a limit in app.css). */
 const fitSource = () => {
   src.style.height = 'auto';
@@ -172,7 +172,7 @@ const copyButton = (id: string, key: 'copyLatex' | 'copyMathml', text: () => str
     }, 1400);
   });
 };
-copyButton('copyLatex', 'copyLatex', () => shown(mf.getValue('latex-without-placeholders')).text); // laid out as shown
+copyButton('copyLatex', 'copyLatex', () => shown(mf.value).text); // exactly what the box shows
 copyButton('copyMathml', 'copyMathml', () => mf.getValue('math-ml'));
 
 // Help dialog

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DEFAULT_LAYOUT, layout } from '../src/core/layout.ts';
+import { DEFAULT_LAYOUT, layout, present, withoutSlots } from '../src/core/layout.ts';
 
 /** Laid out with the & lined up (off by default), unless `o` says otherwise. */
 const lay = (s: string, o = {}) => layout(s, { ...DEFAULT_LAYOUT, align: true, ...o }).text;
@@ -92,5 +92,38 @@ describe('readable layout', () => {
       ].join('\n'),
     );
     mapsExactly(n);
+  });
+});
+
+describe('unfilled slots left out', () => {
+  const drop = (s: string) => withoutSlots(s).text;
+
+  it('leaves \\placeholder{} out, as copying does', () => {
+    expect(drop(String.raw`\frac{\placeholder{}}{2}`)).toBe(String.raw`\frac{}{2}`);
+    expect(drop(String.raw`x_{\placeholder{}}+\sqrt{\placeholder{}}`)).toBe(String.raw`x_{}+\sqrt{}`);
+    expect(drop(String.raw`\begin{pmatrix}a & \placeholder{}\\ c & d\end{pmatrix}`)).toBe(String.raw`\begin{pmatrix}a & \\ c & d\end{pmatrix}`);
+    expect(drop(String.raw`a+b`)).toBe('a+b');
+  });
+
+  it('keeps a command name and a following letter apart', () => {
+    expect(drop(String.raw`\alpha\placeholder{}b`)).toBe(String.raw`\alpha b`);
+    expect(drop(String.raw`\alpha\placeholder{}+b`)).toBe(String.raw`\alpha+b`);
+  });
+
+  it('maps every other character to where it went', () => {
+    const src = String.raw`\frac{\placeholder{}}{x}`;
+    const { text, at } = withoutSlots(src);
+    const from = src.indexOf('\\placeholder');
+    const to = from + '\\placeholder{}'.length;
+    for (let i = 0; i < src.length; i++) if (i < from || i >= to) expect(text[at[i]]).toBe(src[i]);
+    expect(at[src.length]).toBe(text.length);
+  });
+
+  it('lays out what is left, with one map for both', () => {
+    const src = String.raw`\begin{aligned}a & =\placeholder{}\\ b & =\frac{\placeholder{}}{2}\end{aligned}`;
+    const shown = present(src, DEFAULT_LAYOUT);
+    expect(shown.text).toBe(['\\begin{aligned}', String.raw`  a & = \\`, String.raw`  b & = \frac{}{2}`, '\\end{aligned}'].join('\n'));
+    expect(shown.text[shown.at[src.indexOf('b')]]).toBe('b');
+    expect(present(shown.text, DEFAULT_LAYOUT).text).toBe(shown.text);
   });
 });

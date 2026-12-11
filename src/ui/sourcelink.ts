@@ -48,7 +48,9 @@ export function setupSourceLink(mf: MathfieldElement, src: HTMLTextAreaElement, 
     const v = view(mf.value);
     if (v.text !== src.value) return null;
     const at = (i: number) => v.at[i];
-    return sourceSpans(mf)?.map(s => ({ ...s, start: at(s.start), end: s.end > s.start ? at(s.end - 1) + 1 : at(s.start) })) ?? null;
+    // An unfilled slot is not in the text shown (present): its span is the empty spot where it would be.
+    const end = (s: SourceSpan) => (s.type !== 'placeholder' && s.end > s.start ? at(s.end - 1) + 1 : at(s.start));
+    return sourceSpans(mf)?.map(s => ({ ...s, start: at(s.start), end: end(s) })) ?? null;
   };
 
   // ── source side ──
