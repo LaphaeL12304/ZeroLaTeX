@@ -593,3 +593,39 @@ export function styledSlotSelected(mf: MathfieldElement): boolean {
   const a = m.at(Math.max(r[0], r[1])) as { type?: string; style?: Record<string, unknown> } | undefined;
   return a?.type === 'placeholder' && !!a.style && Object.keys(a.style).length > 0;
 }
+
+/** An empty branch of the formula (a numerator, a matrix cell, a script with nothing in it). */
+export interface EmptyBranch {
+  /** Caret offset inside it (right after its start marker). */
+  offset: number;
+  /** The structure it belongs to: its type ("genfrac", "array"…) and, for an array, its environment. */
+  parentType: string;
+  environment?: string;
+  /** [row, column] in an array; a name ("above", "body"…) elsewhere. */
+  branch: unknown;
+}
+
+/**
+ * The formula's empty branches, the formula itself left out, and branches inside atoms the caret cannot enter
+ * (\operatorname{…} and the like).
+ */
+export function emptyBranches(mf: MathfieldElement): EmptyBranch[] {
+  const m = modelOf(mf) as (Model & { lastOffset?: number }) | null;
+  if (!m) return [];
+  type Node = { type: string; parent?: Node; parentBranch?: unknown; rightSibling?: unknown; captureSelection?: boolean; environmentName?: string };
+  const out: EmptyBranch[] = [];
+  try {
+    const last = (mf as unknown as { lastOffset: number }).lastOffset;
+    for (let o = 0; o <= last; o++) {
+      const a = m.at(o) as unknown as Node | undefined;
+      if (a?.type !== 'first' || a.rightSibling || !a.parent?.parent) continue;
+      let locked = false;
+      for (let p: Node | undefined = a.parent; p; p = p.parent) if (p.captureSelection) locked = true;
+      if (locked) continue;
+      out.push({ offset: o, parentType: a.parent.type, environment: a.parent.environmentName, branch: a.parentBranch });
+    }
+  } catch {
+    return [];
+  }
+  return out;
+}

@@ -117,11 +117,10 @@ math-field::part(virtual-keyboard-toggle), math-field::part(menu-toggle) { displ
 .tb-note { color: var(--muted); font-size: 12px; margin: 6px 2px 0; max-width: 220px; }
 /* A formula wider than the field scrolls sideways: MathLive keeps the caret in view, the bar (hscroll.ts) shows
    where you are.
-   Scrolling one way clips the other, so the padding keeps inside what reaches past the height MathLive measures:
-   limits and accents by a few pixels, and above all the gray boxes of empty slots (slots.ts), which MathLive
-   counts as zero height and which rise up to about 0.7em above their line (an empty numerator at the top). */
+   Scrolling one way clips the other, so the padding keeps inside what reaches a few pixels past the height
+   MathLive measures (limits, accents). */
 math-field::part(content) {
-  overflow-x: auto; overflow-y: hidden; padding-block: 0.8em 10px;
+  overflow-x: auto; overflow-y: hidden; padding-block: 10px;
   scrollbar-width: none; /* the page draws its own bar under the field (hscroll.ts) */
   /* holds the source-link highlight overlays (sourcelink.ts), drawn under the formula and scrolling with it */
   position: relative; z-index: 0;

@@ -19,7 +19,7 @@ import { setupSourceLink } from './ui/sourcelink.ts';
 import { keepTextModeThroughIme, setupTextModeKey } from './ui/textmode.ts';
 import { setupToolbar } from './ui/toolbar.ts';
 import { setupScrollBar } from './ui/hscroll.ts';
-import { showEmptySlots } from './ui/slots.ts';
+import { setupSlots } from './ui/slots.ts';
 import { FuzzyInput } from './ui/panel.ts';
 
 MathfieldElement.fontsDirectory = null; // fonts come from mathlive/fonts.css
@@ -59,7 +59,7 @@ selectWholeAtoms(mf); // a drag reaching into a root takes the whole root, as it
 setupTextModeKey(mf); // " with a selection converts it, like the text mode switch
 keepTextModeThroughIme(mf); // Chinese typed right after switching text mode on stays text
 const formatting = setupContextMenu(mf, entries, id => input.openSet(id));
-showEmptySlots(mf);
+setupSlots(mf); // empty slots are placeholders, drawn only while editing
 new MatrixTools(mf); // before the popup, so its keyboard handler sees keys first
 const src = $<HTMLTextAreaElement>('src');
 const freq = new Freq();

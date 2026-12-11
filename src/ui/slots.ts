@@ -1,56 +1,71 @@
-// Empty slots (a matrix cell, a numerator, a root's body…) render as nothing in MathLive, so you can neither see
-// nor aim at them. Draw them like MathLive's placeholders but gray, in the rendering only: the LaTeX stays as it is.
+// Empty slots are MathLive placeholders, one kind of box. A slot emptied by editing (the last character of a
+// numerator, a matrix cell or a script deleted) gets its placeholder back once the caret has left it, so every slot
+// can be seen, clicked and reached with Tab, and typing replaces it. The slot holding the caret stays empty: the
+// caret shows where it is, and text mode switched on there (textmode.ts) keeps it for what is typed next.
 //
-// MathLive renders an empty branch as a single classless, childless <span data-atom-id> (the branch's start
-// marker) with no siblings. While the caret is in that branch the caret is its sibling, so the box gives way
-// to the caret. If a future MathLive renders this differently, the boxes simply do not appear.
+// While the field does not have the focus the placeholders are drawn as nothing (an invisible symbol of the same
+// width as an empty branch), so the formula reads as its LaTeX will print; copied LaTeX leaves them out anyway.
 import type { MathfieldElement } from 'mathlive';
 import { ALIGNED } from '../core/align.ts';
-import { arraysIn, cellAtoms } from './mlinternal.ts';
+import { emptyBranches, withoutUndo } from './mlinternal.ts';
 
-// The same glyph and font MathLive draws a placeholder with in the field (▢ in KaTeX_Main, 1em wide), in the
-// page's muted gray (custom properties reach into the shadow root).
-// In aligned blocks (tables with a right-aligned column) a part left empty is usually empty on purpose: the left
-// part of a continuation line ("&= …"), or the left part of a left-aligned line ("&x"). So no box there, except
-// when a whole line is empty: then its right part is marked (.fz-row-slot) to keep the line visible.
-// Coloring a selection that starts at a branch's beginning wraps the branch's start marker in its own color span,
-// where it is alone and empty too: that is not a slot either.
-const RULE = `
-span[data-atom-id]:not([class]):empty:only-child::before,
-span.fz-row-slot:empty:only-child::before {
-  content: '\\25A2';
-  font-family: KaTeX_Main;
-  color: var(--muted, rgb(128 128 128));
-}
-.ML__mtable:has(> .col-align-r) > [class^="col-align"] > .ML__vlist-t > .ML__vlist-r > .ML__vlist > span > span
-  > span[data-atom-id]:not([class]):empty:only-child::before,
-span[style*="color"] > span[data-atom-id]:not([class]):empty:only-child::before { content: none; }`;
+const BOX = '▢';
+const INVISIBLE = '​';
 
-export function showEmptySlots(mf: MathfieldElement): void {
-  const root = mf.shadowRoot;
-  if (!root) return;
-  try {
-    const sheet = new CSSStyleSheet();
-    sheet.replaceSync(RULE);
-    root.adoptedStyleSheets = [...root.adoptedStyleSheets, sheet];
-  } catch {
-    const style = document.createElement('style');
-    style.textContent = RULE;
-    root.append(style);
-  }
-  // MathLive re-renders by replacing elements, which drops our marks: mark again after every render.
-  new MutationObserver(() => markEmptyRows(mf)).observe(root, { childList: true, subtree: true });
+/**
+ * The empty branches that are slots. Not slots: the right-aligned parts of an aligned block (columns 0, 2…), left
+ * empty on purpose in a continuation line ("&= …") or a left-aligned one ("&x"); a line that is empty throughout
+ * still gets a slot in its right part, which keeps it visible.
+ */
+function slots(mf: MathfieldElement, withCaret: boolean) {
+  const [a, b] = mf.selection.ranges[0] ?? [mf.position, mf.position];
+  return emptyBranches(mf).filter(e => {
+    if (!withCaret && a === b && e.offset === a) return false;
+    if (e.parentType === 'array' && ALIGNED.test(e.environment ?? '') && Array.isArray(e.branch)) return e.branch[1] % 2 === 1;
+    return true;
+  });
 }
 
-/** Mark the right part of every fully empty line of an aligned block. */
-function markEmptyRows(mf: MathfieldElement): void {
-  for (const a of arraysIn(mf)) {
-    if (!ALIGNED.test(a.environmentName)) continue;
-    a.rows.forEach((cells, r) => {
-      if (cells.length < 2 || cells.some((_, c) => cellAtoms(a, r, c).length > 1)) return; // only start markers: empty
-      const id = cellAtoms(a, r, 1)[0]?.id;
-      const el = id ? mf.shadowRoot?.querySelector(`[data-atom-id="${CSS.escape(id)}"]`) : null;
-      if (el && !el.classList.contains('fz-row-slot')) el.classList.add('fz-row-slot');
+/** Put a placeholder in every empty slot (the caret's own too, with `withCaret`), keeping the selection. */
+function fill(mf: MathfieldElement, withCaret = false): void {
+  const todo = slots(mf, withCaret).map(e => e.offset);
+  if (!todo.length) return;
+  const [a, b] = mf.selection.ranges[0] ?? [mf.position, mf.position];
+  // Each placeholder goes in right after its branch's start marker: positions further on move by one per slot.
+  const moved = (p: number) => p + todo.filter(o => o < p).length;
+  withoutUndo(mf, () => {
+    for (const o of [...todo].reverse()) {
+      mf.selection = { ranges: [[o, o]] };
+      mf.insert('\\placeholder{}', { format: 'latex', mode: 'math', selectionMode: 'after' });
+    }
+  });
+  mf.selection = { ranges: [[moved(a), moved(b)]] };
+}
+
+export function setupSlots(mf: MathfieldElement): void {
+  let busy = false;
+  const later = (withCaret = false) =>
+    queueMicrotask(() => {
+      if (busy) return;
+      busy = true;
+      try {
+        fill(mf, withCaret);
+      } finally {
+        busy = false;
+      }
     });
-  }
+  mf.addEventListener('selection-change', () => later());
+  mf.addEventListener('input', () => later());
+
+  const show = (focused: boolean) => {
+    const sym = focused ? BOX : INVISIBLE;
+    if (mf.placeholderSymbol !== sym) mf.placeholderSymbol = sym;
+  };
+  mf.addEventListener('focus', () => show(true));
+  mf.addEventListener('blur', () => {
+    later(true);
+    show(false);
+  });
+  show(document.activeElement === mf);
+  later(true);
 }
