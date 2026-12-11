@@ -30,9 +30,10 @@ h2, h3 { margin: 0; }
 }
 .brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; min-width: 0; }
 .brand-mark {
-  align-self: center; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
-  background: var(--accent); color: var(--on-accent); font: italic 20px/1 KaTeX_Math, "Times New Roman", serif;
+  align-self: center; display: block; width: 30px; height: 30px; border-radius: 7.5px; /* as public/favicon.svg */
+  background: var(--accent); color: var(--on-accent);
 }
+.brand-mark svg { display: block; width: 100%; height: 100%; }
 .brand-name { font-size: 19px; font-weight: 700; letter-spacing: .2px; }
 .brand-tag { color: var(--muted); font-size: 13px; }
 .head-actions { margin-left: auto; display: flex; align-items: center; gap: 4px; }
@@ -60,6 +61,7 @@ h2, h3 { margin: 0; }
 .seg button:hover { color: var(--fg); }
 .seg button[aria-pressed="true"] { background: var(--card); color: var(--fg); box-shadow: 0 1px 2px rgba(0, 0, 0, .18); }
 .seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.seg-code button:not([data-v=none]) { font-family: ui-monospace, monospace; }
 
 /* ── main column ── */
 .app {
@@ -132,10 +134,11 @@ h2, h3 { margin: 0; }
 
 /* ?keylog diagnostics (ui/keylog.ts) */
 .keylog {
-  position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 100; max-height: 40vh; overflow: auto; margin: 0;
+  position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 100; max-height: 40vh; overflow: auto;
   padding: 8px 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow);
-  font: 11px/1.45 ui-monospace, monospace; white-space: pre-wrap; user-select: text;
 }
+.keylog pre { margin: 0; font: 11px/1.45 ui-monospace, monospace; white-space: pre-wrap; user-select: text; }
+.keylog-copy { position: sticky; top: 0; float: right; margin-left: 8px; background: var(--card); }
 
 /* ── footer ── */
 .app-foot { width: 100%; max-width: 960px; margin: 0 auto; padding: 8px 16px 28px; color: var(--muted); font-size: 12px; text-align: center; }

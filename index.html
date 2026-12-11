@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZeroLaTeX</title>
 <meta name="description" content="用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)">
+<!-- Share card. Most sites want og:image as a full address: put the deployed URL in front of /og.png when it is known. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZeroLaTeX">
+<meta property="og:description" content="用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。">
+<meta property="og:image" content="/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script>
   // Theme and interface language before the first paint (src/ui/i18n.ts and main.ts take over from here).
   (() => {
@@ -23,7 +35,7 @@
 <body>
 <header class="app-head">
   <div class="brand">
-    <span class="brand-mark" aria-hidden="true">Z</span>
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><g fill="currentColor" transform="translate(32 32) skewX(-12) translate(-32 -32)"><path d="M12 13H38.5V17.5L21.5 40.5H37V37H40V45H12.5V40.5L29.5 17.5H15V21H12Z"/><ellipse cx="50" cy="43" rx="5.4" ry="7.6" fill="none" stroke="currentColor" stroke-width="3.6"/></g></svg></span>
     <span class="brand-name">ZeroLaTeX</span>
     <span class="brand-tag" data-i18n="brandTag">用拼音或英文打出 LaTeX 公式</span>
   </div>
@@ -123,6 +135,16 @@
           </div>
         </div>
         <p class="set-note muted" data-i18n="layoutNote">只改空白，公式不变。复制 LaTeX 时也按这里的排版。</p>
+        <hr>
+        <div class="set-row">
+          <span class="set-label" data-i18n="copyWrap">复制时包上</span>
+          <div class="seg seg-code" id="wrapSeg">
+            <button type="button" data-v="none" data-i18n="copyWrapNone">无</button>
+            <button type="button" data-v="$">$</button>
+            <button type="button" data-v="$$">$$</button>
+            <button type="button" data-v="\[">\[ \]</button>
+          </div>
+        </div>
       </div>
       <span class="spacer"></span>
       <button type="button" id="copyMathml" class="btn ghost" data-i18n="copyMathml">复制 MathML</button>

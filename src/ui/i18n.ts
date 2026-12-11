@@ -44,6 +44,7 @@ const zh = {
   copyMathml: '复制 MathML',
   copied: '已复制',
   copyFailed: '复制失败',
+  copyLog: '复制记录',
   sourcePlaceholder: '公式的 LaTeX 会出现在这里，也可以直接在这里改',
   layout: '排版',
   layoutStyle: '风格',
@@ -53,6 +54,9 @@ const zh = {
   layoutSpaces: '关系符两侧留空格',
   layoutIndent: '缩进',
   layoutNote: '只改空白，公式不变。复制 LaTeX 时也按这里的排版。',
+  copyWrap: '复制时包上',
+  copyWrapNone: '无',
+  copyWrapTitle: (d: string) => `复制出的 LaTeX 会包上 ${d}（在“排版”里改）`,
   // dictionary browser
   dictBrowse: '浏览词库',
   dictCount: (n: number) => `${n} 条`,
@@ -64,7 +68,7 @@ const zh = {
   optionSet: (n: number) => `选项集：${n} 项`,
   listSep: '，',
   footer:
-    '基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · 词库中的名称和关联词部分由 AI 生成，经人工抽查 · 设置和调频记录只保存在你的浏览器里',
+    '基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · 词库中的名称和关联词部分由 AI 生成，经人工抽查 · 当前公式、设置和调频记录只保存在你的浏览器里',
   // toolbar
   textMode: '文本模式',
   textModeTitle: '在公式里写普通文字（如中文说明）。快捷键 "',
@@ -159,6 +163,7 @@ const en: Strings = {
   copyMathml: 'Copy MathML',
   copied: 'Copied',
   copyFailed: 'Copy failed',
+  copyLog: 'Copy log',
   sourcePlaceholder: 'The LaTeX of the formula appears here; you can edit it here too',
   layout: 'Layout',
   layoutStyle: 'Style',
@@ -168,6 +173,9 @@ const en: Strings = {
   layoutSpaces: 'Spaces around relations',
   layoutIndent: 'Indent',
   layoutNote: 'Only whitespace changes; the formula stays the same. Copy LaTeX uses this layout too.',
+  copyWrap: 'Copy inside',
+  copyWrapNone: 'None',
+  copyWrapTitle: (d: string) => `Copied LaTeX comes inside ${d} (change it under Layout)`,
   dictBrowse: 'Browse the dictionary',
   dictCount: (n: number) => `${n} entries`,
   dictFilter: 'Filter by name, keyword or command',
@@ -178,7 +186,7 @@ const en: Strings = {
   optionSet: (n: number) => `Option set: ${n}`,
   listSep: ', ',
   footer:
-    'Built on <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · Names and keywords in the dictionary are partly AI-generated and spot-checked by hand · Settings and learning stay in your browser',
+    'Built on <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · Names and keywords in the dictionary are partly AI-generated and spot-checked by hand · Your formula, settings and learning stay in your browser',
   textMode: 'Text mode',
   textModeTitle: 'Write plain words inside the formula. Shortcut: "',
   font: 'Font',

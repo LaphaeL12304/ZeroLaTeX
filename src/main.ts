@@ -120,7 +120,20 @@ const showWrap = () => {
   src.parentElement?.classList.toggle('nowrap', layoutOpts.readable);
 };
 showWrap();
-showSource(); // also after a reload, which may bring back old text (browsers restore form fields)
+// The formula is kept in the browser, so a reload or a closed tab does not lose it.
+const FORMULA_KEY = 'zerolatex-formula';
+const saved = load(FORMULA_KEY);
+if (saved) mf.value = saved;
+let saveTimer: ReturnType<typeof setTimeout> | undefined;
+const saveNow = () => save(FORMULA_KEY, mf.value || null);
+const saveSoon = () => {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveNow, 300);
+};
+mf.addEventListener('input', saveSoon);
+src.addEventListener('input', saveSoon);
+addEventListener('pagehide', saveNow);
+showSource(); // the source box follows the formula, also over what a reload may restore in it (form fields)
 const linkBox = $<HTMLInputElement>('linkSource');
 const LINK_KEY = 'fuzzy-latex-source-link';
 link.enabled = linkBox.checked = load(LINK_KEY) !== '0';
@@ -172,7 +185,23 @@ const copyButton = (id: string, key: 'copyLatex' | 'copyMathml', text: () => str
     }, 1400);
   });
 };
-copyButton('copyLatex', 'copyLatex', () => shown(mf.value).text); // exactly what the box shows
+// What the box shows, inside the delimiters picked in the layout panel ($ for inline math, $$ or \[ for display).
+const WRAP_KEY = 'zerolatex-copy-wrap';
+const WRAPS: Record<string, [string, string]> = { $: ['$', '$'], $$: ['$$', '$$'], '\\[': ['\\[', '\\]'] };
+let wrapKind = load(WRAP_KEY) ?? 'none';
+if (!(wrapKind in WRAPS)) wrapKind = 'none';
+const wrapped = (latex: string) => {
+  const d = WRAPS[wrapKind];
+  if (!d || !latex) return latex;
+  // Display math on several lines gets its delimiters on lines of their own; inline math stays tight.
+  return wrapKind !== '$' && latex.includes('\n') ? `${d[0]}\n${latex}\n${d[1]}` : `${d[0]}${latex}${d[1]}`;
+};
+const showWrapKind = () => {
+  const d = WRAPS[wrapKind];
+  if (d) $('copyLatex').title = t().copyWrapTitle(`${d[0]}…${d[1]}`);
+  else $('copyLatex').removeAttribute('title');
+};
+copyButton('copyLatex', 'copyLatex', () => wrapped(shown(mf.value).text));
 copyButton('copyMathml', 'copyMathml', () => mf.getValue('math-ml'));
 
 // Help dialog
@@ -255,6 +284,13 @@ segmented('indentSeg', String(layoutOpts.indent), v => setLayout({ indent: Numbe
 alignBox.addEventListener('change', () => setLayout({ align: alignBox.checked }));
 spacesBox.addEventListener('change', () => setLayout({ spaceRelations: spacesBox.checked }));
 showLayout();
+segmented('wrapSeg', wrapKind, v => {
+  wrapKind = v;
+  save(WRAP_KEY, v === 'none' ? null : v);
+  showWrapKind();
+});
+showWrapKind();
+onLang(showWrapKind);
 
 const scoresBox = $<HTMLInputElement>('showScores');
 input.showScores = scoresBox.checked;

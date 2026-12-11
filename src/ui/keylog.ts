@@ -2,14 +2,32 @@
 // composition events the formula gets, in order, so a keyboard that misbehaves can be reported as it is.
 // Listening on the window (capture phase) sees every event before the popup or MathLive handles it.
 import type { MathfieldElement } from 'mathlive';
+import { onLang, t } from './i18n.ts';
 
 const TYPES = ['keydown', 'keyup', 'beforeinput', 'input', 'compositionstart', 'compositionupdate', 'compositionend'];
 
 export function showKeyLog(mf: MathfieldElement): void {
+  const panel = document.createElement('div');
+  panel.className = 'keylog';
+  const copy = document.createElement('button');
+  copy.type = 'button';
+  copy.className = 'btn ghost keylog-copy';
+  copy.textContent = t().copyLog;
   const box = document.createElement('pre');
-  box.className = 'keylog';
-  document.body.append(box);
+  panel.append(copy, box);
+  document.body.append(panel);
+  onLang(() => (copy.textContent = t().copyLog));
   const lines: string[] = [];
+  // The whole log, with the browser it came from, ready to paste into a report.
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText([navigator.userAgent, ...lines].join('\n'));
+      copy.textContent = t().copied;
+    } catch {
+      copy.textContent = t().copyFailed;
+    }
+    setTimeout(() => (copy.textContent = t().copyLog), 1400);
+  });
   const t0 = performance.now();
   const log = (e: Event) => {
     if (!e.composedPath().includes(mf)) return;
