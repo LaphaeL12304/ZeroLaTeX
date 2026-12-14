@@ -46,6 +46,16 @@ npm run dev
 
 其他命令：`npm run build` 构建到 `dist/`，`npm test` 跑测试，`npm run typecheck` 做类型检查。三者和 `dev` 都会先把 `dict/` 下的词库编译成 `dict/dist/dict.json`。
 
+浏览器测试（`e2e/`）用 Playwright 在 Firefox 和 Chromium 里实际操作页面，会自己起一个开发服务器。第一次运行前先装浏览器：
+
+```bash
+npx playwright install firefox chromium
+```
+
+```bash
+npm run e2e
+```
+
 ## 目录
 
 | 位置 | 内容 |
@@ -55,7 +65,8 @@ npm run dev
 | `src/ui/mlinternal.ts` | 依赖 MathLive 内部实现的修补，集中放在这里 |
 | `dict/` | 词库：词条、各语言的名称和关联词、选项集、拼音纠正 |
 | `pipeline/` | 词库是怎么建出来的，见 [pipeline/README.md](pipeline/README.md) |
-| `test/` | 测试 |
+| `test/` | 单元测试（Vitest） |
+| `e2e/` | 浏览器测试（Playwright） |
 
 ## 反馈输入法问题
 

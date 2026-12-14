@@ -10,13 +10,15 @@
     "typecheck": "tsc --noEmit",
     "dict:build": "node dict/build.ts",
     "pipeline": "node pipeline/dict.ts",
-    "review": "node dict/build.ts && vite --config pipeline/review/vite.config.ts"
+    "review": "node dict/build.ts && vite --config pipeline/review/vite.config.ts",
+    "e2e": "playwright test"
   },
   "type": "module",
   "dependencies": {
     "mathlive": "0.111.4"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.0",
     "@types/node": "25.9.9",
     "pinyin-pro": "3.29.5",
     "typescript": "7.0.2",

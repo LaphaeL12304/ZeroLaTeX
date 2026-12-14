@@ -10,3 +10,6 @@ pipeline/work/
 .idea/
 .DS_Store
 *.log
+# Browser test output
+test-results/
+playwright-report/
