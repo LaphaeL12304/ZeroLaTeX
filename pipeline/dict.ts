@@ -40,7 +40,7 @@ import { corpusPrior, shareToPrior, type CorpusFreq } from './corpus.ts';
 import { C, combos, mine, type RawCombo } from './combos.ts';
 import { convertLatexToMarkup } from 'mathlive';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(import.meta.dirname, '..');
 const DICT = path.join(ROOT, 'dict'); // the dictionary the app ships
 const WORK = path.join(ROOT, 'pipeline', 'work'); // model answers and intermediate files (not published)
 const MANUAL = path.join(ROOT, 'pipeline', 'manual'); // hand decisions

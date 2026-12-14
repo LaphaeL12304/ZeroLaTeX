@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const API = 'https://api.deepseek.com/chat/completions';
 export const MODEL = 'deepseek-flash';
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const CACHE_DIR = path.join(ROOT, 'pipeline', 'work', 'cache', 'deepseek');
 
 export const usage = { calls: 0, cached: 0, promptTokens: 0, cacheHitTokens: 0, completionTokens: 0, failures: 0 };

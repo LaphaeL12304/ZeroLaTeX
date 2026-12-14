@@ -25,7 +25,7 @@ import { Store, fillStore, forgetChanged } from './lib/store.ts';
 import { hasCJK } from './lib/validate.ts';
 import { CLASSIFY, DUPES, JUDGE, JUDGE_OWN, PROFILE, QUERIES2, VARIANTS, WORDGEN } from './prompts.ts';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(import.meta.dirname, '..');
 const DICT = path.join(ROOT, 'dict');
 const WORK = path.join(ROOT, 'pipeline', 'work');
 const MANUAL = path.join(ROOT, 'pipeline', 'manual');

@@ -38,3 +38,25 @@ test('the formula survives a reload', async ({ page }) => {
   await expect.poll(() => formula(page)).toBe('a+b');
   await expect(page.locator('#src')).toHaveValue('a+b');
 });
+
+test('the formula is saved at once when the page is hidden', async ({ page }) => {
+  await focusField(page);
+  await page.keyboard.type('x+1');
+  await page.keyboard.press('Enter');
+  // No pause for the timed save: a phone may close a hidden tab right away.
+  const stored = await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true });
+    document.dispatchEvent(new Event('visibilitychange'));
+    return localStorage.getItem('zerolatex-formula');
+  });
+  expect(stored).toBe('x+1');
+});
+
+test('damaged learned ranking does not stop picking', async ({ page }) => {
+  await page.evaluate(() => localStorage.setItem('zerolatex-freq-v1', '{"genhao": 5}'));
+  await page.reload();
+  await focusField(page);
+  await page.keyboard.type('genhao');
+  await page.keyboard.press('Space');
+  await expect.poll(() => formula(page)).toContain('\\sqrt');
+});

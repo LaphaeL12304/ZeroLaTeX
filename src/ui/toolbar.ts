@@ -18,7 +18,7 @@ export interface Toolbar {
   setPopup(on: boolean): void;
 }
 
-const KEY = 'fuzzy-latex-popup-on';
+const KEY = 'zerolatex-popup';
 
 export function setupToolbar(mf: MathfieldElement, fmt: Formatting, popup: PopupSwitch): Toolbar {
   const bar = document.createElement('div');

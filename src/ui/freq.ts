@@ -5,8 +5,8 @@
 //
 // PSEUDO keeps a single pick from deciding everything (one pick → a quarter of MAX_BONUS), and DECAY lets recent
 // picks outweigh old ones: every new pick for a query first scales that query's older counts down.
-const KEY = 'fuzzy-latex-freq-v2';
-const OLD_KEYS = ['fuzzy-latex-freq-v1'];
+// A change to what is stored gets a new key, so an old layout is never read as the new one.
+const KEY = 'zerolatex-freq-v1';
 const MAX_BONUS = 20;
 const PSEUDO = 3;
 const DECAY = 0.85;
@@ -17,8 +17,7 @@ export class Freq {
 
   constructor() {
     try {
-      for (const k of OLD_KEYS) localStorage.removeItem(k);
-      this.data = JSON.parse(localStorage.getItem(KEY) ?? '{}') ?? {};
+      this.data = valid(JSON.parse(localStorage.getItem(KEY) ?? '{}'));
     } catch {
       this.data = {};
     }
@@ -60,4 +59,14 @@ export class Freq {
       /* storage unavailable: keep in memory only */
     }
   }
+}
+
+/** What was stored, if it has the shape we write (query → candidate → count); anything else counts as nothing
+ * learned, so a damaged value cannot break picking a candidate. */
+function valid(v: unknown): Record<string, Record<string, number>> {
+  const isObject = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+  if (!isObject(v)) return {};
+  for (const picks of Object.values(v))
+    if (!isObject(picks) || !Object.values(picks).every(n => typeof n === 'number' && Number.isFinite(n))) return {};
+  return v as Record<string, Record<string, number>>;
 }

@@ -16,7 +16,7 @@ import { askJSON } from './lib/deepseek.ts';
 import { Store, fillStore } from './lib/store.ts';
 import { COMBOS_AREA, COMBOS_MINED, COMBO_AREAS } from './prompts.ts';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(import.meta.dirname, '..');
 const WORK = path.join(ROOT, 'pipeline', 'work');
 export const C = {
   mined: path.join(WORK, 'combo-mined.json'),

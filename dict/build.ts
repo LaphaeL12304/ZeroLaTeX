@@ -43,7 +43,7 @@ export interface GroupSource {
   children: string[];
 }
 
-const DIR = path.dirname(new URL(import.meta.url).pathname);
+const DIR = import.meta.dirname;
 export const LANGS: Lang[] = ['zh-Hans', 'en'];
 /** Bonus for the default entry of a general word (矩阵 → the plain 2×2 matrix). */
 export const DEFAULT_BOOST = 6;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { osa, rank, scoreKey, unitMatch } from '../src/core/match.ts';
+import { osa, rank, scoreKey, unitMatch, withinOneEdit } from '../src/core/match.ts';
 import { templateFor } from '../src/core/template.ts';
 import type { Entry, Key } from '../src/core/types.ts';
 
@@ -100,5 +100,14 @@ describe('templateFor', () => {
     expect(templateFor('#@^{\\mathrm{T}}', AB)).toBe('\\left(#@\\right)^{\\mathrm{T}}');
     expect(templateFor('#@^{2}', '\\left(a\\right)+\\left(b\\right)')).toBe('\\left(#@\\right)^{2}');
     expect(templateFor('#@^{2}', '\\left(a+\\left(b\\right)\\right)')).toBe('#@^{2}');
+  });
+});
+
+describe('withinOneEdit', () => {
+  it('agrees with the edit distance table on every pair of short strings', () => {
+    // All strings of length 0–4 over a 3-letter alphabet: every kind of edit, at every position, with repeats.
+    const words = [''];
+    for (let n = 1; n <= 4; n++) for (const w of words.filter(x => x.length === n - 1)) for (const c of 'abc') words.push(w + c);
+    for (const a of words) for (const b of words) expect(withinOneEdit(a, b), `${a} / ${b}`).toBe(osa(a, b) <= 1);
   });
 });

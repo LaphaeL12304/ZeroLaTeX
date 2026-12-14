@@ -38,9 +38,12 @@ export function unitMatch(q: string, units: string[], start: number): UnitHit | 
     if (p === q.length) return { full: 0, used: i - start };
     if (i >= units.length) return null;
     const u = units[i];
+    // How far the unit and the rest of the query agree: any prefix of the unit up to there may be what was typed.
+    const most = Math.min(u.length, q.length - p);
+    let common = 0;
+    while (common < most && q.charCodeAt(p + common) === u.charCodeAt(common)) common++;
     let best: UnitHit | null = null;
-    for (let k = Math.min(u.length, q.length - p); k >= 1; k--) {
-      if (!q.startsWith(u.slice(0, k), p)) continue;
+    for (let k = common; k >= 1; k--) {
       const r = go(p + k, i + 1);
       if (!r) continue;
       const c = { full: r.full + (k === u.length ? 1 : 0), used: r.used };
@@ -57,7 +60,31 @@ export function isSubseq(q: string, s: string): boolean {
   return i >= q.length;
 }
 
-/** Edit distance where swapping two neighbours costs 1 (sqtr → sqrt). */
+/**
+ * osa(a, b) <= 1, without building the table: the same, or one letter changed, added or dropped, or two neighbours
+ * swapped. The ranking asks this of every word for most queries, so it must not allocate.
+ */
+export function withinOneEdit(a: string, b: string): boolean {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  if (a.length === b.length)
+    return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  const [short, long] = a.length < b.length ? [a, b] : [b, a];
+  return short.slice(i) === long.slice(i + 1);
+}
+
+/** The units of a key run together (ping fang → pingfang), worked out once per key. */
+const joinedCache = new WeakMap<Key, string>();
+function joinedOf(key: Key): string {
+  let j = joinedCache.get(key);
+  if (j === undefined) joinedCache.set(key, (j = key.units.join('')));
+  return j;
+}
+
+/** Edit distance where swapping two neighbours costs 1 (sqtr → sqrt). The ranking uses withinOneEdit; this full
+ * table is the reference the tests hold it to. */
 export function osa(a: string, b: string): number {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
   for (let j = 0; j <= b.length; j++) d[0][j] = j;
@@ -85,7 +112,7 @@ export function scoreKey(q: string, key: Key): number {
     return 0;
   }
   const units = key.units;
-  const joined = units.join('');
+  const joined = joinedOf(key);
   if (!joined) return 0;
   if (q === joined) return 100;
   const cov = Math.min(1, q.length / joined.length);
@@ -98,8 +125,9 @@ export function scoreKey(q: string, key: Key): number {
     const m = unitMatch(q, units, s);
     if (m) return 55 + 10 * cov + (8 * m.used) / units.length + 2 * m.full; // starts mid-word: fang → ping fang
   }
-  // Chinese names shortened by one inner syllable: dyj → 大圆(圈)加. Every remaining syllable must be typed.
-  if (key.lang === 'zh-Hans' && units.length >= 3 && q.length >= 2) {
+  // Chinese names shortened by one inner syllable: dyj → 大圆(圈)加. Every remaining syllable must be typed, the
+  // first one included (so a different first letter rules it out without trying).
+  if (key.lang === 'zh-Hans' && units.length >= 3 && q.length >= 2 && q[0] === units[0][0]) {
     for (let k = 1; k < units.length - 1; k++) {
       const rest = units.filter((_, i) => i !== k);
       const m = unitMatch(q, rest, 0);
@@ -107,10 +135,7 @@ export function scoreKey(q: string, key: Key): number {
     }
   }
   if (q.length >= 3 && q[0] === joined[0] && isSubseq(q, joined)) return 40 + 10 * cov; // skipped letters: sqt → sqrt
-  if (
-    q.length >= 4 &&
-    ((Math.abs(q.length - joined.length) <= 1 && osa(q, joined) <= 1) || osa(q, joined.slice(0, q.length)) <= 1)
-  )
+  if (q.length >= 4 && (withinOneEdit(q, joined) || withinOneEdit(q, joined.slice(0, q.length))))
     return 35 + 10 * cov; // one typo
   return 0;
 }
@@ -143,7 +168,7 @@ export function rank(entries: Entry[], input: string, opts: RankOptions = {}): R
         const t = scoreKey(b, k); // a long form typed out (qiuhehao, duishuhanshu): match it as its core, a bit lower
         if (t >= 75 && t - PADDED > s) s = t - PADDED;
       }
-      if (s < 100 - TAILED && cut.length && cut.some(c => (CJK.test(c) ? k.zh === c : k.units.join('') === c))) s = 100 - TAILED;
+      if (s < 100 - TAILED && cut.length && cut.some(c => (CJK.test(c) ? k.zh === c : joinedOf(k) === c))) s = 100 - TAILED;
       if (!s) continue;
       const b = k.boost && wholeWord(q, k) ? k.boost : 0;
       if (s + b > base + keyBonus) {

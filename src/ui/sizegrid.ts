@@ -122,7 +122,7 @@ export function cellAt(e: MouseEvent): [number, number] | null {
 
 export const sizeLabel = (r: number, c: number | null): string => esc(`${r} × ${c ?? '?'}`);
 
-const KEY = 'fuzzy-latex-matrix-size';
+const KEY = 'zerolatex-matrix-size';
 
 /** The size picked last time, so the usual size is one Space away. */
 export const lastSize = {

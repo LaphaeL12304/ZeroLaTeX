@@ -134,9 +134,11 @@ const saveSoon = () => {
 mf.addEventListener('input', saveSoon);
 src.addEventListener('input', saveSoon);
 addEventListener('pagehide', saveNow);
+// Phones may close a tab in the background without a pagehide: leaving it is the last sure moment.
+document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && saveNow());
 showSource(); // the source box follows the formula, also over what a reload may restore in it (form fields)
 const linkBox = $<HTMLInputElement>('linkSource');
-const LINK_KEY = 'fuzzy-latex-source-link';
+const LINK_KEY = 'zerolatex-source-link';
 link.enabled = linkBox.checked = load(LINK_KEY) !== '0';
 linkBox.addEventListener('change', () => {
   link.enabled = linkBox.checked;

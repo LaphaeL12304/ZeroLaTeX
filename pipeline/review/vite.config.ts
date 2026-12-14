@@ -8,7 +8,7 @@ import { promisify } from 'node:util';
 import { defineConfig, type Plugin } from 'vite';
 
 // This file sits in pipeline/review/: the repository root is two levels up.
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const LANGS = new Set(['zh-Hans', 'en']);
 const run = promisify(execFile);
 
@@ -89,7 +89,7 @@ function reviewApi(): Plugin {
 }
 
 export default defineConfig({
-  root: path.dirname(new URL(import.meta.url).pathname),
+  root: import.meta.dirname,
   plugins: [reviewApi()],
   server: { fs: { allow: [ROOT] } },
 });

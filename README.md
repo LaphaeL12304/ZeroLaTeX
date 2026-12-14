@@ -34,7 +34,7 @@
 
 ## 本地运行
 
-需要 Node.js 23.6 或更高（脚本是直接运行的 `.ts` 文件）。
+需要 Node.js 22.18 以上的 22.x，或 24.2 及更高（脚本是直接运行的 `.ts` 文件，还用到了 `import.meta.main`）。
 
 ```bash
 npm install
@@ -104,7 +104,7 @@ SciFormula 的作者请求引用：
 
 ## 致谢与许可
 
-- 公式编辑基于 [MathLive](https://github.com/arnog/mathlive)（MIT）。
+- 公式编辑基于 [MathLive](https://github.com/arnog/mathlive)（MIT），及随它分发的 KaTeX 字体（SIL OFL 1.1，许可写在字体文件内）。构建时会生成 `dist/licenses.txt`，列出打包进去的依赖的许可，页脚有链接。
 - 构建词库时用 [pinyin-pro](https://github.com/zh-lx/pinyin-pro)（MIT）生成拼音。
 - 本项目的代码和词库以 [MIT 许可](LICENSE) 发布。
 
@@ -116,7 +116,7 @@ SciFormula 的作者请求引用：
 
 ZeroLaTeX is a formula editor for people who don't want to remember LaTeX command names. Type an English name (`sqrt`, `root`, `integral`), pinyin (`genhao`, or just `gh`) or the command itself, and pick from the candidates that pop up. Picking a candidate with something selected applies it to the selection. Matrices and multi-line formulas have their own tools, the LaTeX source below the formula can be edited directly and stays in sync, and copying gives you clean LaTeX (optionally inside `$…$`, `$$…$$` or `\[…\]`) or MathML. The interface is in Chinese and English. Your formula and settings stay in your browser.
 
-To run it locally you need Node.js 23.6 or newer: `npm install`, then `npm run dev`. `npm run build`, `npm test` and `npm run typecheck` do what they say.
+To run it locally you need Node.js 22.18+ (on the 22 line) or 24.2+: `npm install`, then `npm run dev`. `npm run build`, `npm test` and `npm run typecheck` do what they say.
 
 If a phone keyboard misbehaves (doubled or missing letters), open the page with `?keylog` added to the address, reproduce the problem, press "Copy log" and send what it copied along with the keyboard's name.
 
