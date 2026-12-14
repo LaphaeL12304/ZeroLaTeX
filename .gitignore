@@ -1,6 +1,10 @@
 node_modules/
 dist/
 dict/dist/
+# Environment files (may contain secrets)
+.env
+.env.*
+!.env.example
 # Dictionary pipeline: corpora (see pipeline/README.md) and model answers / intermediate files, not published
 pipeline/data/
 pipeline/work/
