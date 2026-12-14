@@ -11,6 +11,7 @@ import { Freq } from './ui/freq.ts';
 import { esc, md } from './ui/html.ts';
 import { nameOf, onLang, setLang, t, translate, uiLang, type UiLang } from './ui/i18n.ts';
 import { setupLines } from './ui/lines.ts';
+import { mathml } from './ui/mathml.ts';
 import { MatrixTools } from './ui/matrix.ts';
 import { setupContextMenu } from './ui/menu.ts';
 import { centerArrays, fixBoundsCache, selectWholeAtoms } from './ui/mlinternal.ts';
@@ -202,7 +203,7 @@ const showWrapKind = () => {
   else $('copyLatex').removeAttribute('title');
 };
 copyButton('copyLatex', 'copyLatex', () => wrapped(shown(mf.value).text));
-copyButton('copyMathml', 'copyMathml', () => mf.getValue('math-ml'));
+copyButton('copyMathml', 'copyMathml', () => mathml(mf.value));
 
 // Help dialog
 const help = $<HTMLDialogElement>('help');

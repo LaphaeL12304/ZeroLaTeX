@@ -7,6 +7,7 @@ import type { Entry } from '../core/types.ts';
 import { esc, md } from './html.ts';
 import { nameOf, t } from './i18n.ts';
 import { breakLine } from './lines.ts';
+import { mathml } from './mathml.ts';
 import { toggleTextMode } from './textmode.ts';
 
 type MenuItem = MathfieldElement['menuItems'][number]; // not exported by the package root
@@ -39,9 +40,11 @@ export function setupContextMenu(mf: MathfieldElement, entries: Entry[], openSet
     return item ? [{ ...item, label } as MenuItem] : [];
   };
 
-  // Placeholders (empty slots) are an editing aid; copied LaTeX leaves them empty, as real LaTeX expects.
+  // Placeholders (empty slots) are an editing aid; copied LaTeX and MathML leave them empty, as real LaTeX expects.
   const copy = async (format: 'latex-without-placeholders' | 'math-ml') => {
-    const text = mf.selectionIsCollapsed ? mf.getValue(format) : mf.getValue(mf.selection, format);
+    const value = (f: 'latex-without-placeholders' | 'latex') =>
+      mf.selectionIsCollapsed ? mf.getValue(f) : mf.getValue(mf.selection, f);
+    const text = format === 'math-ml' ? mathml(value('latex')) : value(format);
     try {
       await navigator.clipboard.writeText(text);
     } catch {
