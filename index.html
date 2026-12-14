@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZeroLaTeX</title>
-<meta name="description" content="用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。">
+<meta name="description" content="Type a math symbol by its name, in English or pinyin, pick it from the suggestions, and copy clean LaTeX or MathML.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
@@ -12,13 +12,14 @@
 <!-- Share card. Most sites want og:image as a full address: put the deployed URL in front of /og.png when it is known. -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="ZeroLaTeX">
-<meta property="og:description" content="用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。">
+<meta property="og:description" content="Type a math symbol by its name, in English or pinyin, pick it from the suggestions, and copy clean LaTeX or MathML.">
 <meta property="og:image" content="/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script>
   // Theme and interface language before the first paint (src/ui/i18n.ts and main.ts take over from here).
+  // Chinese for browsers that ask for it (zh, zh-CN, zh-TW…), English otherwise; the text in this file is English.
   (() => {
     const root = document.documentElement;
     let lang = null;
@@ -37,56 +38,56 @@
   <div class="brand">
     <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><g fill="currentColor" transform="translate(32 32) skewX(-12) translate(-32 -32)"><path d="M12 13H38.5V17.5L21.5 40.5H37V37H40V45H12.5V40.5L29.5 17.5H15V21H12Z"/><ellipse cx="50" cy="43" rx="5.4" ry="7.6" fill="none" stroke="currentColor" stroke-width="3.6"/></g></svg></span>
     <span class="brand-name">ZeroLaTeX</span>
-    <span class="brand-tag" data-i18n="brandTag">用拼音或英文打出 LaTeX 公式</span>
+    <span class="brand-tag" data-i18n="brandTag">Type math by name, get LaTeX</span>
   </div>
   <nav class="head-actions">
-    <button type="button" id="helpBtn" class="btn ghost" data-i18n="help">使用说明</button>
-    <button type="button" id="settingsBtn" class="btn ghost icon" data-i18n-attr="aria-label:settings,title:settings" aria-label="设置" aria-haspopup="dialog" aria-expanded="false">
+    <button type="button" id="helpBtn" class="btn ghost" data-i18n="help">Help</button>
+    <button type="button" id="settingsBtn" class="btn ghost icon" data-i18n-attr="aria-label:settings,title:settings" aria-label="Settings" aria-haspopup="dialog" aria-expanded="false" title="Settings">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg>
     </button>
   </nav>
-  <div id="settings" class="popover" role="dialog" data-i18n-attr="aria-label:settings" aria-label="设置" hidden>
+  <div id="settings" class="popover" role="dialog" data-i18n-attr="aria-label:settings" aria-label="Settings" hidden>
     <div class="set-row">
-      <span class="set-label" data-i18n="language">界面语言</span>
+      <span class="set-label" data-i18n="language">Language</span>
       <div class="seg" id="langSeg">
         <button type="button" data-v="zh" lang="zh-CN">中文</button>
         <button type="button" data-v="en" lang="en">English</button>
       </div>
     </div>
     <div class="set-row">
-      <span class="set-label" data-i18n="theme">外观</span>
+      <span class="set-label" data-i18n="theme">Theme</span>
       <div class="seg" id="themeSeg">
-        <button type="button" data-v="light" data-i18n="themeLight">浅色</button>
-        <button type="button" data-v="dark" data-i18n="themeDark">深色</button>
-        <button type="button" data-v="system" data-i18n="themeSystem">跟随系统</button>
+        <button type="button" data-v="light" data-i18n="themeLight">Light</button>
+        <button type="button" data-v="dark" data-i18n="themeDark">Dark</button>
+        <button type="button" data-v="system" data-i18n="themeSystem">System</button>
       </div>
     </div>
     <div class="set-row">
-      <span class="set-label" data-i18n="dictLangs">词库语言</span>
+      <span class="set-label" data-i18n="dictLangs">Dictionary</span>
       <div class="set-checks">
-        <label class="check"><input type="checkbox" data-dict="zh-Hans"><span data-i18n="dictZh">中文（拼音）</span></label>
-        <label class="check"><input type="checkbox" data-dict="en"><span data-i18n="dictEn">英文</span></label>
+        <label class="check"><input type="checkbox" data-dict="zh-Hans"><span data-i18n="dictZh">Chinese (pinyin)</span></label>
+        <label class="check"><input type="checkbox" data-dict="en"><span data-i18n="dictEn">English</span></label>
       </div>
     </div>
-    <p class="set-note muted" data-i18n="dictNote">LaTeX 命令名（如 sqrt、frac）不受影响，总能找到。</p>
+    <p class="set-note muted" data-i18n="dictNote">LaTeX command names (sqrt, frac…) always work.</p>
     <hr>
-    <label class="check"><input type="checkbox" id="showScores" autocomplete="off"><span data-i18n="showScores">候选框里显示匹配得分</span></label>
+    <label class="check"><input type="checkbox" id="showScores" autocomplete="off"><span data-i18n="showScores">Show match scores in the popup</span></label>
     <div class="setting-row">
       <span>
-        <span data-i18n-html="freq"><b>调频</b>：常选的候选会排得更靠前。</span>
+        <span data-i18n-html="freq"><b>Learning</b>: candidates you pick often move up.</span>
         <span id="freqInfo" class="muted"></span>
       </span>
-      <button type="button" id="resetFreq" class="btn small" data-i18n="clear">清空</button>
+      <button type="button" id="resetFreq" class="btn small" data-i18n="clear">Clear</button>
     </div>
   </div>
 </header>
 
 <main class="app">
-  <section class="card editor" data-i18n-attr="aria-label:formula" aria-label="公式">
+  <section class="card editor" data-i18n-attr="aria-label:formula" aria-label="Formula">
     <div id="mfSlot"></div>
     <div class="editor-foot">
       <div class="try">
-        <span class="muted" data-i18n="tryLabel">试试：</span>
+        <span class="muted" data-i18n="tryLabel">Try:</span>
         <span class="try-set" data-l="zh">
           <button class="chip" data-try="genhao">genhao</button>
           <button class="chip" data-try="pf">pf</button>
@@ -103,43 +104,43 @@
         </span>
       </div>
       <div class="keys muted">
-        <span data-i18n-html="keySpace"><kbd>空格</kbd> 选候选</span>
-        <span data-i18n-html="keyEnter"><kbd>回车</kbd> 原样输入</span>
-        <span data-i18n-html="keyNewLine"><kbd>Shift</kbd>+<kbd>Enter</kbd> 换行</span>
+        <span data-i18n-html="keySpace"><kbd>Space</kbd> pick</span>
+        <span data-i18n-html="keyEnter"><kbd>Enter</kbd> keep as typed</span>
+        <span data-i18n-html="keyNewLine"><kbd>Shift</kbd>+<kbd>Enter</kbd> new line</span>
       </div>
     </div>
   </section>
 
-  <section class="card output" data-i18n-attr="aria-label:source" aria-label="LaTeX 源码">
+  <section class="card output" data-i18n-attr="aria-label:source" aria-label="LaTeX source">
     <div class="card-head">
       <h2>LaTeX</h2>
-      <label class="toggle" data-i18n-attr="title:linkTitle" title="光标在公式或源码里移动时，另一边对应的部分会高亮">
-        <input type="checkbox" id="linkSource" checked><span class="toggle-ui" aria-hidden="true"></span><span data-i18n="link">联动高亮</span>
+      <label class="toggle" data-i18n-attr="title:linkTitle" title="Moving the caret in the formula or the source highlights the matching part on the other side">
+        <input type="checkbox" id="linkSource" checked><span class="toggle-ui" aria-hidden="true"></span><span data-i18n="link">Linked highlight</span>
       </label>
-      <button type="button" id="layoutBtn" class="drop-btn" aria-haspopup="dialog" aria-expanded="false"><span data-i18n="layout">排版</span> <span class="tb-caret">▾</span></button>
-      <div id="layoutPanel" class="popover layout-pop" role="dialog" data-i18n-attr="aria-label:layout" aria-label="排版" hidden>
+      <button type="button" id="layoutBtn" class="drop-btn" aria-haspopup="dialog" aria-expanded="false"><span data-i18n="layout">Layout</span> <span class="tb-caret">▾</span></button>
+      <div id="layoutPanel" class="popover layout-pop" role="dialog" data-i18n-attr="aria-label:layout" aria-label="Layout" hidden>
         <div class="set-row">
-          <span class="set-label" data-i18n="layoutStyle">风格</span>
+          <span class="set-label" data-i18n="layoutStyle">Style</span>
           <div class="seg" id="layoutSeg">
-            <button type="button" data-v="readable" data-i18n="layoutReadable">易读</button>
-            <button type="button" data-v="compact" data-i18n="layoutCompact">紧凑</button>
+            <button type="button" data-v="readable" data-i18n="layoutReadable">Readable</button>
+            <button type="button" data-v="compact" data-i18n="layoutCompact">Compact</button>
           </div>
         </div>
-        <label class="check"><input type="checkbox" id="layoutAlign" autocomplete="off"><span data-i18n="layoutAlign">对齐各行的 &amp;</span></label>
-        <label class="check"><input type="checkbox" id="layoutSpaces" autocomplete="off"><span data-i18n="layoutSpaces">关系符两侧留空格</span></label>
+        <label class="check"><input type="checkbox" id="layoutAlign" autocomplete="off"><span data-i18n="layoutAlign">Line up the &amp; of each row</span></label>
+        <label class="check"><input type="checkbox" id="layoutSpaces" autocomplete="off"><span data-i18n="layoutSpaces">Spaces around relations</span></label>
         <div class="set-row">
-          <span class="set-label" data-i18n="layoutIndent">缩进</span>
+          <span class="set-label" data-i18n="layoutIndent">Indent</span>
           <div class="seg" id="indentSeg">
             <button type="button" data-v="2">2</button>
             <button type="button" data-v="4">4</button>
           </div>
         </div>
-        <p class="set-note muted" data-i18n="layoutNote">只改空白，公式不变。复制 LaTeX 时也按这里的排版。</p>
+        <p class="set-note muted" data-i18n="layoutNote">Only whitespace changes; the formula stays the same. Copy LaTeX uses this layout too.</p>
         <hr>
         <div class="set-row">
-          <span class="set-label" data-i18n="copyWrap">复制时包上</span>
+          <span class="set-label" data-i18n="copyWrap">Copy inside</span>
           <div class="seg seg-code" id="wrapSeg">
-            <button type="button" data-v="none" data-i18n="copyWrapNone">无</button>
+            <button type="button" data-v="none" data-i18n="copyWrapNone">None</button>
             <button type="button" data-v="$">$</button>
             <button type="button" data-v="$$">$$</button>
             <button type="button" data-v="\[">\[ \]</button>
@@ -147,35 +148,30 @@
         </div>
       </div>
       <span class="spacer"></span>
-      <button type="button" id="copyMathml" class="btn ghost" data-i18n="copyMathml">复制 MathML</button>
-      <button type="button" id="copyLatex" class="btn primary" data-i18n="copyLatex">复制 LaTeX</button>
+      <button type="button" id="copyMathml" class="btn ghost" data-i18n="copyMathml">Copy MathML</button>
+      <button type="button" id="copyLatex" class="btn primary" data-i18n="copyLatex">Copy LaTeX</button>
     </div>
-    <textarea id="src" spellcheck="false" autocomplete="off" data-i18n-attr="aria-label:source,placeholder:sourcePlaceholder" aria-label="LaTeX 源码" placeholder="公式的 LaTeX 会出现在这里，也可以直接在这里改"></textarea>
+    <textarea id="src" spellcheck="false" autocomplete="off" data-i18n-attr="aria-label:source,placeholder:sourcePlaceholder" aria-label="LaTeX source" placeholder="The LaTeX of the formula appears here; you can edit it here too"></textarea>
   </section>
 
   <section class="card dict">
     <details id="dictBox">
-      <summary><span data-i18n="dictBrowse">浏览词库</span> <span class="count" id="dictCount"></span></summary>
-      <input type="search" id="dictFilter" autocomplete="off" data-i18n-attr="placeholder:dictFilter" placeholder="按名称、关键词或命令筛选">
+      <summary><span data-i18n="dictBrowse">Browse the dictionary</span> <span class="count" id="dictCount"></span></summary>
+      <input type="search" id="dictFilter" autocomplete="off" data-i18n-attr="placeholder:dictFilter" placeholder="Filter by name, keyword or command">
       <div class="table-wrap"><table>
-        <thead><tr><th data-i18n="colPreview">效果</th><th data-i18n="colName">名称</th><th data-i18n="colInsert">插入</th><th data-i18n="colKeys">关键词</th></tr></thead>
+        <thead><tr><th data-i18n="colPreview">Preview</th><th data-i18n="colName">Name</th><th data-i18n="colInsert">Inserts</th><th data-i18n="colKeys">Keywords</th></tr></thead>
         <tbody id="dictBody"></tbody>
       </table></div>
     </details>
   </section>
 </main>
 
-<footer class="app-foot" data-i18n-html="footer">
-  基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a>
-  · 词库中的名称和关联词部分由 AI 生成，经人工抽查
-  · 当前公式、设置和调频记录只保存在你的浏览器里
-  · <a href="licenses.txt" target="_blank" rel="noopener">开源许可</a>
-</footer>
+<footer class="app-foot" data-i18n-html="footer">Built on <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · Names and keywords in the dictionary are partly AI-generated and spot-checked by hand · Your formula, settings and learning stay in your browser · <a href="licenses.txt" target="_blank" rel="noopener">Licenses</a></footer>
 
 <dialog id="help" class="dialog" aria-labelledby="helpTitle">
   <div class="dialog-head">
-    <h2 id="helpTitle" data-i18n="help">使用说明</h2>
-    <button type="button" class="btn ghost icon" data-close data-i18n-attr="aria-label:close" aria-label="关闭">✕</button>
+    <h2 id="helpTitle" data-i18n="help">Help</h2>
+    <button type="button" class="btn ghost icon" data-close data-i18n-attr="aria-label:close" aria-label="Close">✕</button>
   </div>
   <div class="help-grid" data-l="zh">
     <section>

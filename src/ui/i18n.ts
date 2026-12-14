@@ -246,7 +246,7 @@ const en: Strings = {
 
 const LANG_KEY = 'zerolatex-lang'; // also read by the inline script in index.html
 
-let lang: UiLang = typeof document !== 'undefined' && document.documentElement.lang === 'en' ? 'en' : 'zh';
+let lang: UiLang = typeof document !== 'undefined' && document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
 const hooks: (() => void)[] = [];
 
 /** The strings of the current language. */
