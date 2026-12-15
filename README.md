@@ -3,7 +3,9 @@
 <h1 align="center">ZeroLaTeX</h1>
 
 <p align="center">Type math by name and get LaTeX: pick symbols from suggestions as you type, in English or pinyin.<br>
-<b><a href="https://zerolatex.com">zerolatex.com</a></b> · <a href="README.zh-CN.md">简体中文</a></p>
+<a href="README.zh-CN.md">简体中文</a></p>
+
+<h3 align="center">Try it online: <a href="https://zerolatex.com">zerolatex.com</a></h3>
 
 <p align="center"><a href="https://zerolatex.com"><img src="docs/screenshot.png" width="800" alt="The editor: typing &quot;integral&quot; after a formula opens suggestions for the integral, the indefinite integral and the definite integral"></a></p>
 

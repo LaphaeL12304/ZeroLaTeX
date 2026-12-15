@@ -3,7 +3,9 @@
 <h1 align="center">ZeroLaTeX</h1>
 
 <p align="center">用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。<br>
-<b><a href="https://zerolatex.com">zerolatex.com</a></b> · <a href="README.md">English</a></p>
+<a href="README.md">English</a></p>
+
+<h3 align="center">在线使用：<a href="https://zerolatex.com">zerolatex.com</a></h3>
 
 <p align="center"><a href="https://zerolatex.com"><img src="docs/screenshot.zh-CN.png" width="800" alt="编辑器截图：在公式后打 jifen，弹出积分、分数、定积分等候选"></a></p>
 
