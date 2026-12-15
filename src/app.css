@@ -23,6 +23,14 @@ h2, h3 { margin: 0; }
 .btn.done { border-color: var(--accent); color: var(--accent); }
 .btn.primary.done { color: var(--on-accent); }
 
+/* ── top banners: shown by the root's data-banner-* (set before the first paint in index.html, removed when
+   closed in ui/banners.ts); the input method one only in Chinese ── */
+.banner { display: none; background: var(--accent-soft); border-bottom: 1px solid var(--line); }
+:root[data-banner-mobile] [data-banner="mobile"], :root[lang|="zh"][data-banner-ime] [data-banner="ime"] { display: block; }
+.banner-in { display: flex; align-items: center; gap: 8px; max-width: 960px; margin: 0 auto; padding: 2px 8px 2px 16px; }
+.banner p { flex: 1; margin: 0; padding: 6px 0; font-size: 13px; line-height: 1.45; }
+.banner .btn { flex: none; }
+
 /* ── header ── */
 .app-head {
   position: relative; display: flex; align-items: center; gap: 16px;

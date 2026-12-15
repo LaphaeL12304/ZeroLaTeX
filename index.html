@@ -20,22 +20,38 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-  // Theme and interface language before the first paint (src/ui/i18n.ts and main.ts take over from here).
-  // Chinese for browsers that ask for it (zh, zh-CN, zh-TW…), English otherwise; the text in this file is English.
+  // Theme, interface language and top banners before the first paint (src/ui/i18n.ts, banners.ts and main.ts
+  // take over from here). Chinese for browsers that ask for it (zh, zh-CN, zh-TW…), English otherwise; the text in
+  // this file is English.
   (() => {
     const root = document.documentElement;
-    let lang = null;
-    try {
-      const theme = localStorage.getItem('zerolatex-theme');
-      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
-      lang = localStorage.getItem('zerolatex-lang');
-    } catch {}
+    const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
+    const theme = read('zerolatex-theme');
+    if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    let lang = read('zerolatex-lang');
     if (lang !== 'zh' && lang !== 'en') lang = /^zh\b/i.test(navigator.language) ? 'zh' : 'en';
     root.lang = lang === 'en' ? 'en' : 'zh-CN';
+    // Banners not closed before; the input method one shows only in Chinese (app.css). Decided here, so a banner
+    // never pushes the page down after it has appeared.
+    if (matchMedia('(hover: none) and (pointer: coarse)').matches && read('zerolatex-banner-mobile') !== 'closed')
+      root.dataset.bannerMobile = '';
+    if (read('zerolatex-banner-ime') !== 'closed') root.dataset.bannerIme = '';
   })();
 </script>
 </head>
 <body>
+<div class="banner" data-banner="mobile" role="note">
+  <div class="banner-in">
+    <p><span data-l="en">Mobile support is limited: ZeroLaTeX works best in a desktop browser.</span><span data-l="zh">移动端适配有限，建议在电脑浏览器上使用。</span></p>
+    <button type="button" class="btn ghost icon" data-i18n-attr="aria-label:close,title:close" aria-label="Close" title="Close">✕</button>
+  </div>
+</div>
+<div class="banner" data-banner="ime" role="note">
+  <div class="banner-in">
+    <p lang="zh-CN">请先切换到英文输入法，或中文输入法的英文模式，再打拼音。</p>
+    <button type="button" class="btn ghost icon" data-i18n-attr="aria-label:close,title:close" aria-label="Close" title="Close">✕</button>
+  </div>
+</div>
 <header class="app-head">
   <div class="brand">
     <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><g fill="currentColor" transform="translate(32 32) skewX(-12) translate(-32 -32)"><path d="M12 13H38.5V17.5L21.5 40.5H37V37H40V45H12.5V40.5L29.5 17.5H15V21H12Z"/><ellipse cx="50" cy="43" rx="5.4" ry="7.6" fill="none" stroke="currentColor" stroke-width="3.6"/></g></svg></span>

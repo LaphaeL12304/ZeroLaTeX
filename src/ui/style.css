@@ -24,10 +24,10 @@
   --shadow: 0 10px 30px rgba(0, 0, 0, .5); --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
 }
 
-/* Interface language (ui/i18n.ts): blocks kept in both languages show by the root's lang; until the English
-   text is in, the Chinese it replaces stays invisible instead of flashing. */
+/* Interface language (ui/i18n.ts): blocks kept in both languages show by the root's lang; until the Chinese
+   text is in, the English written in index.html stays invisible instead of flashing. */
 :root[lang="en"] [data-l="zh"], :root:not([lang="en"]) [data-l="en"] { display: none !important; }
-:root[lang="en"]:not(.i18n-ready) :is([data-i18n], [data-i18n-html]) { visibility: hidden; }
+:root:not([lang="en"]):not(.i18n-ready) :is([data-i18n], [data-i18n-html]) { visibility: hidden; }
 * { box-sizing: border-box; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
