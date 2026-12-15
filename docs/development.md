@@ -90,8 +90,16 @@ Everything is kept in `localStorage` under keys starting with `zerolatex-`: the 
 ranking (`zerolatex-freq-v1`). When what a key stores changes shape, it gets a new key name (`-v2`), so an old
 layout is never read as the new one.
 
-## Keyboard diagnostics
+## Phone keyboards
+
+MathLive acts on a keydown by its physical key (`event.code`) and takes text from the input events of its hidden
+input box. Phone keyboards do not always fit that: some send Backspace with no code, some send a keydown "Process" or
+"Unidentified" and then ask the hidden box to delete, and some send every key, Space and Enter included, as text.
+`src/ui/softkeys.ts` turns such Backspace, Delete and other named keys into the keydown a hardware keyboard sends, and
+the popup (`src/ui/panel.ts`) reads Enter, Space and digits that arrive as text as those keys.
+`e2e/mobile.e2e.ts` replays the event sequences from real keyboards' logs.
 
 Opening the page with `?keylog` loads `src/ui/keylog.ts`, which logs every key, input and composition event the
-formula receives, in order, with a button that copies the log and the user agent. It exists for phone keyboards
-that send unusual event sequences.
+formula receives, in order, with a button that copies the log and the user agent. `(input)` marks events at the
+hidden box, `(field)` MathLive's reports of its own edits, and `(page)` keys that `softkeys.ts` sent in place of the
+keyboard's.

@@ -22,6 +22,7 @@ import { setupToolbar } from './ui/toolbar.ts';
 import { setupScrollBar } from './ui/hscroll.ts';
 import { setupSlots } from './ui/slots.ts';
 import { FuzzyInput } from './ui/panel.ts';
+import { fixSoftKeys } from './ui/softkeys.ts';
 
 MathfieldElement.fontsDirectory = null; // fonts come from mathlive/fonts.css
 MathfieldElement.soundsDirectory = null;
@@ -47,6 +48,7 @@ $('mfSlot').replaceWith(mf);
 // screens so its own can show; let the system one come up instead, since everything here is typed letters.
 mf.mathVirtualKeyboardPolicy = 'manual';
 mf.shadowRoot?.querySelector('[part=keyboard-sink]')?.setAttribute('inputmode', 'text');
+fixSoftKeys(mf); // phone keyboards' Backspace and other keys that MathLive cannot read
 // Add a matrix column with Ctrl+, (MathLive's own Alt+Tab is the window switcher on
 // Windows). Keybindings can only be read once the field is in the page.
 mf.keybindings = [

@@ -33,6 +33,7 @@ export function showKeyLog(mf: MathfieldElement): void {
     if (!e.composedPath().includes(mf)) return;
     const k = e as KeyboardEvent & InputEvent & CompositionEvent;
     const parts = [`${Math.round(performance.now() - t0)}ms`, e.type, e.composedPath()[0] === mf ? '(field)' : '(input)'];
+    if (!e.isTrusted && e.composedPath()[0] !== mf) parts.push('(page)'); // a key the page sent for the keyboard (softkeys.ts)
     if (e instanceof KeyboardEvent) parts.push(`key=${JSON.stringify(k.key)} code=${k.code || '-'} composing=${k.isComposing}`);
     if (e instanceof InputEvent) parts.push(`${k.inputType} data=${JSON.stringify(k.data)} cancelable=${e.cancelable}`);
     if (e instanceof CompositionEvent) parts.push(`data=${JSON.stringify(k.data)}`);

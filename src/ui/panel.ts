@@ -592,98 +592,7 @@ export class FuzzyInput {
     };
 
     // Runs before MathLive sees the key (capture phase on the host element).
-    mf.addEventListener(
-      'keydown',
-      e => {
-        if (e.isComposing || e.key === 'Process') return;
-        if (this.solo) {
-          if (this.grid && this.gridKey(e, stop)) return;
-          if (this.sub && this.subKey(e, stop)) return;
-          this.close(); // anything else: the list goes away and the key does its usual thing
-        }
-        if (!this.on) return;
-        if (mf.mode !== 'math') {
-          if (this.buf) this.commitRaw(true, false);
-          return; // text mode and \ source mode keep MathLive's own behaviour
-        }
-        const plain = !e.ctrlKey && !e.metaKey && !e.altKey;
-        if (plain && e.key.length === 1 && /[a-zA-Z]/.test(e.key)) {
-          stop(e);
-          const ch = e.shiftKey ? e.key.toUpperCase() : e.key; // some synthetic events report shift+r as "r"
-          this.buf += ch;
-          this.took = { text: ch, from: 'keydown', at: performance.now() };
-          this.refresh();
-          return;
-        }
-        if (!this.buf) return;
-        if (e.key === 'Enter') {
-          if (plain && !e.shiftKey) stop(e);
-          this.commitRaw(); // always the letters as typed; Shift/Ctrl+Enter then also starts a new line
-          return;
-        }
-        if (this.grid && this.gridKey(e, stop)) return;
-        if (this.sub && this.subKey(e, stop)) return;
-
-        if (plain && /^[0-9]$/.test(e.key)) {
-          const k = Number(e.key) - 1;
-          if (k >= 0 && k < this.items.length) {
-            stop(e);
-            this.activate(k);
-            return;
-          }
-          this.commitRaw(); // 0 or past the last row: the letters go in, then the digit
-          return;
-        }
-        switch (e.key) {
-          case 'Backspace':
-            stop(e);
-            this.buf = [...this.buf].slice(0, -1).join('');
-            this.refresh();
-            return;
-          case 'ArrowDown':
-            stop(e);
-            this.move(1);
-            return;
-          case 'ArrowUp':
-            stop(e);
-            this.move(-1);
-            return;
-          case 'PageDown':
-            stop(e);
-            this.turn(1);
-            return;
-          case 'PageUp':
-            stop(e);
-            this.turn(-1);
-            return;
-          case 'ArrowRight': {
-            const it = this.items[this.hi];
-            if (it && !it.raw && (it.entry.children || shapeOf(it.entry.latex))) {
-              stop(e);
-              this.activate(this.hi);
-              return;
-            }
-            break;
-          }
-          case ' ':
-            stop(e);
-            this.activate(this.hi);
-            return;
-          case 'Escape':
-            stop(e);
-            this.close();
-            return;
-          case 'Shift':
-          case 'Control':
-          case 'Alt':
-          case 'Meta':
-          case 'CapsLock':
-            return;
-        }
-        this.commitRaw(); // anything else: letters go in as typed, then the key does its usual thing
-      },
-      { capture: true },
-    );
+    mf.addEventListener('keydown', e => this.onKey(e, stop), { capture: true });
 
     // Text that arrives without a keydown (Chinese IME commits, mobile keyboards).
     mf.addEventListener(
@@ -693,10 +602,20 @@ export class FuzzyInput {
         // MathLive announces its own edits (Ctrl+Enter adding a row, our inserts) with a beforeinput on the
         // host whose data is the input type ("insertText"); real typing comes from its inner textarea.
         if (e.composedPath()[0] === mf) return;
+        if (e.data && this.tookAgain(e.data, 'keydown')) return stop(e); // the keydown already brought it
+        // Keyboards that send every key as text (their keydown is "Unidentified", WeChat's on Chrome): while the
+        // popup is open, Enter, Space and digits do what those keys do.
+        const enter = /^insert(Paragraph|LineBreak)$/.test(e.inputType);
+        const asKey = enter ? 'Enter' : e.inputType === 'insertText' && /^[ 0-9]$/.test(e.data ?? '') ? e.data : null;
+        if (asKey && (this.buf || this.solo)) {
+          const key = new KeyboardEvent('keydown', { key: asKey, cancelable: true });
+          this.onKey(key, stop);
+          if (key.defaultPrevented) stop(e); // taken; otherwise the text goes in too (a digit after the letters)
+          return;
+        }
         if (e.inputType !== 'insertText' || !e.data) return;
         if (/^([a-zA-Z]|[㐀-鿿])+$/.test(e.data)) {
           stop(e);
-          if (this.tookAgain(e.data, 'keydown')) return; // the keydown already brought it
           this.buf += e.data;
           this.took = { text: e.data, from: 'text', at: performance.now() };
           this.refresh();
@@ -789,5 +708,99 @@ export class FuzzyInput {
       const at = cellAt(e);
       if (at && this.grid && this.settled(this.gridEl, e)) this.insertGrid(at[0], at[1]);
     });
+  }
+
+  /** A key while the field has the focus: typed letters, picking, paging and the popup's other keys. */
+  private onKey(e: KeyboardEvent, stop: (e: Event) => void): void {
+    const mf = this.mf;
+    // "Unidentified": a phone keyboard that tells only the text, which follows in an input event.
+    if (e.isComposing || e.key === 'Process' || e.key === 'Unidentified') return;
+    if (this.solo) {
+      if (this.grid && this.gridKey(e, stop)) return;
+      if (this.sub && this.subKey(e, stop)) return;
+      this.close(); // anything else: the list goes away and the key does its usual thing
+    }
+    if (!this.on) return;
+    if (mf.mode !== 'math') {
+      if (this.buf) this.commitRaw(true, false);
+      return; // text mode and \ source mode keep MathLive's own behaviour
+    }
+    const plain = !e.ctrlKey && !e.metaKey && !e.altKey;
+    if (plain && e.key.length === 1 && /[a-zA-Z]/.test(e.key)) {
+      stop(e);
+      const ch = e.shiftKey ? e.key.toUpperCase() : e.key; // some synthetic events report shift+r as "r"
+      this.buf += ch;
+      this.took = { text: ch, from: 'keydown', at: performance.now() };
+      this.refresh();
+      return;
+    }
+    if (!this.buf) return;
+    if (e.key === 'Enter') {
+      if (plain && !e.shiftKey) stop(e);
+      this.commitRaw(); // always the letters as typed; Shift/Ctrl+Enter then also starts a new line
+      return;
+    }
+    if (this.grid && this.gridKey(e, stop)) return;
+    if (this.sub && this.subKey(e, stop)) return;
+
+    if (plain && /^[0-9]$/.test(e.key)) {
+      const k = Number(e.key) - 1;
+      if (k >= 0 && k < this.items.length) {
+        stop(e);
+        this.took = { text: e.key, from: 'keydown', at: performance.now() };
+        this.activate(k);
+        return;
+      }
+      this.commitRaw(); // 0 or past the last row: the letters go in, then the digit
+      return;
+    }
+    switch (e.key) {
+      case 'Backspace':
+        stop(e);
+        this.buf = [...this.buf].slice(0, -1).join('');
+        this.refresh();
+        return;
+      case 'ArrowDown':
+        stop(e);
+        this.move(1);
+        return;
+      case 'ArrowUp':
+        stop(e);
+        this.move(-1);
+        return;
+      case 'PageDown':
+        stop(e);
+        this.turn(1);
+        return;
+      case 'PageUp':
+        stop(e);
+        this.turn(-1);
+        return;
+      case 'ArrowRight': {
+        const it = this.items[this.hi];
+        if (it && !it.raw && (it.entry.children || shapeOf(it.entry.latex))) {
+          stop(e);
+          this.activate(this.hi);
+          return;
+        }
+        break;
+      }
+      case ' ':
+        stop(e);
+        this.took = { text: e.key, from: 'keydown', at: performance.now() };
+        this.activate(this.hi);
+        return;
+      case 'Escape':
+        stop(e);
+        this.close();
+        return;
+      case 'Shift':
+      case 'Control':
+      case 'Alt':
+      case 'Meta':
+      case 'CapsLock':
+        return;
+    }
+    this.commitRaw(); // anything else: letters go in as typed, then the key does its usual thing
   }
 }
