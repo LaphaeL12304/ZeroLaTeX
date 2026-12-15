@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test';
 import { openEditor } from './app.ts';
 
+const REPO = 'https://github.com/LaphaeL12304/ZeroLaTeX';
+
 // The interface follows the browser's language: Chinese for any zh-*, English for everything else.
 for (const [locale, lang, tag] of [
   ['en-US', 'en', 'Type math by name, get LaTeX'],
@@ -14,6 +16,9 @@ for (const [locale, lang, tag] of [
       await openEditor(page);
       await expect(page.locator('html')).toHaveAttribute('lang', lang);
       await expect(page.locator('.brand-tag')).toHaveText(tag);
+      // The footer is rewritten per language: the source link must survive it.
+      await expect(page.locator(`.app-foot a[href="${REPO}"]`)).toBeVisible();
+      await expect(page.locator('#repoLink')).toHaveAttribute('href', REPO);
     });
   });
 }

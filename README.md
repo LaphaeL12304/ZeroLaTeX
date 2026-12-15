@@ -3,9 +3,9 @@
 <h1 align="center">ZeroLaTeX</h1>
 
 <p align="center">Type math by name and get LaTeX: pick symbols from suggestions as you type, in English or pinyin.<br>
-<a href="README.zh-CN.md">简体中文</a></p>
+<b><a href="https://zerolatex.com">zerolatex.com</a></b> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="docs/screenshot.png" width="800" alt="The editor: typing &quot;integral&quot; after a formula opens suggestions for the integral, the indefinite integral and the definite integral"></p>
+<p align="center"><a href="https://zerolatex.com"><img src="docs/screenshot.png" width="800" alt="The editor: typing &quot;integral&quot; after a formula opens suggestions for the integral, the indefinite integral and the definite integral"></a></p>
 
 LaTeX is how math gets written in papers, homework and most of the web, but writing it means remembering command
 names: `\sqrt`, `\partial`, `\mathbb`, `\begin{pmatrix}`. ZeroLaTeX lets you type what you would call the symbol
@@ -56,10 +56,10 @@ The Help button at the top right of the page has the full list.
 ## Reporting a phone keyboard problem
 
 Phone keyboards, especially third-party ones, send keys in different ways. If letters come out doubled or go missing,
-open the page with `?keylog` added to its address. A log appears at the bottom of the page listing the key, input and
-composition events the formula receives. Reproduce the problem, press "Copy log", and send what it copied together
-with the keyboard's name. The log holds only those events and the browser's user-agent string, and the page does not
-send it anywhere.
+open [zerolatex.com/?keylog](https://zerolatex.com/?keylog). A log appears at the bottom of the page listing the key,
+input and composition events the formula receives. Reproduce the problem, press "Copy log", and paste what it copied
+into a [new issue](https://github.com/LaphaeL12304/ZeroLaTeX/issues) together with the keyboard's name. The log holds
+only those events and the browser's user-agent string, and the page does not send it anywhere.
 
 ## Dictionary data
 

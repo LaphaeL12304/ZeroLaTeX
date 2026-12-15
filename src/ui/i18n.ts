@@ -13,6 +13,7 @@ const zh = {
   // header and settings
   brandTag: '用拼音或英文打出 LaTeX 公式',
   help: '使用说明',
+  repo: 'GitHub 上的源代码',
   settings: '设置',
   close: '关闭',
   language: '界面语言',
@@ -68,7 +69,7 @@ const zh = {
   optionSet: (n: number) => `选项集：${n} 项`,
   listSep: '，',
   footer:
-    '基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · 词库中的名称和关联词部分由 AI 生成，经人工抽查 · 当前公式、设置和调频记录只保存在你的浏览器里 · <a href="licenses.txt" target="_blank" rel="noopener">开源许可</a>',
+    '基于 <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · 词库中的名称和关联词部分由 AI 生成，经人工抽查 · 当前公式、设置和调频记录只保存在你的浏览器里 · <a href="https://github.com/LaphaeL12304/ZeroLaTeX" target="_blank" rel="noopener">GitHub</a> · <a href="licenses.txt" target="_blank" rel="noopener">开源许可</a>',
   // toolbar
   textMode: '文本模式',
   textModeTitle: '在公式里写普通文字（如中文说明）。快捷键 "',
@@ -134,6 +135,7 @@ type Strings = typeof zh;
 const en: Strings = {
   brandTag: 'Type math by name, get LaTeX',
   help: 'Help',
+  repo: 'Source code on GitHub',
   settings: 'Settings',
   close: 'Close',
   language: 'Language',
@@ -186,7 +188,7 @@ const en: Strings = {
   optionSet: (n: number) => `Option set: ${n}`,
   listSep: ', ',
   footer:
-    'Built on <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · Names and keywords in the dictionary are partly AI-generated and spot-checked by hand · Your formula, settings and learning stay in your browser · <a href="licenses.txt" target="_blank" rel="noopener">Licenses</a>',
+    'Built on <a href="https://mathlive.io" target="_blank" rel="noopener">MathLive</a> · Names and keywords in the dictionary are partly AI-generated and spot-checked by hand · Your formula, settings and learning stay in your browser · <a href="https://github.com/LaphaeL12304/ZeroLaTeX" target="_blank" rel="noopener">GitHub</a> · <a href="licenses.txt" target="_blank" rel="noopener">Licenses</a>',
   textMode: 'Text mode',
   textModeTitle: 'Write plain words inside the formula. Shortcut: "',
   font: 'Font',

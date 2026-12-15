@@ -3,9 +3,9 @@
 <h1 align="center">ZeroLaTeX</h1>
 
 <p align="center">用拼音或英文打出 LaTeX 公式：边打边出候选，所见即所得。<br>
-<a href="README.md">English</a></p>
+<b><a href="https://zerolatex.com">zerolatex.com</a></b> · <a href="README.md">English</a></p>
 
-<p align="center"><img src="docs/screenshot.zh-CN.png" width="800" alt="编辑器截图：在公式后打 jifen，弹出积分、分数、定积分等候选"></p>
+<p align="center"><a href="https://zerolatex.com"><img src="docs/screenshot.zh-CN.png" width="800" alt="编辑器截图：在公式后打 jifen，弹出积分、分数、定积分等候选"></a></p>
 
 LaTeX 是论文、作业和网页里写数学公式的通用方式，但写它得记住命令名：`\sqrt`、`\partial`、`\mathbb`、`\begin{pmatrix}`。ZeroLaTeX 让你直接打符号的名字（"根号""积分""矩阵"），从候选里选，公式边打边显示。写完复制 LaTeX 或 MathML 即可。
 
@@ -44,7 +44,7 @@ LaTeX 是论文、作业和网页里写数学公式的通用方式，但写它�
 
 ## 反馈手机输入法问题
 
-手机输入法（特别是第三方输入法）发出的按键事件各不相同。如果遇到打一个字母出来两个、字母丢失之类的问题，请在地址后面加上 `?keylog` 打开页面。页面底部会出现一个记录框，按顺序列出公式区收到的按键、输入和组字事件。复现一次问题，点"复制记录"，把内容连同输入法名称一起发过来。记录里只有这些事件和浏览器标识（User-Agent），页面不会把它发到任何地方。
+手机输入法（特别是第三方输入法）发出的按键事件各不相同。如果遇到打一个字母出来两个、字母丢失之类的问题，请打开 [zerolatex.com/?keylog](https://zerolatex.com/?keylog)。页面底部会出现一个记录框，按顺序列出公式区收到的按键、输入和组字事件。复现一次问题，点"复制记录"，把内容连同输入法名称贴到一个[新的 issue](https://github.com/LaphaeL12304/ZeroLaTeX/issues) 里。记录里只有这些事件和浏览器标识（User-Agent），页面不会把它发到任何地方。
 
 ## 词库数据
 
